@@ -91,7 +91,7 @@ Regler:
 Under tabellen:
 
 - **Progression:** hvad bliver sværere eller mere selvstændigt fra modul til modul?
-- **Tjekliste:** gå den samlede tjekliste i `regler/didaktik.md`/SKILL.md` igennem, og skriv kun de punkter, der ikke er opfyldt, med et forslag til rettelse.
+- **Tjekliste:** gå den samlede tjekliste i `regler/didaktik.md` igennem, og skriv kun de punkter, der ikke er opfyldt, med et forslag til rettelse.
 - **Praksisgreb:** tjek rækken mod faldgruberne i `regler/praksisgreb.md`, og nævn kun dem, der rammer.
 - **AI-tjek:** har et modul aktiviteter med computeren åben, lektier eller skriftligt arbejde, så gå tjekket i `regler/ai-og-friktion.md` igennem. Kan AI løse en aktivitet for eleven, så skriv aktiviteten med ét konkret greb, fx en tænkepause på papir, en mundtlig runde eller et af de otte greb. Skriv intet, hvis alt består.
 - **Evidens:** sæt et mærke, når læreren spørger hvorfor, eller når et valg koster noget.
@@ -150,7 +150,7 @@ Re-ground: "Du har en skitse. Jeg vurderer den ud fra didaktikken og retter inte
 1. **Find skitsen.** Læreren indsætter den eller peger på en fil. Læs den. Mangler der en skitse, så bed om den og stop.
 2. **Spørg kun om det, der mangler (VENT på svar).** Højst tre spørgsmål: fag og niveau, hvad eleverne skal kunne bagefter, og om noget er et bevidst valg, der ikke skal ændres. Står det i skitsen, så spring over.
 3. **Læs principperne,** som Gate 2 og 3 gør: planlægning, progression, arbejdsformer, evaluering og fagfilen. Har skitsen aktiviteter med computeren åben, lektier eller skriftligt arbejde, så læs også `regler/ai-og-friktion.md`.
-4. **Vurdér.** Gå den samlede tjekliste i `regler/didaktik.md`/SKILL.md`, faldgruberne i `regler/praksisgreb.md` og tjekket i `regler/ai-og-friktion.md` igennem. Er skitsen et helt forløb, så se også på progressionen og på, om evalueringen kan ændre resten. Er den ét modul, så se på målet, styringen og om aktiviteterne træner målet.
+4. **Vurdér.** Gå den samlede tjekliste i `regler/didaktik.md`, faldgruberne i `regler/praksisgreb.md` og tjekket i `regler/ai-og-friktion.md` igennem. Er skitsen et helt forløb, så se også på progressionen og på, om evalueringen kan ændre resten. Er den ét modul, så se på målet, styringen og om aktiviteterne træner målet.
 5. **Aflever kort.** Start med én til to sætninger om, hvad der holder. Skriv derefter kun de punkter, der ikke holder, højst fem og det vigtigste først. For hvert punkt: hvad skitsen gør nu, en konkret ændring og hvorfor (med evidensmærke, når valget koster noget). Skel mellem problem og bevidst valg.
 6. **Tilbyd næste skridt:** "Skal jeg rette skitsen, eller vil du gemme den som forløb?" **VENT** på svar. Retter du, så følg reglerne i Gate 3 og vis resultatet i samme tabel. Gem efter Gate 5.
 
