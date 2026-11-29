@@ -14,7 +14,6 @@ Denne skill ejer niveauet **forløb og modulrække**: valg af didaktisk tilgang,
 - Spørgsmål til en tekst og taksonomi: skillen `bloom`.
 - Konkrete samarbejdsøvelser: `cl` (find en øvelse).
 - Casespil og rollespil: pluginet `casespilsdesigner`.
-- Plan på storskærm: `dida-plan`.
 
 ## Referencefiler
 

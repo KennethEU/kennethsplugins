@@ -100,7 +100,7 @@ Spørgsmålet står i den afsluttende linje: "Hvilke af de tre ændringer skal m
 | Tid | Læreren gør og siger | Alle elever gør | Synligt tjek | Kode | Skærm |
 |-----|----------------------|-----------------|--------------|------|-------|
 
-Bevar lærerens eget indhold, formål og stemme. Tjek, at tiderne stadig summer, og vis det nye deltagelseskort sammen med det gamle. Sig til sidst, hvilke materialer der nu mangler, jf. principperne, og tilbyd `dida-plan`, hvis planen skal vises på storskærm. Se "Videresendelse til andre skills".
+Bevar lærerens eget indhold, formål og stemme. Tjek, at tiderne stadig summer, og vis det nye deltagelseskort sammen med det gamle. Sig til sidst, hvilke materialer der nu mangler, jf. principperne. Se "Videresendelse til andre skills".
 
 ## Videresendelse til andre skills
 

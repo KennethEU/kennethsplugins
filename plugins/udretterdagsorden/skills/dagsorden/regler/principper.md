@@ -214,7 +214,7 @@ Alle dagsordener produceres som JSON i ét format. Samme JSON bruges til **tre o
 | **Word** | `node "<skillens mappe>/scripts/generate-dagsorden.js" --input fil.json --output fil.docx` |
 | **Markdown** | AI'en renderer JSON som læsbar markdown direkte i chatten |
 
-Dagsordenen er til gruppearbejdet på elevernes egne skærme. En lektionsplan til storskærmen laves med `dida-plan` i pluginet `dida`.
+Dagsordenen er til gruppearbejdet på elevernes egne skærme.
 
 ### JSON-skema (uddrag)
 

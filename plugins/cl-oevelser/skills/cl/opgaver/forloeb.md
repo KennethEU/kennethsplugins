@@ -41,7 +41,7 @@ Spørg: "Passer rækkefølgen, eller skal noget byttes?"
 
 ### Sådan afleverer du
 
-Giv det hele samlet i ét svar, og vis overblikket først. Slut med én linje om, hvad læreren kan bede om: ændringer, materiale til print, modulet som dida-plan til storskærmen og, hvis forløbet har en gruppefase på 20 minutter eller mere, hvor eleverne arbejder selv, `dagsorden` (lav en dagsorden) til den fase. Lav ikke printmateriale, og start ikke en anden skill, før læreren har sagt ja. Giv så den anden skill forløbet, så den ikke spørger igen. Er en skill ikke tilgængelig, så fortsæt uden.
+Giv det hele samlet i ét svar, og vis overblikket først. Slut med én linje om, hvad læreren kan bede om: ændringer, materiale til print og, hvis forløbet har en gruppefase på 20 minutter eller mere, hvor eleverne arbejder selv, `dagsorden` (lav en dagsorden) til den fase. Lav ikke printmateriale, og start ikke en anden skill, før læreren har sagt ja. Giv så den anden skill forløbet, så den ikke spørger igen. Er en skill ikke tilgængelig, så fortsæt uden.
 
 ### Kvalitetstjek inden aflevering
 

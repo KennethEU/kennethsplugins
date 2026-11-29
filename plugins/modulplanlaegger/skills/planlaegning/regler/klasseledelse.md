@@ -193,7 +193,6 @@ Det er praksisråd, ikke forskning.
 - **Arbejdsspørgsmål:** hele sæt af arbejdsspørgsmål til en tekst hører til `bloom` (spørgsmål til en tekst).
 - **Aktiviteter:** skillene vælger enkle greb selv, men de har ikke et katalog over øvelser. Mangler planen en aktivitet, fx en anderledes lektieopsamling eller en diskussionsform, så tilbyd `cl` (find en øvelse) for én øvelse eller `cl` (kombinér øvelser til et forløb) for et helt modul med CL.
 - **Gruppearbejde:** har planen en gruppefase på 20 minutter eller mere, hvor eleverne skal arbejde selv, så tilbyd `dagsorden` (lav en dagsorden). Den laver en udretterdagsorden med rollerne pas-på-tur, pas-på-tid og pas-på-doc, individuel tænketid, pause og fælles produkt, som eleverne følger på deres telefoner via dida.dk eller på papir. Den er til selve gruppefasen, ikke til hele modulet.
-- **Storskærm:** `dida-plan` laver en fil til dida.dk/plan, så køreplan og opgaver kan vises på storskærm ved siden af lærerens slides. Tilbyd den, når planen er godkendt.
 - **Undervisningsplanlæggeren:** tilbyd ikke at lægge planer ind i den eller andre systemer.
 
 ## Vær ærlig om tekster

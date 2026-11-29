@@ -12,7 +12,7 @@ Læses ved Gate 3. Lav kun det, læreren har sagt ja til. Elevark og lærerpakke
 
 ## Slides
 
-`dida-plan` kan vise køreplan og opgaver på storskærm ved siden af slides. Faser med gennemgang, figurer eller billeder skal stadig have slides.
+Faser med gennemgang, figurer eller billeder skal have slides.
 
 - Lav dem som .pptx, så de kan sættes ind i lærerens eget sæt. Brug en skill til slides, hvis den er tilgængelig. Ellers beskriv dem i chatten, og sig det.
 - Et design system bruges kun, hvis læreren beder om det. Ellers brug lærerens eget slidesæt som skabelon, eller hold det enkelt.
@@ -36,7 +36,6 @@ Læses ved Gate 3. Lav kun det, læreren har sagt ja til. Elevark og lærerpakke
 - Skriv instruktioner i almindelige ord med varighed i parentes, fx "Læs alene (4 min.)" eller "Skærmen nede (8 min.)". Aldrig klokkeslæt.
 - Skriv turregler direkte i instruktionen, fx "Den, der trak, skriver kortet ind med sine initialer". Brug kun roller som Pas-på-tid, hvis læreren beder om dem.
 - Brug lærerens egne ord for strukturer, fx "matrixgrupper", ikke dine egne.
-- Vises planen på dida.dk/plan, så gentager elevarkene den ikke.
 
 **Opsætning:**
 

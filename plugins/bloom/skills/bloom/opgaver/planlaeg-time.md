@@ -34,7 +34,7 @@ Resten er start, overgange og luft. Læg ikke flere faser ind: højst 4 faser p�
 - **Har mange ikke læst,** så lad alle læse et kort uddrag i timen først, og lav tjekket bagefter. Udpeg ikke dem, der ikke har læst.
 - **Afslutningen er for alle:** diskussionen slutter med, at hver elev skriver sit eget svar. Den fase må ikke skæres, hvis tiden løber. Skær i stedet et spørgsmål i arbejdsfasen.
 - **Lav energi, fx fredag eftermiddag:** gør arbejdsfasen mere aktiv med en case eller en kort debat, ikke med flere faser.
-- **Ingen nye ark:** spørgsmålene vises på slide, tavle eller dida-plan.
+- **Ingen nye ark:** spørgsmålene vises på slide eller tavle.
 - **Tider:** regn overgange med, og tjek, at tiderne summer til timens længde.
 
 ## Trin
@@ -70,9 +70,9 @@ Vis den tilpassede struktur som tabel med én linjes anbefaling, og spørg: "Pas
 - Spørgsmålene under hver fase med Bloom-niveau i parentes. Lektietjekkets spørgsmål har facit med sted i teksten under sig.
 - Udfaldslinjen fra afprøvningen, jf. "Afprøvningen efterlader et spor" i reglerne. Har du kun et emne og ingen tekst, så skriv "Ikke afprøvet på teksten".
 - Én linje: "Kan springes over: [et spørgsmål i arbejdsfasen]."
-- Én linje til sidst: "Sig til, hvis noget skal ændres, eller hvis du vil have planen som dida-plan til storskærmen eller en fuld drejebog."
+- Én linje til sidst: "Sig til, hvis noget skal ændres, eller hvis du vil have en fuld drejebog."
 
-Vil læreren have dida-plan, så start `dida-plan`, og giv den planen, så den ikke spørger igen. Vil læreren have en drejebog med replikker og deltagelseskort, så start `planlaegning` (lektion) med planen. Er en skill ikke tilgængelig, så sig det, og fortsæt uden.
+Vil læreren have en drejebog med replikker og deltagelseskort, så start `planlaegning` (lektion) med planen. Er en skill ikke tilgængelig, så sig det, og fortsæt uden.
 
 ---
 

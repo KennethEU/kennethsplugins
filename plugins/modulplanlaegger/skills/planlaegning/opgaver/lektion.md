@@ -86,7 +86,7 @@ Det er den, læreren får, medmindre læreren beder om den grundige udgave:
 3. **Køreplan til eleverne:** ét trin pr. fase med modulets mål eller problemformulering øverst, skrevet til eleverne, så den kan stå fremme hele modulet.
 4. **Tre linjer til læreren:** "Kan springes over", hvis tiden løber. "Forbered": det, der skal laves eller printes inden timen. "Grupper": gruppereglen i én linje, hvis planen bruger grupper, fx "tæl af til 4, og ved 13 elever bliver det 3 grupper á 3 og 1 á 4".
 5. **Kun ved problemer:** én linje, hvis aktivitetsbudgettet er overskredet, tiden er stram, eller en genert elev har færre end fem trygge deltagelser. Én linje "Tjek: ...", hvis drejebogen har tal, aktuelle forhold eller definitioner, der er mærket "(tjek)", jf. "Fakta, tal og aktuelle forhold" i principperne.
-6. **Én afsluttende linje:** "Sig til, hvis noget skal ændres, eller hvis du vil have forventede svar til spørgsmålene, instruktionsslides, deltagelseskort, fremmødetabel med printliste, elevark til print eller planen som dida-plan til storskærmen." Mangler planen en aktivitet, eller har den en gruppefase på 20 minutter eller mere, hvor eleverne arbejder selv, så nævn `cl` (find en øvelse) eller `dagsorden` (lav en dagsorden) i samme linje.
+6. **Én afsluttende linje:** "Sig til, hvis noget skal ændres, eller hvis du vil have forventede svar til spørgsmålene, instruktionsslides, deltagelseskort, fremmødetabel med printliste eller elevark til print." Mangler planen en aktivitet, eller har den en gruppefase på 20 minutter eller mere, hvor eleverne arbejder selv, så nævn `cl` (find en øvelse) eller `dagsorden` (lav en dagsorden) i samme linje.
 
 Skriv ikke begrundelser eller optællinger i den korte version, medmindre læreren spørger hvorfor. Evidensmærker følger reglen under "Mærker" i `regler/evidens.md`.
 
@@ -143,7 +143,6 @@ Siger læreren ja, så læs `regler/materialer.md`, og:
 
 Skal læreren bruge et helt sæt arbejdsspørgsmål til en tekst, så tilbyd `bloom` (spørgsmål til en tekst) i stedet.
 
-Vil læreren have køreplan og opgaver på storskærm, så start `dida-plan`, og giv den den godkendte plan, så den ikke spørger igen. Den supplerer slides, men erstatter dem ikke: faser med gennemgang, figurer eller billeder skal stadig have slides. Er skillen ikke tilgængelig, så sig, at den hører til et plugin, der ikke ser ud til at være installeret, og fortsæt uden.
 
 ---
 

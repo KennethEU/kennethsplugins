@@ -116,7 +116,6 @@ Foreslå konkret, pr. modul, hvilken skill der passer. Foreslå kun dem, modulet
 | Casespil eller rollespil | `casespil-nyt` eller `casespil-miniversion` (i pluginet casespilsdesigner) |
 | Slides | lærerens egen slide-skill, hvis der er en. Ellers en disposition til slides |
 | Quiz til repetition | `blooket` |
-| Køreplan på storskærm | `dida-plan` |
 
 Spørg: "Hvilket modul og hvilken skill vil du starte med?"
 

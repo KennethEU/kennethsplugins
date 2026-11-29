@@ -25,7 +25,7 @@ Nye og erfarne lærere falder ofte i de samme få huller: for lidt tydelighed, f
 
 ## Greb, der har virket godt
 
-- **Arbejdssedler** med plan, tider og vejledning til hver sekvens. Eleverne får overblik. Udlever dem gerne før timen, så de kan bruges ved lektielæsningen. På storskærm svarer det til en dida-plan, se `dida-plan`.
+- **Arbejdssedler** med plan, tider og vejledning til hver sekvens. Eleverne får overblik. Udlever dem gerne før timen, så de kan bruges ved lektielæsningen.
 - **Læsevejledninger** til lektier, især i 1.g.
 - **Rollespil og casespil** om fx velfærd, arbejdsmarkedspolitik og livsstil. De giver bedre forståelse af aktørernes perspektiv.
 - **Quiz og konkurrencer** som repetition. Høj sekvensering virker godt.
