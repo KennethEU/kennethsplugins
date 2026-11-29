@@ -26,7 +26,7 @@ Opret aldrig filer uden for det sted, læreren har godkendt. Overskriv ikke en e
 
 ## Skabelon til forloeb.md
 
-```markdown
+``markdown
 # [Titel]
 
 Fag og niveau: [fx samfundsfag B]
@@ -57,7 +57,7 @@ Status er en af: skitse, planlagt, afholdt.
 ## Log
 
 - [dato] Modul 1 afholdt. Det gik: ... Ændret i rækken: ...
-```
+``
 
 ## Når forløbet fortsættes
 

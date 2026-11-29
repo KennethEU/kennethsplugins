@@ -58,5 +58,5 @@ Linket "Find temaer og vejledningsmaterialer" fører til emu.dk med eksempler og
 
 ## Regler
 
-- Brug kun læreplan og vejledning, som du har hentet fra uvm.dk i denne samtale, ligger i `_laereplaner/`, eller som læreren har givet, som grundlag for gældende krav. Referencefilerne i `didaktik-principper` er fra 2010 til 2012 (POLIS-filen: 2020 til 2025) og må ikke bruges som regler.
+- Brug kun læreplan og vejledning, som du har hentet fra uvm.dk i denne samtale, ligger i `_laereplaner/`, eller som læreren har givet, som grundlag for gældende krav. Referencefilerne i `regler/didaktik.md` er fra 2010 til 2012 (POLIS-filen: 2020 til 2025) og må ikke bruges som regler.
 - Kan noget ikke hentes, så sig det, og marker kravene i planen som "ikke tjekket mod gældende læreplan".

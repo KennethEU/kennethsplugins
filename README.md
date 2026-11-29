@@ -4,59 +4,40 @@ Plugins til dansk gymnasieundervisning (STX), samlet i én marketplace.
 
 | Plugin | Hvad det gør | Skills |
 |--------|--------------|--------|
-| [`casespilsdesigner`](plugins/casespilsdesigner/README.md) | Design af casespil (også kaldet rollespil) og simuleringer: rollekort, lærerguider, miniversioner, digitale værktøjer og kvalitetssikring | 10 |
-| [`bloom`](plugins/bloom) | Arbejdsspørgsmål til fagtekster efter Blooms taksonomi: fuldt sæt, lektiespørgsmål, skabe-spørgsmål, vurdering af spørgsmål og tre-faset time | 6 |
-| [`blooket`](plugins/blooket) | Blooket-quizzer som importklar CSV-fil ud fra undervisningsmateriale | 2 |
-| [`klasseledelse`](plugins/klasseledelse) | Planlægning og vurdering af lektioner, så alle elever deltager, holdt op mod forskningen | 3 |
-| [`cl-oevelser`](plugins/cl-oevelser) | Inspirationskatalog med CL-øvelser: find og tilpas, udvikl nye og kombinér til forløb, holdt op mod SPIL-principperne | 4 |
-| [`dida`](plugins/dida) | Lektionsplan som JSON-fil til storskærmsvisning på dida.dk/plan | 1 |
-| [`udretterdagsorden`](plugins/udretterdagsorden) | Udretterdagsordener til gruppearbejde: selvkørende protokol med roller, individuel tænketid, pause og fælles produkt, til dida.dk eller Word, med idésparring om struktur | 3 |
-| [`modulplanlaegger`](plugins/modulplanlaegger) | Forløb og modulrækker ud fra didaktisk viden: mål, progression, evaluering og fagdidaktik, med videresendelse til de andre plugins. Undervisningsbeskrivelser og dækning af læreplanen | 3 |
+| [`casespilsdesigner`](plugins/casespilsdesigner/README.md) | Design af casespil (også kaldet rollespil) og simuleringer: rollekort, lærerguider, miniversioner, digitale værktøjer og kvalitetssikring | 11 |
+| [`bloom`](plugins/bloom) | Spørgsmål til fagtekster efter Blooms taksonomi: arbejdsspørgsmål, lektiespørgsmål, skabe-opgaver, vurdering af spørgsmål og tre-faset time | `bloom` |
+| [`blooket`](plugins/blooket) | Blooket-quizzer som importklar CSV-fil, og rettelse af eksisterende CSV'er | `blooket` |
+| [`cl-oevelser`](plugins/cl-oevelser) | CL-øvelser: find og tilpas, udvikl nye og kombinér til forløb, holdt op mod SPIL-principperne | `cl` |
+| [`udretterdagsorden`](plugins/udretterdagsorden) | Udretterdagsordener til gruppearbejde, til dida.dk eller Word, med idésparring om struktur | `dagsorden` |
+| [`modulplanlaegger`](plugins/modulplanlaegger) | Planlægning ud fra didaktik og klasseledelse: forløb, lektioner, hvor alle deltager, og vurdering af planer. Undervisningsbeskrivelser og dækning af læreplanen | `planlaegning`, `undervisningsbeskrivelse` |
+| [`dida`](plugins/dida) | Lektionsplan som JSON-fil til storskærmsvisning på dida.dk/plan | `dida-plan` |
 
-## Kommandoer
+## Opbygning: én skill pr. familie
 
-Hver skill hedder gruppen først og så det, den gør (`casespil-`, `bloom-`, `blooket-`, `klasseledelse-`, `cl-`, `dagsorden-`, `dida-`, `didaktik-`), så de står samlet i menuen. Skriv `/casespil`, `/bloom`, `/blooket`, `/klasseledelse`, `/cl`, `/dagsorden`, `/dida` eller `/didaktik` i Cowork for at se hele gruppen. I Claude Code kommer plugin-navnet også foran (`/bloom:bloom-lektiespoergsmaal`).
+Siden 29/11-2026 er hver familie én skill med undermapper i stedet for flere små skills (casespil følger senere):
 
-| Kommando | Hvad den gør |
-|----------|--------------|
-| `/casespilsdesigner:casespil-nyt` | Designer et nyt casespil sammen med dig |
-| `/casespilsdesigner:casespil-miniversion` | Kort version (10 til 20 minutter) af et casespil |
-| `/casespilsdesigner:casespil-rollekort` | Rollekort og elevintroduktion som Word-filer |
-| `/casespilsdesigner:casespil-laererguide` | Lærerguide med faseovergange og debriefing |
-| `/casespilsdesigner:casespil-cheatsheet` | Cheatsheet med modelsvar |
-| `/casespilsdesigner:casespil-konsistenstjek` | Kvalitetssikring før print |
-| `/casespilsdesigner:casespil-ekstern-review` | Ekstern AI-gennemgang i runder med verificering af fund |
-| `/casespilsdesigner:casespil-sprogtjek` | Sprogcheck af materialerne |
-| `/casespilsdesigner:casespil-digitale-tillaeg` | AI-rådgiver, facit-beregner og andre digitale dele |
-| `/bloom:bloom-spoergsmaal-til-tekst` | Sæt arbejdsspørgsmål til en tekst i taksonomisk progression. Tekstnær version og taxonomy table på opfordring |
-| `/bloom:bloom-lektiespoergsmaal` | 3 lektiespørgsmål på Huske/Forstå |
-| `/bloom:bloom-skabe-opgaver` | 6 kreative skabe-spørgsmål, op til 12 på opfordring |
-| `/bloom:bloom-vurder-spoergsmaal` | Vurdering og forbedring af eksisterende spørgsmål |
-| `/bloom:bloom-planlaeg-time` | Tre-faset time med spørgsmål og arbejdsformer, til 45 eller 90 minutter |
-| `/blooket:blooket-lav-quiz` | Blooket-quiz som CSV-fil |
-| `/klasseledelse:klasseledelse-planlaeg-lektion` | Lektion eller modul med drejebog, hvor alle er med |
-| `/klasseledelse:klasseledelse-vurder-plan` | Vurdering af en plan med deltagelseskort og konkrete omskrivninger |
-| `/cl-oevelser:cl-find-oevelse` | Finder og tilpasser en CL-øvelse fra kataloget |
-| `/cl-oevelser:cl-ny-oevelse` | Udvikler en ny CL-øvelse, eller gør en aktivitet til CL |
-| `/cl-oevelser:cl-forloeb` | Kombinerer CL-øvelser til et modul eller forløb |
-| `/dida:dida-plan` | Omsætter en plan til en fil til dida.dk/plan |
-| `/udretterdagsorden:dagsorden-lav` | Udretterdagsorden til gruppearbejde ud fra emne, fag og tid, til dida.dk eller Word |
-| `/udretterdagsorden:dagsorden-ide` | Foreslår 2 til 3 strukturer for gruppearbejdet og laver derefter dagsordenen |
-| `/modulplanlaegger:didaktik-planlaeg-forloeb` | Planlægger et forløb eller en modulrække og sender modulerne videre til de andre skills |
-| `/modulplanlaegger:undervisningsbeskrivelse` | Skriver teksten til hvert forløb i Lectios felter, så eleverne kan læse den, og holder holdets oversigt og manglende kernestof ajour efter UVM's krav |
+```
+<skill>/
+  SKILL.md        kort oversigt: tabel over opgaver og hvilken fil der skal læses
+  opgaver/        én fil pr. opgave
+  regler/         principper og referencer, som opgaverne læser
+  scripts/        evt. scripts (eksempler/ for eksempelfiler)
+```
 
-`casespil-designprincipper` og `casespil-projektregler` (casespil), `bloom-spoergsmaalsregler` (Bloom), `blooket-quizformat` (Blooket), `klasseledelse-principper` (klasseledelse), `cl-principper` (CL), `dagsorden-principper` (udretterdagsorden) og `didaktik-principper` (modulplanlægger) er baggrundsviden, som de andre skills læser. De kan også udløses direkte, men står ikke i kommandomenuen.
+- Stier er relative til skillens egen mappe. Så virker de både som plugin og når skillen hentes direkte fra forbindelsen til mgai.dk.
+- Andre skills kaldes ved navn (fx `bloom`, `cl`, `dagsorden`, `planlaegning`), aldrig med en sti ind i en anden skills mappe.
+- Kommer skillen fra forbindelsen, ligger scripts ikke på disken. Skillen siger så, at Claude skal gemme scriptet i en midlertidig mappe først.
 
 ## Hurtigt og kort
 
-Skillene til daglig planlægning (`klasseledelse`, `bloom`, `cl-oevelser`, `dida`, `udretterdagsorden` og `modulplanlaegger`) følger samme arbejdsgang:
+Skillene til daglig planlægning (`planlaegning`, `bloom`, `cl`, `dida-plan` og `dagsorden`) følger samme arbejdsgang:
 
 - **Hurtig eller grundig:** skillen spørger først, om du vil have det hurtigt eller en grundigere planlægning. Hurtigt betyder ingen flere spørgsmål, antagelserne i én linje øverst og aflevering med det samme. Grundigt betyder afklaring og godkendelsestrin undervejs. Skriver du "hurtigt" eller "bare lav den", eller beder du om sparring ("hvad synes du?"), springer den spørgsmålet over, og valget gælder resten af samtalen.
 - **Kort som standard:** du får det, du skal bruge i timen. Deltagelseskort, taxonomy table, fuld øvelsesbeskrivelse og lignende kommer, når du beder om dem. Det står i den sidste linje af svaret, hvad du kan bede om.
-- **Forløbsmappen:** findes der en `forloeb.md` fra `didaktik-planlaeg-forloeb`, læser de andre skills rammerne dér og gemmer deres materialer i forløbets mappe med modulnummeret først i filnavnet.
+- **Forløbsmappen:** findes der en `forloeb.md` fra `planlaegning` (forløb), læser de andre skills rammerne dér og gemmer deres materialer i forløbets mappe med modulnummeret først i filnavnet.
 - **Ingen dobbelt godkendelse:** når én skill sender videre til en anden, fx en godkendt drejebog til `dida-plan`, laver modtageren resultatet direkte.
 
-Reglerne står i afsnittet "Arbejdsgang" i hvert plugins principfil. `python3 tjek_arbejdsgang.py` tjekker, at afsnittet er ens i alle fem.
+Reglerne står i afsnittet "Arbejdsgang" i principfilerne under `regler/`. `python3 tjek_arbejdsgang.py` tjekker, at afsnittet er ens i alle fem.
 
 ## Installation
 
@@ -136,7 +117,7 @@ Triggertests, der tjekker, at den rigtige skill vælges, ligger i `tools/evals/<
 - Skillene i `bloom` og `blooket` er flyttet hertil fra pluginet `uv`. Har du begge installeret, ligger skillene to steder og kan udløse hinanden. Fjern dem fra `uv`, når du har afprøvet de nye.
 - Pluginsene bruger ingen MCP-forbindelser. De tidligere kald til en undervisningsdatabase er fjernet.
 - `blooket` bruger scriptet `generate_csv.py`, som tjekker spørgsmålene og skriver Blooket-filen. Test det med `python3 plugins/blooket/tests/test_generate_csv.py`.
-- `udretterdagsorden` tjekker dagsordenen med `validate-dagsorden.py` og laver Word-udgaven med `generate-dagsorden.js`, som kræver npm-pakken `docx` (kør `npm install` i `plugins/udretterdagsorden/skills/dagsorden-principper/scripts`).
+- `udretterdagsorden` tjekker dagsordenen med `validate-dagsorden.py` og laver Word-udgaven med `generate-dagsorden.js`, som kræver npm-pakken `docx` (kør `npm install` i `plugins/udretterdagsorden/skills/dagsorden/scripts`).
 
 ## Changelog
 

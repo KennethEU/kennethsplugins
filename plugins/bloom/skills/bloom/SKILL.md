@@ -31,4 +31,4 @@ allowed-tools:
 
 Referencerne `regler/bloom-verber.md`, `regler/forbudte-formuleringer.md` og `regler/taxonomy-table-template.md` læses, når opgavens fil siger det.
 
-Andre skills kaldes ved navn, fx `cl`, `dagsorden` eller `klasseledelse-planlaeg-lektion`. Brug aldrig en sti ind i en anden skills mappe.
+Andre skills kaldes ved navn, fx `cl`, `dagsorden` eller `planlaegning` (lektion). Brug aldrig en sti ind i en anden skills mappe.

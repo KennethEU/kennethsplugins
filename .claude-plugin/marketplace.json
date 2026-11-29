@@ -26,12 +26,6 @@
       "version": "2.0.0"
     },
     {
-      "name": "klasseledelse",
-      "source": "./plugins/klasseledelse",
-      "description": "Planlægning og vurdering af lektioner og moduler, så alle elever deltager: deltagelseskort, konkrete omskrivninger og principper holdt op mod forskningen.",
-      "version": "1.16.1"
-    },
-    {
       "name": "cl-oevelser",
       "displayName": "CL-øvelser",
       "source": "./plugins/cl-oevelser",
@@ -55,8 +49,8 @@
       "name": "modulplanlaegger",
       "displayName": "Modulplanlægger",
       "source": "./plugins/modulplanlaegger",
-      "description": "Planlægning af forløb og modulrækker ud fra didaktisk viden: mål, progression, arbejdsformer, evaluering og fagdidaktik, med videresendelse til de andre plugins.",
-      "version": "0.6.0"
+      "description": "Planlægning af undervisning i dansk gymnasieundervisning ud fra didaktik og klasseledelse: forløb og modulrækker, lektioner og moduler, hvor alle elever deltager, og vurdering af lærerens egne planer, med videresendelse til bloom, cl, dagsorden og blooket. Holder også undervisningsbeskrivelsen og dækningen af læreplanen ajour efter UVM's krav.",
+      "version": "1.0.0"
     }
   ]
 }

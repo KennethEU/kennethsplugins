@@ -1,14 +1,3 @@
----
-name: klasseledelse-vurder-plan
-description: "Vurderer en eksisterende lektions- eller modulplan i gymnasiet med deltagelseskort og foreslår konkrete omskrivninger, så alle elever kommer med. Brug når læreren siger \"vurdér min lektionsplan\", \"kig på min plan\", \"hvordan får jeg alle med i den her time\", \"mine elever er passive i det her modul\", \"er min time for lærerstyret\", eller indsætter en timeplan, der skal forbedres. Brug ikke til at lave en plan fra bunden (klasseledelse-planlaeg-lektion), til at vurdere arbejdsspørgsmål (bloom), til casespil (casespil-konsistenstjek i pluginet casespilsdesigner) eller til observation af en bestemt lærer."
-argument-hint: "[lektionsplan eller modulplan]"
-allowed-tools:
-  - Read
-  - Glob
-  - Skill
-  - Write
----
-
 # Vurdér lektionsplan
 
 Giv læreren et ærligt billede af, hvem der deltager hvornår, og få konkrete forbedringer, der kan bruges i næste time.
@@ -17,7 +6,7 @@ Du giver ikke point, og du krydser ikke principper af. En plan, der bruger alle 
 
 ## Trin
 
-1. **Læs skillen** `${CLAUDE_SKILL_DIR}/../klasseledelse-principper/SKILL.md`. Læs `${CLAUDE_SKILL_DIR}/../klasseledelse-principper/references/evidens.md`, før du henviser til forskning.
+1. **Læs skillen** `regler/klasseledelse.md`. Læs `regler/evidens.md`, før du henviser til forskning.
 2. **Læs planen.** Hvis den er en fil, så læs filen. Hvis du ikke har nogen plan, så bed om den og stop.
 
 **Skal kendes:** planen. Følg "Arbejdsgang" i principperne: i hurtig-tilstand springer du Gate 1 over, læser formål, klasse og tid ud af planen eller `forloeb.md`, skriver antagelserne i én linje og afleverer den korte version. Spørgsmålet i Gate 2 bliver til den afsluttende linje.
@@ -28,7 +17,7 @@ En plan siger, hvad der sker hvornår. Der skal mindst være en rækkefølge af 
 
 Er det en materialeliste, så stil ikke spørgsmålene i Gate 1, og lav ikke et deltagelseskort. Sig i stedet:
 
-"Jeg kan se, hvad du vil arbejde med, men det her er ikke en plan, så jeg kan ikke vurdere den. Skal jeg lave en plan ud fra materialet med klasseledelse-planlaeg-lektion?"
+"Jeg kan se, hvad du vil arbejde med, men det her er ikke en plan, så jeg kan ikke vurdere den. Skal jeg lave en plan ud fra materialet med `opgaver/lektion.md`?"
 
 **VENT** på svar. Følg reglerne i "Videresendelse til andre skills".
 
@@ -74,7 +63,7 @@ Spørg kun om det, der mangler:
 8. **Tjek spørgsmålene.** Er arbejdsspørgsmålene mest på Huske/Forstå, så tilbyd at sende dem til `bloom` (vurdér spørgsmål). Nævn det ikke bare som en svaghed. Se "Videresendelse til andre skills".
 9. **Tjek lektien.** Bygger planen på, at eleverne har læst, så følg afsnittet "Elever, der ikke har læst" i principperne.
 10. **Tjek aktiviteterne.** Mangler planen en aktivitet, fx en anderledes lektieopsamling eller en diskussionsform, så tilbyd `cl` (find en øvelse). Skal hele modulet bygges op om CL, så tilbyd `cl` (kombinér øvelser til et forløb). Har planen en gruppefase på 20 minutter eller mere uden klar struktur for, hvem der gør hvad, så tilbyd `dagsorden` (lav en dagsorden). Se "Videresendelse til andre skills".
-11. **Tjek aktiviteter med computeren åben.** Kan AI løse en aktivitet ud fra opgaveteksten alene, så eleven ikke selv skal tænke? Så nævn det, og foreslå ét greb: en tænkepause på papir med lukket låg før gruppedelen, en mundtlig runde, en holdning skrevet før og efter, eller at eleverne vurderer to eller tre AI-svar, læreren har lavet på forhånd. Står AI-reglen (forbudt, tilladt, krævet) ikke i opgaven, så foreslå den. Er planen del af et forløb, så findes hele tjekket i `didaktik-principper/references/ai-og-friktion.md` i modulplanlæggeren. Evidens: **Praksis**.
+11. **Tjek aktiviteter med computeren åben.** Kan AI løse en aktivitet ud fra opgaveteksten alene, så eleven ikke selv skal tænke? Så nævn det, og foreslå ét greb: en tænkepause på papir med lukket låg før gruppedelen, en mundtlig runde, en holdning skrevet før og efter, eller at eleverne vurderer to eller tre AI-svar, læreren har lavet på forhånd. Står AI-reglen (forbudt, tilladt, krævet) ikke i opgaven, så foreslå den. Er planen del af et forløb, så findes hele tjekket i `regler/ai-og-friktion.md`. Evidens: **Praksis**.
 
 ### Sådan afleverer du
 
@@ -93,7 +82,7 @@ Under tabellen: længste strækning med L og E, første A, hvordan timen slutter
 
 - **Nu:** hvad planen gør, med henvisning til tid eller fase.
 - **Ændring:** præcis hvad der skal gøres, med færdig formulering af replikken, spørgsmålet eller opgaven.
-- **Hvorfor:** én sætning. Evidensmærker følger reglen under "Mærker" i `${CLAUDE_SKILL_DIR}/../klasseledelse-principper/references/evidens.md`.
+- **Hvorfor:** én sætning. Evidensmærker følger reglen under "Mærker" i `regler/evidens.md`.
 - **Pris:** hvad det koster i tid eller kræver af klassen, og hvad der kan fjernes i stedet.
 
 **4. Fem-succeser-tjekket.** Hvor mange gange kan den mest generte elev deltage trygt?
@@ -106,7 +95,7 @@ Under tabellen: længste strækning med L og E, første A, hvordan timen slutter
 
 Spørgsmålet står i den afsluttende linje: "Hvilke af de tre ændringer skal med i den forbedrede plan? Jeg skriver kun dem, du vælger, ind, og resten af din plan står uændret. Vil du have hele gennemgangen princip for princip, så sig til."
 
-**VENT** på svar. Skriv derefter planen om med de valgte ændringer og intet andet, i samme drejebogsformat som `klasseledelse-planlaeg-lektion`. Vil læreren have mere end de tre med, så følg "Når læreren beder om ændringer" i principperne, og sig det:
+**VENT** på svar. Skriv derefter planen om med de valgte ændringer og intet andet, i samme drejebogsformat som `opgaver/lektion.md`. Vil læreren have mere end de tre med, så følg "Når læreren beder om ændringer" i principperne, og sig det:
 
 | Tid | Læreren gør og siger | Alle elever gør | Synligt tjek | Kode | Skærm |
 |-----|----------------------|-----------------|--------------|------|-------|

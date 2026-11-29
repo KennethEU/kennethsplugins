@@ -82,5 +82,5 @@ Dalsgaard (2025) og artiklerne fra Viden.ai er læst i november 2026. Kilder og 
 ## Huller
 
 - **Erhvervsøkonomi** har intet materiale i mapperne. Der er derfor ingen fagfil.
-- **Gældende regler:** alt om bekendtgørelser, læreplaner, spørgeord og prøveformer er fra 2010 til 2012 og skal tjekkes mod gældende læreplan og vejledning efter `didaktik-planlaeg-forloeb/references/laereplaner.md` (uvm.dk). Emu.dk er kun inspiration.
-- **Nyere forskning** om fx feedback, hentning fra hukommelsen og kognitiv belastning findes ikke i mapperne. Noget af det står i `klasseledelse-principper/references/evidens.md`, herunder Direct Instruction og vejledt instruktion.
+- **Gældende regler:** alt om bekendtgørelser, læreplaner, spørgeord og prøveformer er fra 2010 til 2012 og skal tjekkes mod gældende læreplan og vejledning efter `regler/laereplaner.md` (uvm.dk). Emu.dk er kun inspiration.
+- **Nyere forskning** om fx feedback, hentning fra hukommelsen og kognitiv belastning findes ikke i mapperne. Noget af det står i `regler/evidens.md`, herunder Direct Instruction og vejledt instruktion.

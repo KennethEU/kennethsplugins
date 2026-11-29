@@ -1,8 +1,8 @@
 {
   "name": "modulplanlaegger",
   "displayName": "Modulplanlægger",
-  "description": "Planlægning af forløb og modulrækker i dansk gymnasieundervisning ud fra didaktisk viden: mål, progression, arbejdsformer, evaluering og fagdidaktik, med videresendelse til de andre skills og forløb gemt lokalt, som læreren vælger. Holder også undervisningsbeskrivelsen og dækningen af læreplanen ajour efter UVM's krav.",
-  "version": "0.6.0",
+  "description": "Planlægning af undervisning i dansk gymnasieundervisning ud fra didaktik og klasseledelse: forløb og modulrækker, lektioner og moduler, hvor alle elever deltager, og vurdering af lærerens egne planer, med videresendelse til bloom, cl, dagsorden og blooket. Holder også undervisningsbeskrivelsen og dækningen af læreplanen ajour efter UVM's krav.",
+  "version": "1.0.0",
   "author": {
     "name": "Kenneth / Marselisborg Gymnasium"
   }

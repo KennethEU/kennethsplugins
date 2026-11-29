@@ -1,6 +1,6 @@
 ---
 name: undervisningsbeskrivelse
-description: "Undervisningsbeskrivelser i gymnasiet efter UVM's krav, forløb for forløb som i Lectio: skriver og opdaterer teksten til hvert forløb (forløbsbeskrivelse, faglige mål og kernestof, særlige fokuspunkter, arbejdsformer, skriftligt arbejde), så den kan kopieres ind i Lectio og læses af eleverne, holder holdets oversigt over forløb og manglende kernestof ajour og gør beskrivelsen klar til skoleårets slut eller eksamen. Bruger kun læreplanens ordrette tekst og skelner mellem afholdt og planlagt. Brug når læreren siger \"undervisningsbeskrivelse\", \"UV-beskrivelse\", \"opdatér undervisningsbeskrivelsen\", \"skriv forløbet til Lectio\", \"forløbsbeskrivelse\", \"hvad har vi dækket\", \"mangler vi noget af kernestoffet\", \"hvad mangler holdet før eksamen\" eller \"klar til censor\". Brug ikke til at planlægge et forløb eller et modul (didaktik-planlaeg-forloeb), til lektier og modulindhold i Lectio eller til eksamensspørgsmål."
+description: "Undervisningsbeskrivelser i gymnasiet efter UVM's krav, forløb for forløb som i Lectio: skriver og opdaterer teksten til hvert forløb (forløbsbeskrivelse, faglige mål og kernestof, særlige fokuspunkter, arbejdsformer, skriftligt arbejde), så den kan kopieres ind i Lectio og læses af eleverne, holder holdets oversigt over forløb og manglende kernestof ajour og gør beskrivelsen klar til skoleårets slut eller eksamen. Bruger kun læreplanens ordrette tekst og skelner mellem afholdt og planlagt. Brug når læreren siger \"undervisningsbeskrivelse\", \"UV-beskrivelse\", \"opdatér undervisningsbeskrivelsen\", \"skriv forløbet til Lectio\", \"forløbsbeskrivelse\", \"hvad har vi dækket\", \"mangler vi noget af kernestoffet\", \"hvad mangler holdet før eksamen\" eller \"klar til censor\". Brug ikke til at planlægge et forløb eller et modul (planlaegning), til lektier og modulindhold i Lectio eller til eksamensspørgsmål."
 argument-hint: "[hold eller forløb, og hvad der skal laves: forløbstekst, mangler eller klar til eksamen]"
 allowed-tools:
   - Read
@@ -21,7 +21,7 @@ Læs `references/krav.md` første gang i en samtale. Formaterne står i `referen
 1. **Forløbet er enheden.** Én tekst pr. forløb med Lectios felter: forløbsbeskrivelse, faglige mål, særlige fokuspunkter, arbejdsformer og skriftligt arbejde. Holdsiden har kun oversigten over forløbene og det, der mangler.
 2. **Skrevet til eleverne.** Forløbsbeskrivelsen og de særlige fokuspunkter skal kunne læses af en elev. Fokuspunkterne er "det skal du kunne", skrevet ud fra modulernes mål. Ingen interne noter i Lectio-teksten. De står i boksen "Til læreren".
 3. **Afholdt og planlagt.** Lectio-teksten beskriver hele forløbet, også det planlagte. Boksen "Til læreren" siger præcist, hvilke moduler og hvilke mål der kun er planlagt. Før den endelige beskrivelse tages det ud, der ikke blev til noget (C). Et mål eller et kernestofpunkt tæller som dækket, når mindst ét afholdt modul har arbejdet med det.
-4. **Læreplanens ordrette tekst.** Faglige mål og kernestof under "Faglige mål" citeres ordret fra læreplanen (2.1 og 2.2 eller tilsvarende afsnit i fagets læreplan), adskilt i "Kernestof" og "Mål". Find læreplanen, se `${CLAUDE_SKILL_DIR}/../didaktik-planlaeg-forloeb/references/laereplaner.md`. Tjek hvert citat mod læreplanens tekst. Står der en anden ordlyd i det gamle forløb i Lectio, så skriv læreplanens.
+4. **Læreplanens ordrette tekst.** Faglige mål og kernestof under "Faglige mål" citeres ordret fra læreplanen (2.1 og 2.2 eller tilsvarende afsnit i fagets læreplan), adskilt i "Kernestof" og "Mål". Find læreplanen, se `regler/laereplaner.md` i skillen `planlaegning`. Tjek hvert citat mod læreplanens tekst. Står der en anden ordlyd i det gamle forløb i Lectio, så skriv læreplanens.
 5. **Kun ministeriets kilder om krav og form:** uvm.dk og retsinformation.dk. Kravene står i `references/krav.md`.
 6. **Ingen e-bøger.** Åbn aldrig forlagenes sider eller iBog-links (fx Systime, Columbus, Plenum, Gyldendal, Praxis) for at finde sidetal eller indhold. Heller ikke én side. Skriv i boksen, at sider mangler, og lad læreren udfylde dem. Spørg først, med præcis adresse, hvis læreren selv beder dig åbne en side.
 7. **Gæt ikke.** Står det ikke i forløbet, så skriv "ikke angivet" eller et "Tjek:"-punkt i boksen. Forløb, der kun ligger i Lectio eller i hovedet, kortlægges ikke. Skriv, at de mangler.
@@ -41,7 +41,7 @@ Vælg ud fra lærerens besked. Spørg kun, hvis det er uklart.
 
 ### Find forløbet
 
-- **Forløbet:** `forloeb.md` i lærerens forløbsmappe, eller som læreren vedhæfter eller indsætter den. Se `${CLAUDE_SKILL_DIR}/../didaktik-planlaeg-forloeb/references/forloebsmappe.md`.
+- **Forløbet:** `forloeb.md` i lærerens forløbsmappe, eller som læreren vedhæfter eller indsætter den. Se `regler/forloebsmappe.md` i skillen `planlaegning`.
 - Læs `forloeb.md`. Læs modulfilerne, når du skal bruge emner, materiale, mål eller status, der ikke står i `forloeb.md`. Er der mange moduler (over ca. 15), så sig hvor mange filer du læser, før du går i gang.
 
 ## A. Forløbsteksten

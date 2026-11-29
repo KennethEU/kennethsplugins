@@ -72,7 +72,7 @@ Vis den tilpassede struktur som tabel med én linjes anbefaling, og spørg: "Pas
 - Én linje: "Kan springes over: [et spørgsmål i arbejdsfasen]."
 - Én linje til sidst: "Sig til, hvis noget skal ændres, eller hvis du vil have planen som dida-plan til storskærmen eller en fuld drejebog."
 
-Vil læreren have dida-plan, så start `dida-plan`, og giv den planen, så den ikke spørger igen. Vil læreren have en drejebog med replikker og deltagelseskort, så start `klasseledelse-planlaeg-lektion` med planen. Er en skill ikke tilgængelig, så sig det, og fortsæt uden.
+Vil læreren have dida-plan, så start `dida-plan`, og giv den planen, så den ikke spørger igen. Vil læreren have en drejebog med replikker og deltagelseskort, så start `planlaegning` (lektion) med planen. Er en skill ikke tilgængelig, så sig det, og fortsæt uden.
 
 ---
 

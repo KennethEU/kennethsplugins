@@ -1,21 +1,10 @@
----
-name: klasseledelse-planlaeg-lektion
-description: "Planlægger en lektion eller et modul i gymnasiet, så alle elever løbende deltager: hook, aktivering, gennemgang, repetition og afslutning, med drejebog, lærerens replikker, køreplan til eleverne og printklare elevark efter ønske. Brug når læreren siger \"få alle med\", \"aktivere eleverne\", \"planlæg gennemgang af\", \"eleverne er passive\", \"klasseledelse\", \"planlæg et modul om\" eller \"planlæg en time om\" et emne uden en bestemt fagtekst. Brug ikke til en time bygget på spørgsmål til en fagtekst med Bloom-progression (bloom), til at vurdere en færdig plan (klasseledelse-vurder-plan), til at finde en enkelt CL-øvelse (cl), til næste modul i et forløb (didaktik-planlaeg-forloeb) eller til casespil."
-argument-hint: "[emne, klasse og tid]"
-allowed-tools:
-  - Read
-  - Glob
-  - Skill
-  - Write
----
-
 # Planlæg lektion, hvor alle er med
 
 Lav en lektion, hvor alle løbende gør noget fagligt, læreren kan se, og som læreren kan gennemføre uden at forberede meget mere.
 
 ## Trin
 
-1. **Læs skillen** `${CLAUDE_SKILL_DIR}/../klasseledelse-principper/SKILL.md`. Læs `${CLAUDE_SKILL_DIR}/../klasseledelse-principper/references/evidens.md`, før du henviser til forskning.
+1. **Læs skillen** `regler/klasseledelse.md`. Læs `regler/evidens.md`, før du henviser til forskning.
 
 **Skal kendes:** fag, emne eller mål, og modulets længde. Resten antager du. Følg "Arbejdsgang" i principperne: i hurtig-tilstand springer du Gate 1 og 2 over, skriver antagelserne i én linje og afleverer den korte version med det samme. Findes der en `forloeb.md`, så hent rammerne dér.
 
@@ -79,7 +68,7 @@ Hold planen inden for aktivitetsbudgettet, og skriv opgaverne præcist, jf. "Enk
 14. **Grupper:** bruger planen grupper, så lav tabellen over fremmøde nedenfor.
 15. **Sidste modul i forløbet:** lad genkaldelse og afslutning dække hele forløbet, så eleverne kobler dagens tekst til det, de har arbejdet med før.
 16. **Genkaldelse i stedet for spørgsmål:** dækker en genkaldelse, fx et tomt skema, de samme arbejdsspørgsmål på Huske/Forstå, så foreslå at erstatte dem, og sig det tydeligt. Eleverne skal bagefter tjekke deres svar mod teksten.
-17. **AI og computeren åben:** kan AI løse en aktivitet eller lektien ud fra opgaveteksten alene, så eleven ikke selv skal tænke? Så byg ét greb ind i fasen: en tænkepause på papir med lukket låg før gruppedelen, en mundtlig runde, en holdning skrevet før og efter, eller at eleverne vurderer to eller tre AI-svar, læreren har lavet på forhånd. Skriv AI-reglen (forbudt, tilladt, krævet) i opgaven. Er modulet del af et forløb, så findes hele tjekket i `didaktik-principper/references/ai-og-friktion.md` i modulplanlæggeren. Skriv intet om det til læreren, hvis alt består. Evidens: **Praksis**.
+17. **AI og computeren åben:** kan AI løse en aktivitet eller lektien ud fra opgaveteksten alene, så eleven ikke selv skal tænke? Så byg ét greb ind i fasen: en tænkepause på papir med lukket låg før gruppedelen, en mundtlig runde, en holdning skrevet før og efter, eller at eleverne vurderer to eller tre AI-svar, læreren har lavet på forhånd. Skriv AI-reglen (forbudt, tilladt, krævet) i opgaven. Er modulet del af et forløb, så findes hele tjekket i `regler/ai-og-friktion.md`. Skriv intet om det til læreren, hvis alt består. Evidens: **Praksis**.
 
 ### Sådan afleverer du
 
@@ -99,7 +88,7 @@ Det er den, læreren får, medmindre læreren beder om den grundige udgave:
 5. **Kun ved problemer:** én linje, hvis aktivitetsbudgettet er overskredet, tiden er stram, eller en genert elev har færre end fem trygge deltagelser. Én linje "Tjek: ...", hvis drejebogen har tal, aktuelle forhold eller definitioner, der er mærket "(tjek)", jf. "Fakta, tal og aktuelle forhold" i principperne.
 6. **Én afsluttende linje:** "Sig til, hvis noget skal ændres, eller hvis du vil have forventede svar til spørgsmålene, instruktionsslides, deltagelseskort, fremmødetabel med printliste, elevark til print eller planen som dida-plan til storskærmen." Mangler planen en aktivitet, eller har den en gruppefase på 20 minutter eller mere, hvor eleverne arbejder selv, så nævn `cl` (find en øvelse) eller `dagsorden` (lav en dagsorden) i samme linje.
 
-Skriv ikke begrundelser eller optællinger i den korte version, medmindre læreren spørger hvorfor. Evidensmærker følger reglen under "Mærker" i `${CLAUDE_SKILL_DIR}/../klasseledelse-principper/references/evidens.md`.
+Skriv ikke begrundelser eller optællinger i den korte version, medmindre læreren spørger hvorfor. Evidensmærker følger reglen under "Mærker" i `regler/evidens.md`.
 
 #### Grundig udgave (på opfordring)
 
@@ -143,7 +132,7 @@ Afslut med den ene linje fra den korte version. Beder læreren om ændringer, s�
 
 Tilbuddet om materialer står i den afsluttende linje. Nævn dér de ark, planen konkret bruger: skemaer, ekspertkort eller skriveark. Lav ikke materialer, før læreren har sagt ja.
 
-Siger læreren ja, så læs `${CLAUDE_SKILL_DIR}/references/materialer.md`, og:
+Siger læreren ja, så læs `regler/materialer.md`, og:
 
 1. Lav kun det, læreren har sagt ja til, og kun de ark, planen bruger, så de kan printes uden redigering. Brug en dokumentskill som `docx`, hvis den er tilgængelig. Ellers skriv arkene i chatten, og sig det.
 2. Lav lærerpakken som en særskilt fil med facit, så facit ikke ryger med ud til eleverne, og del elevarkene i printfiler efter modtager.

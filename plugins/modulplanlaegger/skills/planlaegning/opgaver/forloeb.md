@@ -1,28 +1,10 @@
----
-name: didaktik-planlaeg-forloeb
-description: "Modulplanlægger: planlægger forløb i gymnasiet ud fra didaktisk viden, med fire indgange: hele modulrækken, kom i gang med et nyt forløb, næste modul i et igangværende forløb eller vurdering af lærerens egen skitse. Afklarer mål og læreplan, foreslår ramme, progression og evaluering, tjekker aktiviteter med computeren åben for AI, sender modulerne videre til andre skills og gemmer forløbet lokalt, som læreren vælger. Brug når læreren siger \"planlæg et forløb\", \"modulrække\", \"modulplan\", \"nyt forløb om\", \"næste modul i forløbet\", \"modul 3 i mit forløb\", \"kig på min skitse\", \"vurdér mit forløb\" eller vil have didaktisk sparring på et forløb. Brug ikke til et enkeltstående modul uden et forløb (klasseledelse-planlaeg-lektion), til at vurdere en lektion for deltagelse (klasseledelse-vurder-plan), til en time om en fagtekst (bloom), til et forløb af CL-øvelser (cl), til undervisningsbeskrivelser (undervisningsbeskrivelse) eller til casespil."
-argument-hint: "[fag, niveau, emne og antal moduler]"
-allowed-tools:
-  - Read
-  - Glob
-  - Skill
-  - Write
-  - Edit
-  - WebFetch
-  - Bash(curl:*)
-  - Bash(mkdir:*)
-  - Bash(pdftotext:*)
-  - Bash(pdf2txt.py:*)
-  - Bash(python3:*)
----
-
 # Planlæg et forløb
 
 Lav et forløb, der kan begrundes didaktisk, har en tydelig progression og kan sendes videre til de skills, der laver de enkelte moduler. Denne skill ejer forløbsniveauet. Den skriver ikke selv drejebøger, spørgsmål eller slides.
 
 ## Trin
 
-1. **Læs** `${CLAUDE_SKILL_DIR}/../didaktik-principper/SKILL.md`. Læs referencefilerne derfra, når et trin har brug for dem. Læs ikke alle på én gang. Stier som `references/planlaegning.md` nedenfor ligger i `didaktik-principper`. Denne skills egne filer skrives `${CLAUDE_SKILL_DIR}/references/...`.
+1. **Læs** `regler/didaktik.md`. Læs referencefilerne derfra, når et trin har brug for dem. Læs ikke alle på én gang. Referencefilerne ligger i `regler/`, fx `regler/planlaegning.md`.
 2. **Vælg indgang.** Der er fire. Vælg ud fra lærerens besked, og spørg kun, hvis det er uklart: "Vil du planlægge hele forløbet nu, eller bare komme i gang med første modul?"
 
 | Indgang | Når læreren | Vej gennem trinene |
@@ -34,13 +16,13 @@ Lav et forløb, der kan begrundes didaktisk, har en tydelig progression og kan s
 
 Ved B og C ligger detaljerne for de senere moduler ikke fast. Sig det, og fasthold rammen, så modulerne stadig hænger sammen.
 
-**Skal kendes:** fag og niveau, emne og omtrentligt antal moduler. Følg "Arbejdsgang" i `didaktik-principper`. Skal du både spørge om indgang og om hurtig eller grundig, så gør det i samme besked. I hurtig-tilstand:
+**Skal kendes:** fag og niveau, emne og omtrentligt antal moduler. Følg "Arbejdsgang" i `regler/didaktik.md`. Skal du både spørge om indgang og om hurtig eller grundig, så gør det i samme besked. I hurtig-tilstand:
 
 - **Indgang A:** vis rammen i få linjer og modulrækken i samme svar (Gate 1, 2 og 3 samlet), og spørg én gang, om noget skal ændres.
 - **Indgang B:** vis den korte ramme, skitsen og modul 1 i samme svar.
 - **Indgang C:** findes forløbet (`forloeb.md`), og har læreren allerede skrevet, hvordan sidste modul gik, så spring spørgsmålet over.
 - **Indgang D:** står fag, niveau og mål i skitsen, så spring spørgsmålene over, og vurdér med det samme.
-- Skriv antagelserne i én linje øverst. Hent læreplanen, hvis det kan gøres hurtigt (se `references/laereplaner.md`). Ellers skriv "Læreplan: ikke tjekket".
+- Skriv antagelserne i én linje øverst. Hent læreplanen, hvis det kan gøres hurtigt (se `regler/laereplaner.md`). Ellers skriv "Læreplan: ikke tjekket".
 - Gate 4 bliver til én linje, der foreslår den skill, der passer bedst til det første modul.
 - Gate 5: ligger forløbet allerede et sted, så gem uden at spørge, og sig, hvor det ligger. Ellers spørg, hvor forløbene skal ligge.
 
@@ -54,12 +36,12 @@ Spørg kun om det, læreren ikke allerede har sagt:
 
 1. **Fag, niveau og klasse:** fx samfundsfag A, 2.g. Studieretning, hvis den betyder noget.
 2. **Emne og omfang:** antal moduler, modullængde og omtrentlig placering i skoleåret.
-3. **Mål og læreplan:** hvilke faglige mål og kernestofområder skal forløbet dække? Tilbyd at hente den nyeste version af læreplan og vejledning fra uvm.dk, eller brug den, læreren giver dig. Det står i `${CLAUDE_SKILL_DIR}/references/laereplaner.md`. Ligger de allerede i `_laereplaner/` i en forløbsmappe, så tjek blot, om der er kommet en nyere version. Brug aldrig regler fra referencefilerne i `didaktik-principper` som gældende.
-4. **Forudsætninger:** hvad har klassen haft før, og hvordan er klassen? Brug spørgsmålene i `references/elevforudsaetninger.md`, men stil højst tre.
+3. **Mål og læreplan:** hvilke faglige mål og kernestofområder skal forløbet dække? Tilbyd at hente den nyeste version af læreplan og vejledning fra uvm.dk, eller brug den, læreren giver dig. Det står i `regler/laereplaner.md`. Ligger de allerede i `_laereplaner/` i en forløbsmappe, så tjek blot, om der er kommet en nyere version. Brug aldrig regler fra referencefilerne i `regler/didaktik.md` som gældende.
+4. **Forudsætninger:** hvad har klassen haft før, og hvordan er klassen? Brug spørgsmålene i `regler/elevforudsaetninger.md`, men stil højst tre.
 5. **Afslutning og evaluering:** skal forløbet ende i et produkt, en prøve, en aflevering eller en mundtlig præsentation?
 6. **Samspil og materialer:** er der et andet fag med, og er der en lærebog eller materialer, der skal bruges? Åbn aldrig forlagenes sider eller iBog-links (fx Systime, Columbus, Plenum, Gyldendal, Praxis) for at finde sidetal eller indhold. Spørg læreren. Beder læreren dig selv åbne en side, så spørg først med præcis adresse.
 
-**Hvor forløbet gemmes:** lokalt hos læreren, som læreren vælger: i en mappe på computeren, hvis du har filadgang, ellers som `forloeb.md`, læreren selv gemmer. Læs `${CLAUDE_SKILL_DIR}/references/forloebsmappe.md`. Spørg, hvor og hvordan forløbene skal ligge, hvis det ikke er klart. Søg efter tidligere forløb for samme klasse (i en mappe med `**/forloeb.md`, eller bed læreren vedhæfte dem), og brug dem til at se, hvad klassen har haft, og hvilke mål der allerede er dækket. Bed læreren bekræfte det, du finder.
+**Hvor forløbet gemmes:** lokalt hos læreren, som læreren vælger: i en mappe på computeren, hvis du har filadgang, ellers som `forloeb.md`, læreren selv gemmer. Læs `regler/forloebsmappe.md`. Spørg, hvor og hvordan forløbene skal ligge, hvis det ikke er klart. Søg efter tidligere forløb for samme klasse (i en mappe med `**/forloeb.md`, eller bed læreren vedhæfte dem), og brug dem til at se, hvad klassen har haft, og hvilke mål der allerede er dækket. Bed læreren bekræfte det, du finder.
 
 Resten antager du og skriver tydeligt i Gate 2, så læreren kan rette det.
 
@@ -69,7 +51,7 @@ Resten antager du og skriver tydeligt i Gate 2, så læreren kan rette det.
 
 Re-ground: "Vi er ved **Gate 2**. Her er den didaktiske ramme, før jeg laver modulrækken."
 
-Læs `references/planlaegning.md`, `references/progression.md`, `references/dannelse-og-faglighed.md` og fagfilen i `references/fag/`, hvis der er en. Findes `references/fag/samfundsfag-polis.md`, så læs den også ved samfundsfag. Er faget erhvervsøkonomi eller et fag uden fagfil, så sig, at fagdidaktikken mangler, og brug de almene principper.
+Læs `regler/planlaegning.md`, `regler/progression.md`, `regler/dannelse-og-faglighed.md` og fagfilen i `regler/fag/`, hvis der er en. Findes `regler/fag/samfundsfag-polis.md`, så læs den også ved samfundsfag. Er faget erhvervsøkonomi eller et fag uden fagfil, så sig, at fagdidaktikken mangler, og brug de almene principper.
 
 Vis rammen kort:
 
@@ -77,7 +59,7 @@ Vis rammen kort:
 - **Slutkompetence:** hvad kan eleverne bagefter, som de ikke kunne før? Skriv det som en synlig handling.
 - **Faglige mål:** de mål fra læreplanen, forløbet dækker, citeret ordret med afsnitsnummer fra den hentede læreplan, eller med lærerens ordlyd. Brug vejledningens uddybning og eksempler, når de passer til forløbet, og skriv versionen af læreplan og vejledning.
 - **Tilgang:** induktiv eller deduktiv start, og om indholdet vælges ud fra faget, en aktuel udfordring eller begge. Anbefal én og begrund kort.
-- **Progressionslinje:** hvordan selvstændighed, niveau og arbejdsformer udvikler sig fra første til sidste modul. Start med høj styring ved nyt og svært stof, og aftrap den, når klassen kan stoffet, jf. "Styring og forhåndsviden" i `didaktik-principper`. Læg de centrale begreber hver for sig først og saml dem senere, jf. "Dele før helhed" i `references/progression.md`. Læg spredt genkaldelse og blandede opgaver ind efter "Øvelse over tid" i samme fil.
+- **Progressionslinje:** hvordan selvstændighed, niveau og arbejdsformer udvikler sig fra første til sidste modul. Start med høj styring ved nyt og svært stof, og aftrap den, når klassen kan stoffet, jf. "Styring og forhåndsviden" i `regler/didaktik.md`. Læg de centrale begreber hver for sig først og saml dem senere, jf. "Dele før helhed" i `regler/progression.md`. Læg spredt genkaldelse og blandede opgaver ind efter "Øvelse over tid" i samme fil.
 - **Evaluering:** én formativ evaluering midt i forløbet, der kan ændre resten, og den afsluttende evaluering. Mål, aktiviteter og evaluering skal pege samme vej.
 - **Antagelser:** det, du har antaget om klassen og rammerne.
 
@@ -91,7 +73,7 @@ Spørg: "Passer rammen, eller skal formål, tilgang eller evaluering ændres?"
 
 Re-ground: "Vi er ved **Gate 3**. Her er modulrækken."
 
-Læs `references/arbejdsformer-og-vejledning.md` og `references/evaluering.md`. Lav én række pr. modul:
+Læs `regler/arbejdsformer-og-vejledning.md` og `regler/evaluering.md`. Lav én række pr. modul:
 
 | # | Tema | Mål for modulet | Arbejdsform og læringsrum | Stillads og støtte | Evaluering eller tjek | Lektie og hvorfor den er nødvendig |
 |---|------|-----------------|---------------------------|--------------------|-----------------------|-----------------------------------|
@@ -109,9 +91,9 @@ Regler:
 Under tabellen:
 
 - **Progression:** hvad bliver sværere eller mere selvstændigt fra modul til modul?
-- **Tjekliste:** gå den samlede tjekliste i `didaktik-principper/SKILL.md` igennem, og skriv kun de punkter, der ikke er opfyldt, med et forslag til rettelse.
-- **Praksisgreb:** tjek rækken mod faldgruberne i `references/praksisgreb.md`, og nævn kun dem, der rammer.
-- **AI-tjek:** har et modul aktiviteter med computeren åben, lektier eller skriftligt arbejde, så gå tjekket i `references/ai-og-friktion.md` igennem. Kan AI løse en aktivitet for eleven, så skriv aktiviteten med ét konkret greb, fx en tænkepause på papir, en mundtlig runde eller et af de otte greb. Skriv intet, hvis alt består.
+- **Tjekliste:** gå den samlede tjekliste i `regler/didaktik.md`/SKILL.md` igennem, og skriv kun de punkter, der ikke er opfyldt, med et forslag til rettelse.
+- **Praksisgreb:** tjek rækken mod faldgruberne i `regler/praksisgreb.md`, og nævn kun dem, der rammer.
+- **AI-tjek:** har et modul aktiviteter med computeren åben, lektier eller skriftligt arbejde, så gå tjekket i `regler/ai-og-friktion.md` igennem. Kan AI løse en aktivitet for eleven, så skriv aktiviteten med ét konkret greb, fx en tænkepause på papir, en mundtlig runde eller et af de otte greb. Skriv intet, hvis alt består.
 - **Evidens:** sæt et mærke, når læreren spørger hvorfor, eller når et valg koster noget.
 
 Spørg: "Passer modulrækken, eller skal noget flyttes, slås sammen eller ændres?"
@@ -126,7 +108,7 @@ Foreslå konkret, pr. modul, hvilken skill der passer. Foreslå kun dem, modulet
 
 | Behov i modulet | Skill |
 |-----------------|-------|
-| Drejebog for et modul, hvor alle er med | `klasseledelse-planlaeg-lektion` |
+| Drejebog for et modul, hvor alle er med | `opgaver/lektion.md` |
 | Tre-faset time om en fagtekst | `bloom` (planlæg en time) |
 | Arbejdsspørgsmål eller lektiespørgsmål til en tekst | `bloom` (spørgsmål til en tekst eller lektiespørgsmål) |
 | En CL-øvelse eller et modul med CL | `cl` (find en øvelse eller kombinér øvelser til et forløb) |
@@ -144,7 +126,7 @@ Spørg: "Hvilket modul og hvilken skill vil du starte med?"
 
 Tilbyd at gemme forløbet, og sig hvor: i en mappe (stien) eller som `forloeb.md`, læreren selv gemmer. Skriv intet uden et ja.
 
-- Opret forløbets undermappe og `forloeb.md` (eller giv læreren `forloeb.md`) efter skabelonen i `references/forloebsmappe.md`, med rammen og modulrækken.
+- Opret forløbets undermappe og `forloeb.md` (eller giv læreren `forloeb.md`) efter skabelonen i `regler/forloebsmappe.md`, med rammen og modulrækken.
 - Opret en modulside eller modulfil for hvert modul, der er planlagt i detaljer, fx "Modul 01: <tema>" eller `modul-01-<tema>.md`.
 - Laver en anden skill materialer til et modul, så gemmer den dem selv ved forløbet (i mappen med modulnummeret først i filnavnet). Gem derfor forløbet, før du sender et modul videre, hvis læreren har sagt ja til at gemme.
 - **Ved indgang B:** sæt status til "foreløbig ramme", skriv de senere moduler som skitse i rækken, og opret kun siden eller filen for modul 1. Sig til læreren, at næste modul kan planlægges med "planlæg næste modul i [forløbets titel]".
@@ -155,11 +137,11 @@ Tilbyd at gemme forløbet, og sig hvor: i en mappe (stien) eller som `forloeb.md
 Re-ground: "Vi fortsætter et forløb, du er i gang med."
 
 1. **Find forløbet.** Søg efter `forloeb.md` i mappen, eller bed læreren vedhæfte den, og læs den. Er der flere forløb, der kan passe, så spørg, hvilket. Findes forløbet ingen steder, så bed læreren om en kort beskrivelse af rammen og de moduler, der er afholdt, og tilbyd at gemme forløbet ud fra den. Find ikke på tidligere moduler.
-2. **Spørg kort (VENT på svar):** Hvordan gik sidste modul? Nåede klassen det planlagte? Var der noget, eleverne ikke forstod? Brug svaret som formativ evaluering, jf. `references/evaluering.md`.
+2. **Spørg kort (VENT på svar):** Hvordan gik sidste modul? Nåede klassen det planlagte? Var der noget, eleverne ikke forstod? Brug svaret som formativ evaluering, jf. `regler/evaluering.md`.
 3. **Justér skitsen.** Ret de kommende moduler, hvis klassen er foran eller bagud, og sig, hvad du har ændret, og hvorfor. Er forløbet planlagt med indgang B, så gør rammen færdig nu, fx med læreplan, vejledning og evaluering, hvis det mangler. Står der "ikke tjekket" ved læreplanen i forløbet, så tilbyd at hente den.
 4. **Planlæg næste modul i detaljer** efter reglerne i Gate 3, og vis det som én række i samme tabel. Tjek, at det bygger på sidste modul og peger mod slutkompetencen.
 
-**VENT** på OK. Fortsæt derefter med Gate 4 for modulet og Gate 5. Ved gem følges "Når forløbet fortsættes" i `references/forloebsmappe.md`: log, status, rettelser i rækken og en ny modulside eller modulfil.
+**VENT** på OK. Fortsæt derefter med Gate 4 for modulet og Gate 5. Ved gem følges "Når forløbet fortsættes" i `regler/forloebsmappe.md`: log, status, rettelser i rækken og en ny modulside eller modulfil.
 
 ## Vurdér en skitse (indgang D)
 
@@ -167,12 +149,12 @@ Re-ground: "Du har en skitse. Jeg vurderer den ud fra didaktikken og retter inte
 
 1. **Find skitsen.** Læreren indsætter den eller peger på en fil. Læs den. Mangler der en skitse, så bed om den og stop.
 2. **Spørg kun om det, der mangler (VENT på svar).** Højst tre spørgsmål: fag og niveau, hvad eleverne skal kunne bagefter, og om noget er et bevidst valg, der ikke skal ændres. Står det i skitsen, så spring over.
-3. **Læs principperne,** som Gate 2 og 3 gør: planlægning, progression, arbejdsformer, evaluering og fagfilen. Har skitsen aktiviteter med computeren åben, lektier eller skriftligt arbejde, så læs også `references/ai-og-friktion.md`.
-4. **Vurdér.** Gå den samlede tjekliste i `didaktik-principper/SKILL.md`, faldgruberne i `references/praksisgreb.md` og tjekket i `references/ai-og-friktion.md` igennem. Er skitsen et helt forløb, så se også på progressionen og på, om evalueringen kan ændre resten. Er den ét modul, så se på målet, styringen og om aktiviteterne træner målet.
+3. **Læs principperne,** som Gate 2 og 3 gør: planlægning, progression, arbejdsformer, evaluering og fagfilen. Har skitsen aktiviteter med computeren åben, lektier eller skriftligt arbejde, så læs også `regler/ai-og-friktion.md`.
+4. **Vurdér.** Gå den samlede tjekliste i `regler/didaktik.md`/SKILL.md`, faldgruberne i `regler/praksisgreb.md` og tjekket i `regler/ai-og-friktion.md` igennem. Er skitsen et helt forløb, så se også på progressionen og på, om evalueringen kan ændre resten. Er den ét modul, så se på målet, styringen og om aktiviteterne træner målet.
 5. **Aflever kort.** Start med én til to sætninger om, hvad der holder. Skriv derefter kun de punkter, der ikke holder, højst fem og det vigtigste først. For hvert punkt: hvad skitsen gør nu, en konkret ændring og hvorfor (med evidensmærke, når valget koster noget). Skel mellem problem og bevidst valg.
 6. **Tilbyd næste skridt:** "Skal jeg rette skitsen, eller vil du gemme den som forløb?" **VENT** på svar. Retter du, så følg reglerne i Gate 3 og vis resultatet i samme tabel. Gem efter Gate 5.
 
-Skal en enkelt lektion vurderes for, om alle elever er med, så tilbyd `klasseledelse-vurder-plan`.
+Skal en enkelt lektion vurderes for, om alle elever er med, så tilbyd `opgaver/vurder-plan.md`.
 
 ## Når læreren beder om ændringer
 

@@ -803,7 +803,7 @@ Engelsk: Team-Pair-Solo. **Grundlag:** navnet i kilde 3, trinene efter lærerbes
 
 **SPIL:** S stærk, P stærk, I stærk (sidste trin er alene), L middel i gruppen.
 
-**Skærpelse:** brug en turregel i gruppen, fx at alle skal foreslå ét trin. Passer til jeg viser, vi gør, I gør i `klasseledelse-principper`.
+**Skærpelse:** brug en turregel i gruppen, fx at alle skal foreslå ét trin. Passer til jeg viser, vi gør, I gør i `planlaegning` (klasseledelse).
 
 **Fagidéer:**
 - Samfundsfag: anvend en analysemodel på tre cases.
@@ -937,7 +937,7 @@ Spansk: Parada de tres minutos, efter Pere Pujolàs. **Grundlag:** kilde 16, tri
 
 **SPIL:** S middel (stærk i de tre minutter, men i trin 3 taler én gruppe ad gangen), P middel, I middel, L middel.
 
-**Skærpelse:** lad holdet trække, hvem der stiller spørgsmålet, så alle skal kunne forklare det. Passer som aktivering inde i en gennemgang efter `klasseledelse-principper`.
+**Skærpelse:** lad holdet trække, hvem der stiller spørgsmålet, så alle skal kunne forklare det. Passer som aktivering inde i en gennemgang efter `planlaegning` (klasseledelse).
 
 **Fagidéer:**
 - Samfundsfag: efter en gennemgang af en model eller teori.

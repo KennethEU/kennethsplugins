@@ -1,6 +1,6 @@
 ---
 name: dida-plan
-description: "Omsætter en lektions- eller modulplan til en JSON-fil, der kan uploades på dida.dk/plan og vises på storskærm med køreplan, opgaver og timer, som eleverne følger i de elevaktive faser. Planen bruges ved siden af lærerens slides, som stadig bærer fagbegreber, figurer og billeder. Brug når læreren siger \"lav en dida-plan\", \"lav planen til dida\", \"vis planen på storskærm\", \"JSON til dida.dk/plan\", eller siger ja til tilbuddet fra en anden skill. Brug ikke til at lave selve planen fra bunden (klasseledelse-planlaeg-lektion), til PowerPoint-slides eller til en udretterdagsorden til gruppearbejde på elevernes telefoner (dagsorden i pluginet udretterdagsorden)."
+description: "Omsætter en lektions- eller modulplan til en JSON-fil, der kan uploades på dida.dk/plan og vises på storskærm med køreplan, opgaver og timer, som eleverne følger i de elevaktive faser. Planen bruges ved siden af lærerens slides, som stadig bærer fagbegreber, figurer og billeder. Brug når læreren siger \"lav en dida-plan\", \"lav planen til dida\", \"vis planen på storskærm\", \"JSON til dida.dk/plan\", eller siger ja til tilbuddet fra en anden skill. Brug ikke til at lave selve planen fra bunden (planlaegning), til PowerPoint-slides eller til en udretterdagsorden til gruppearbejde på elevernes telefoner (dagsorden i pluginet udretterdagsorden)."
 argument-hint: "[plan eller drejebog]"
 allowed-tools:
   - Read
@@ -16,7 +16,7 @@ Lav en fil, klassen kan følge med i på storskærmen. Planen skal være enkel, 
 
 ## Trin
 
-1. **Find planen.** Brug planen fra samtalen, eller læs filen, hvis du får en. Har du ingen plan, så bed om den, eller tilbyd at lave den med `klasseledelse-planlaeg-lektion`, og stop. Siger læreren ja, så start den skill. Er den en liste over tekster og sider uden faser, så find ikke på faser. Sig det, og spørg.
+1. **Find planen.** Brug planen fra samtalen, eller læs filen, hvis du får en. Har du ingen plan, så bed om den, eller tilbyd at lave den med `planlaegning` (lektion), og stop. Siger læreren ja, så start den skill. Er den en liste over tekster og sider uden faser, så find ikke på faser. Sig det, og spørg.
 
 ### Hurtig vej: godkendt plan
 
@@ -47,7 +47,7 @@ Spørg: "Passer trinene?"
 
 - **Ét trin pr. fase i planen,** plus pause. Læg ikke ekstra trin til, og læg overgange ind i det trin, de hører til.
 - **Skifter skærmen midt i en fase,** så del fasen i to trin, men kun hvis det ikke giver mere end ca. 6 trin i et modul på 90 minutter. Ellers skriv skiftet i opgaven, fx "Efter 6 minutter: én computer pr. par".
-- **Har planen mange flere trin end det,** så sig, at den ser ud til at overskride aktivitetsbudgettet i `klasseledelse-principper`, og spørg, om den skal forenkles først.
+- **Har planen mange flere trin end det,** så sig, at den ser ud til at overskride aktivitetsbudgettet i `planlaegning` (klasseledelse), og spørg, om den skal forenkles først.
 - **`instruction` er skrevet til eleverne,** med "du" eller "I", i korte linjer. Det er opgaven, færdigformuleret, så de kan gå i gang uden at spørge.
 - **`teacherNote` er til læreren:** replikker, hvad man skal gå efter, og hvad der kan skæres. Alt, hvad klassen ikke skal se, hører til her.
 - **`doneWhen`** er noget, eleverne selv kan se, fx "Kædearket er udfyldt".

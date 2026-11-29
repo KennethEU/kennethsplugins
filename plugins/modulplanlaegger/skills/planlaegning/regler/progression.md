@@ -18,7 +18,7 @@ Progression er svaret på "hvad vil det sige at blive bedre i mit fag?". Den ska
 
 ## Dele før helhed (Direct Instruction)
 
-Direct Instruction underviser i enkelte begreber hver for sig og samler dem derefter i stadig mere komplekse anvendelser, med fast repetition af det tidligere. Effekten af programmerne var større, jo længere og jo mere eleverne arbejdede med dem. **Praksis** for gymnasiet, kilder i `klasseledelse-principper/references/evidens.md`.
+Direct Instruction underviser i enkelte begreber hver for sig og samler dem derefter i stadig mere komplekse anvendelser, med fast repetition af det tidligere. Effekten af programmerne var større, jo længere og jo mere eleverne arbejdede med dem. **Praksis** for gymnasiet, kilder i `regler/evidens.md`.
 
 - Læg de centrale begreber hver for sig i de første moduler, og saml dem i analyse og diskussion senere.
 - Hent tidligere begreber frem i hvert modul.
@@ -27,7 +27,7 @@ Direct Instruction underviser i enkelte begreber hver for sig og samler dem dere
 
 ## Øvelse over tid
 
-Kilder og mærker står i `klasseledelse-principper/references/evidens.md` under HLP 16.
+Kilder og mærker står i `regler/evidens.md` under HLP 16.
 
 - **Spredt genkaldelse:** læg korte genkaldelser af tidligere stof ind i modulrækken med pauser imellem, ikke kun i et repetitionsmodul til sidst. Tommelfingerregel: lad der gå 10 til 20 % af tiden frem til eksamen mellem gentagelserne (**Moderat**).
 - **Blandede opgaver:** når begreberne er lært hver for sig, så læg et modul eller en øvelse, hvor eleverne skal skelne mellem dem, der let forveksles, fx velfærdsmodeller eller ideologier fra flere forløb. Sig til eleverne, at det føles langsommere (**Moderat**).

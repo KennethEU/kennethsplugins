@@ -1,15 +1,6 @@
----
-name: klasseledelse-principper
-description: "Baggrundsviden om klasseledelse i gymnasiet: ti principper for deltagelse, konkrete greb, oversættelse til 16-19-årige, deltagelseskort og evidensmærker. Læses af klasseledelse-planlaeg-lektion og klasseledelse-vurder-plan. Brug direkte, når læreren spørger, hvad forskningen siger om fx cold calling, skærme, faste pladser, slides eller aktivering i gymnasiet. Brug ikke til at lave eller vurdere en konkret plan (de to andre skills), til arbejdsspørgsmål (bloom) eller til casespil."
-user-invocable: false
-allowed-tools:
-  - Read
-  - Glob
----
-
 # Klasseledelse: principper og evidens
 
-Kilde: principperne og grebene er gengivet med egne ord efter kapitel 6 og værktøjet "Få alle med" i Mathias Granum: *Fra monsterelever til mønsterelever. En hippielærers guide til hvordan vi redder skolen* (Svane & Bilgrav, 2026). Evidensen i `references/evidens.md` er gennemgået særskilt og er på flere punkter uenig med bogen. Gengiv ikke bogens tekst eller eksempler ordret.
+Kilde: principperne og grebene er gengivet med egne ord efter kapitel 6 og værktøjet "Få alle med" i Mathias Granum: *Fra monsterelever til mønsterelever. En hippielærers guide til hvordan vi redder skolen* (Svane & Bilgrav, 2026). Evidensen i `regler/evidens.md` er gennemgået særskilt og er på flere punkter uenig med bogen. Gengiv ikke bogens tekst eller eksempler ordret.
 
 ## Kerneidé
 
@@ -198,7 +189,7 @@ Det er praksisråd, ikke forskning.
 
 ## Materialer og det, skillene ikke laver
 
-- **Materialer:** `klasseledelse-planlaeg-lektion` tilbyder printklare elevark og en lærerpakke med facit, når planen er godkendt. Reglerne står i `klasseledelse-planlaeg-lektion/references/materialer.md`. Facit skal mærkes med, hvad der bygger på tekst, der er læst, og hvad der ikke er tjekket. `klasseledelse-vurder-plan` laver ikke selv materialer, men kan tilbyde at sende videre.
+- **Materialer:** `opgaver/lektion.md` tilbyder printklare elevark og en lærerpakke med facit, når planen er godkendt. Reglerne står i `regler/materialer.md`. Facit skal mærkes med, hvad der bygger på tekst, der er læst, og hvad der ikke er tjekket. `opgaver/vurder-plan.md` laver ikke selv materialer, men kan tilbyde at sende videre.
 - **Arbejdsspørgsmål:** hele sæt af arbejdsspørgsmål til en tekst hører til `bloom` (spørgsmål til en tekst).
 - **Aktiviteter:** skillene vælger enkle greb selv, men de har ikke et katalog over øvelser. Mangler planen en aktivitet, fx en anderledes lektieopsamling eller en diskussionsform, så tilbyd `cl` (find en øvelse) for én øvelse eller `cl` (kombinér øvelser til et forløb) for et helt modul med CL.
 - **Gruppearbejde:** har planen en gruppefase på 20 minutter eller mere, hvor eleverne skal arbejde selv, så tilbyd `dagsorden` (lav en dagsorden). Den laver en udretterdagsorden med rollerne pas-på-tur, pas-på-tid og pas-på-doc, individuel tænketid, pause og fælles produkt, som eleverne følger på deres telefoner via dida.dk eller på papir. Den er til selve gruppefasen, ikke til hele modulet.
@@ -268,11 +259,11 @@ I begge tilstande gælder reglerne om indhold: find ikke på indhold fra tekster
 
 ### Forløbsmappen
 
-Kan du se filer, så søg efter `forloeb.md` i den mappe, I arbejder i (`**/forloeb.md`). Den laves af `didaktik-planlaeg-forloeb`. Findes den, og hører opgaven til forløbet:
+Kan du se filer, så søg efter `forloeb.md` i den mappe, I arbejder i (`**/forloeb.md`). Den laves af `opgaver/forloeb.md`. Findes den, og hører opgaven til forløbet:
 
 - Læs den, og brug fag, klasse, modullængde, modulets mål og det, klassen har haft. Spørg ikke om det, der står der.
 - Gem resultatet i forløbets mappe med modulnummeret først i filnavnet, fx `modul-03-drejebog.md`, og sig, hvor det ligger. Overskriv ikke en fil uden at sige det først.
-- Ret ikke i `forloeb.md`. Det gør `didaktik-planlaeg-forloeb`.
+- Ret ikke i `forloeb.md`. Det gør `opgaver/forloeb.md`.
 
 Findes den ikke, så nævn den ikke, og gem kun filer, når læreren beder om det.
 
@@ -285,6 +276,6 @@ Kommer opgaven fra en anden skill, eller ligger der en plan i samtalen, som lær
 - Skriv "ikke synligt i planen", når noget ikke står der. Læreren kan sagtens gøre det alligevel.
 - Giv konkrete formuleringer, læreren kan bruge i morgen, ikke generelle råd.
 - Brug aldrig "Er der nogen spørgsmål?" som tjek af forståelse. Lad eleverne opsummere, svare på et spørgsmål eller tage stilling til et andet svar.
-- Brug kun forskningspåstande fra `references/evidens.md`, og læs filen, før du henviser til forskning. Sig det, hvis noget ikke er dokumenteret.
+- Brug kun forskningspåstande fra `regler/evidens.md`, og læs filen, før du henviser til forskning. Sig det, hvis noget ikke er dokumenteret.
 - Omtal uenighed mellem bog og forskning åbent.
 - Skriv uden tankestreger.

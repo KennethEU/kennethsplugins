@@ -214,11 +214,11 @@ I begge tilstande gælder reglerne om indhold: find ikke på indhold fra tekster
 
 ### Forløbsmappen
 
-Kan du se filer, så søg efter `forloeb.md` i den mappe, I arbejder i (`**/forloeb.md`). Den laves af `didaktik-planlaeg-forloeb`. Findes den, og hører opgaven til forløbet:
+Kan du se filer, så søg efter `forloeb.md` i den mappe, I arbejder i (`**/forloeb.md`). Den laves af `planlaegning` (forløb). Findes den, og hører opgaven til forløbet:
 
 - Læs den, og brug fag, klasse, modullængde, modulets mål og det, klassen har haft. Spørg ikke om det, der står der.
 - Gem resultatet i forløbets mappe med modulnummeret først i filnavnet, fx `modul-03-drejebog.md`, og sig, hvor det ligger. Overskriv ikke en fil uden at sige det først.
-- Ret ikke i `forloeb.md`. Det gør `didaktik-planlaeg-forloeb`.
+- Ret ikke i `forloeb.md`. Det gør `planlaegning` (forløb).
 
 Findes den ikke, så nævn den ikke, og gem kun filer, når læreren beder om det.
 

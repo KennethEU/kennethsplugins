@@ -1,6 +1,6 @@
 ---
 name: cl
-description: "CL-øvelser (Cooperative Learning) til gymnasiet ud fra SPIL-principperne: find og tilpas en øvelse fra kataloget med SPIL-tjek, trin og fagligt eksempel, udvikl en ny øvelse eller gør lærerens eget gruppearbejde til CL, og kombinér flere øvelser til et modul eller forløb. Svarer også på, hvad SPIL betyder, og om noget er CL. Brug når læreren siger \"CL-øvelse\", \"cooperative learning\", \"giv mig en idé til en øvelse\", \"øvelse til lektieopsamling\", \"variation af gruppearbejde\", \"lav en ny CL-øvelse\", \"kan du gøre mit gruppearbejde til CL\", \"kombinér CL-øvelser\", \"et CL-forløb\", eller nævner en øvelse som Svar-bazar, Mix og match, Møde på midten, Kuvertleg, Fishbowl, Ekspertgrupper, Quiz og byt eller Struktureret kontrovers. Brug ikke til en hel lektion med drejebog (klasseledelse-planlaeg-lektion), spørgsmål til en fagtekst (bloom), en gruppearbejdsprotokol med roller og faser (dagsorden) eller casespil."
+description: "CL-øvelser (Cooperative Learning) til gymnasiet ud fra SPIL-principperne: find og tilpas en øvelse fra kataloget med SPIL-tjek, trin og fagligt eksempel, udvikl en ny øvelse eller gør lærerens eget gruppearbejde til CL, og kombinér flere øvelser til et modul eller forløb. Svarer også på, hvad SPIL betyder, og om noget er CL. Brug når læreren siger \"CL-øvelse\", \"cooperative learning\", \"giv mig en idé til en øvelse\", \"øvelse til lektieopsamling\", \"variation af gruppearbejde\", \"lav en ny CL-øvelse\", \"kan du gøre mit gruppearbejde til CL\", \"kombinér CL-øvelser\", \"et CL-forløb\", eller nævner en øvelse som Svar-bazar, Mix og match, Møde på midten, Kuvertleg, Fishbowl, Ekspertgrupper, Quiz og byt eller Struktureret kontrovers. Brug ikke til en hel lektion med drejebog (planlaegning), spørgsmål til en fagtekst (bloom), en gruppearbejdsprotokol med roller og faser (dagsorden) eller casespil."
 argument-hint: "[emne, formål, klasse og tid]"
 allowed-tools:
   - Read
@@ -24,4 +24,4 @@ allowed-tools:
 | Flere øvelser kombineret til et modul eller forløb | `opgaver/forloeb.md` |
 | Svar på, hvad SPIL betyder, eller om noget er CL | `regler/principper.md` |
 
-Andre skills kaldes ved navn, fx `bloom`, `dagsorden` eller `klasseledelse-planlaeg-lektion`. Brug aldrig en sti ind i en anden skills mappe.
+Andre skills kaldes ved navn, fx `bloom`, `dagsorden` eller `planlaegning` (lektion). Brug aldrig en sti ind i en anden skills mappe.

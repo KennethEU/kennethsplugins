@@ -1,15 +1,6 @@
----
-name: didaktik-principper
-description: "Baggrundsviden om didaktik til planlægning af forløb og modulrækker i gymnasiet: planlægningsmodeller, læring og motivation, arbejdsformer og vejledning, progression, evaluering, dannelse og fagligt samspil, elevforudsætninger, fagdidaktik for samfundsfag og mediefag og typiske praksisgreb og faldgruber. Læses af didaktik-planlaeg-forloeb. Brug direkte, når læreren spørger, hvad didaktikken siger om fx progression, induktiv eller deduktiv start, stilladsering, formativ evaluering eller fagligt samspil. Brug ikke til én lektion (klasseledelse-planlaeg-lektion), til spørgsmål til en tekst (bloom), til en enkelt CL-øvelse (cl) eller til casespil."
-user-invocable: false
-allowed-tools:
-  - Read
-  - Glob
----
-
 # Didaktik: principper til forløbsplanlægning
 
-Kilde: Kenneths egne noter, opgaver og refleksioner fra AAU (modul 9, 2010) og pædagogikum (2011 til 2012) samt de tekster, de bygger på. Alt er gengivet med egne ord. Dækning og huller står i `references/kilder.md`. Gengiv ikke bøgernes tekst ordret.
+Kilde: Kenneths egne noter, opgaver og refleksioner fra AAU (modul 9, 2010) og pædagogikum (2011 til 2012) samt de tekster, de bygger på. Alt er gengivet med egne ord. Dækning og huller står i `regler/kilder.md`. Gengiv ikke bøgernes tekst ordret.
 
 ## Kerneidé
 
@@ -19,7 +10,7 @@ Et forløb planlægges fra målet og eleverne, ikke fra stoffet. Mål, aktivitet
 
 Denne skill ejer niveauet **forløb og modulrække**: valg af didaktisk tilgang, progression mellem moduler, evaluering over et forløb og fagligt samspil. Detaljer på lavere niveau ligger andre steder:
 
-- Én lektion med drejebog: `klasseledelse-planlaeg-lektion` og `klasseledelse-principper`.
+- Én lektion med drejebog: `opgaver/lektion.md` og `regler/klasseledelse.md`.
 - Spørgsmål til en tekst og taksonomi: skillen `bloom`.
 - Konkrete samarbejdsøvelser: `cl` (find en øvelse).
 - Casespil og rollespil: pluginet `casespilsdesigner`.
@@ -31,24 +22,24 @@ Læs kun den fil, et planlægningstrin har brug for:
 
 | Fil | Brug når |
 |-----|----------|
-| `references/planlaegning.md` | Forløbets opbygning, grundspørgsmål, induktiv eller deduktiv tilgang, konstruktiv sammenhæng, Meyers kendetegn |
-| `references/laering-og-motivation.md` | Læringsteori bag valgene, stilladsering og kognitiv mesterlære, spørgsmål og samtale, motivation |
-| `references/arbejdsformer-og-vejledning.md` | Valg af arbejdsform, læringsrum, gruppe- og projektarbejde, skriftlighed, faglig vejledning |
-| `references/progression.md` | Progression i og mellem forløb, SOLO |
-| `references/evaluering.md` | Formativ og summativ evaluering, metoder, kriterier, lektier |
-| `references/dannelse-og-faglighed.md` | Begrundelse af indhold, Klafki, kompetence, fagligt samspil |
-| `references/elevforudsaetninger.md` | Hvad læreren skal spørges om klassen, social baggrund, relation |
-| `references/fag/samfundsfag.md` | Samfundsfag |
-| `references/fag/samfundsfag-polis.md` | Samfundsfag, nyere forskning fra POLIS: kritisk tænkning, kontroversielle emner, deliberation, gruppearbejde, analyse, skriftlighed, læremidler, rollespil, AI, observationsstudier, innovation og medborgerskab |
-| `references/fag/mediefag.md` | Mediefag |
-| `references/ai-og-friktion.md` | Aktiviteter med computeren åben, lektier og skriftligt arbejde: kan AI løse det, holdningsspørgsmål, som AI ikke kan skrive for eleven, og otte greb, når AI er tilladt (Dalsgaard 2025) |
-| `references/praksisgreb.md` | Typiske faldgruber og greb, der har virket |
-| `references/kilder.md` | Kilder, dækning og huller |
+| `regler/planlaegning.md` | Forløbets opbygning, grundspørgsmål, induktiv eller deduktiv tilgang, konstruktiv sammenhæng, Meyers kendetegn |
+| `regler/laering-og-motivation.md` | Læringsteori bag valgene, stilladsering og kognitiv mesterlære, spørgsmål og samtale, motivation |
+| `regler/arbejdsformer-og-vejledning.md` | Valg af arbejdsform, læringsrum, gruppe- og projektarbejde, skriftlighed, faglig vejledning |
+| `regler/progression.md` | Progression i og mellem forløb, SOLO |
+| `regler/evaluering.md` | Formativ og summativ evaluering, metoder, kriterier, lektier |
+| `regler/dannelse-og-faglighed.md` | Begrundelse af indhold, Klafki, kompetence, fagligt samspil |
+| `regler/elevforudsaetninger.md` | Hvad læreren skal spørges om klassen, social baggrund, relation |
+| `regler/fag/samfundsfag.md` | Samfundsfag |
+| `regler/fag/samfundsfag-polis.md` | Samfundsfag, nyere forskning fra POLIS: kritisk tænkning, kontroversielle emner, deliberation, gruppearbejde, analyse, skriftlighed, læremidler, rollespil, AI, observationsstudier, innovation og medborgerskab |
+| `regler/fag/mediefag.md` | Mediefag |
+| `regler/ai-og-friktion.md` | Aktiviteter med computeren åben, lektier og skriftligt arbejde: kan AI løse det, holdningsspørgsmål, som AI ikke kan skrive for eleven, og otte greb, når AI er tilladt (Dalsgaard 2025) |
+| `regler/praksisgreb.md` | Typiske faldgruber og greb, der har virket |
+| `regler/kilder.md` | Kilder, dækning og huller |
 
 ## Faste regler
 
-1. **Regler er daterede.** Alt om bekendtgørelser, læreplaner, spørgeord og prøveformer i filerne er fra 2010 til 2012 (POLIS-filen: 2020 til 2025). Citér det aldrig som gældende. Hent den gældende læreplan og vejledning fra uvm.dk efter `didaktik-planlaeg-forloeb/references/laereplaner.md`, eller bed læreren om dem.
-2. **Evidensmærker.** Find ikke på tal, forfattere eller studier. Brug de samme fire mærker som `klasseledelse-principper`:
+1. **Regler er daterede.** Alt om bekendtgørelser, læreplaner, spørgeord og prøveformer i filerne er fra 2010 til 2012 (POLIS-filen: 2020 til 2025). Citér det aldrig som gældende. Hent den gældende læreplan og vejledning fra uvm.dk efter `regler/laereplaner.md`, eller bed læreren om dem.
+2. **Evidensmærker.** Find ikke på tal, forfattere eller studier. Brug de samme fire mærker som `regler/klasseledelse.md`:
    - **Stærk:** metaanalyser eller gentagne eksperimenter, der rækker til målgruppen eller tæt på.
    - **Moderat:** reel forskning, men anden aldersgruppe, få studier eller uden årsagsbevis.
    - **Praksis:** lærerfaglig erfaring eller lærebogens råd. Kan være god, men er ikke dokumenteret her.
@@ -97,7 +88,7 @@ I begge tilstande gælder reglerne om indhold: find ikke på indhold fra tekster
 
 ### Forløbsmappen
 
-Forløbet gemmes lokalt hos læreren efter `didaktik-planlaeg-forloeb/references/forloebsmappe.md`. De andre undervisningsskills læser `forloeb.md`, når den findes, og gemmer deres materialer ved forløbet i mappen med modulnummeret først i filnavnet. Kun `didaktik-planlaeg-forloeb` retter i selve forløbet.
+Forløbet gemmes lokalt hos læreren efter `regler/forloebsmappe.md`. De andre undervisningsskills læser `forloeb.md`, når den findes, og gemmer deres materialer ved forløbet i mappen med modulnummeret først i filnavnet. Kun `opgaver/forloeb.md` retter i selve forløbet.
 
 ### Når en anden skill sender videre
 

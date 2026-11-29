@@ -2,7 +2,7 @@
 
 Gennemgået november 2026. Gengivet med egne ord efter Torben Spanget Christensen: "Samfundsfag" i *Gymnasiepædagogik* (2006), Knudsen og Henriksen (red.): *Samfundsfagsdidaktik* (2009), via Kenneths eksamensopgave fra AAU (2010), og hans refleksioner fra pædagogikum (2012).
 
-**Advarsel om regler:** Alt, der henviser til bekendtgørelser, læreplaner, vejledninger, niveaukrav, spørgeord og prøveformer, er fra 2010 til 2012. Det skal tjekkes mod gældende læreplan og vejledning, før det bruges. Find dem på uvm.dk efter `didaktik-planlaeg-forloeb/references/laereplaner.md`. Emu.dk er kun inspiration. Citér det aldrig som gældende regel.
+**Advarsel om regler:** Alt, der henviser til bekendtgørelser, læreplaner, vejledninger, niveaukrav, spørgeord og prøveformer, er fra 2010 til 2012. Det skal tjekkes mod gældende læreplan og vejledning, før det bruges. Find dem på uvm.dk efter `regler/laereplaner.md`. Emu.dk er kun inspiration. Citér det aldrig som gældende regel.
 
 ## Fagets formål
 
@@ -83,4 +83,4 @@ Det er et dateret eksempel på strukturen: induktiv start, teori, metode, autent
 | Bruger forløbet både fag, aktualitet og elevernes erfaringer? | Tilføj en aktuel case eller en hverdagsindgang |
 | Er der en metodisk dimension? | Læg data eller en lille undersøgelse ind |
 | Får eleverne kvalificeret egne standpunkter fagligt? | Tilføj en debat eller diskussion med krav om faglig begrundelse |
-| Er der tjekket mod den gældende læreplan? | Slå op efter `didaktik-planlaeg-forloeb/references/laereplaner.md`, eller bed læreren bekræfte |
+| Er der tjekket mod den gældende læreplan? | Slå op efter `regler/laereplaner.md`, eller bed læreren bekræfte |
