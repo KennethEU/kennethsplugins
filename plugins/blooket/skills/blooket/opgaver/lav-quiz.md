@@ -1,19 +1,6 @@
----
-name: blooket-lav-quiz
-description: "Laver en Blooket-quiz som importklar CSV-fil ud fra undervisningsmateriale, med bekræftelse af begreber og eksempelspørgsmål undervejs. Brug når læreren siger \"lav en Blooket\", \"quiz til Blooket\", \"multiple choice til import\", \"quizspørgsmål som csv\", eller uploader materiale og vil have en quiz. Brug ikke til arbejdsspørgsmål efter Bloom (bloom), eksamensspørgsmål eller almindelige opgavespørgsmål uden quiz."
-argument-hint: "[emne eller materiale]"
-allowed-tools:
-  - Read
-  - Glob
-  - Bash
-  - Write
----
-
 # Blooket-quiz
 
-Lav en Blooket-quiz. Følg formatet i skillen `blooket-quizformat`, fordi Blooket afviser filer, der afviger fra importskabelonen.
-
-**Input:** $ARGUMENTS
+Lav en Blooket-quiz. Følg formatet i `regler/quizformat.md`, fordi Blooket afviser filer, der afviger fra importskabelonen.
 
 ## Trin
 
@@ -55,8 +42,8 @@ Spørg: "Passer stilen? Skal spørgsmålene være mere/mindre detaljerede?"
 ### Generér og levér
 
 3. Formulér alle spørgsmål med 2-4 svarmuligheder. Randomisér placeringen af det korrekte svar. Bland viden-, forståelses- og anvendelsesspørgsmål.
-4. Prøv quizzen af stille, jf. "Prøv quizzen af" i `blooket-quizformat`: svar på hvert spørgsmål uden at se facit, tjek, at kun ét svar kan forsvares, og at det rigtige ikke kan gættes. Ret det, der falder.
-5. Skriv spørgsmålene som JSON og generér den importklare CSV-fil med `${CLAUDE_SKILL_DIR}/../blooket-quizformat/references/generate_csv.py` (se formatet i `blooket-quizformat`). Ret fejl, skæv placering og skæv længde, hvis scriptet melder dem.
+4. Prøv quizzen af stille, jf. "Prøv quizzen af" i `regler/quizformat.md`: svar på hvert spørgsmål uden at se facit, tjek, at kun ét svar kan forsvares, og at det rigtige ikke kan gættes. Ret det, der falder.
+5. Skriv spørgsmålene som JSON og generér den importklare CSV-fil med `scripts/generate_csv.py` (se formatet i `regler/quizformat.md`). Ret fejl, skæv placering og skæv længde, hvis scriptet melder dem.
 6. Gem filen og levér den til brugeren. Skriv i én linje, hvis der er et facit, du ikke kunne afgøre ud fra materialet.
 
 Svar på dansk.

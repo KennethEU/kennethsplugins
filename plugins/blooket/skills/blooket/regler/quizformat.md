@@ -1,14 +1,3 @@
----
-name: blooket-quizformat
-description: "Formatregler og CSV-generator til Blooket-quizzer: svarmuligheder, tidsgrænser, placering af korrekte svar og Blookets importformat. Læses af skillen blooket-lav-quiz. Brug direkte, når læreren vil rette en eksisterende Blooket-CSV, tilføje spørgsmål eller har problemer med import. Brug ikke til arbejdsspørgsmål efter Bloom eller til andre quizplatforme."
-user-invocable: false
-allowed-tools:
-  - Read
-  - Glob
-  - Bash
-  - Write
----
-
 # Blooket Quiz Generator
 
 Generér quizspørgsmål fra undervisningsmateriale og levér dem som CSV-fil klar til import i Blooket.
@@ -108,7 +97,7 @@ Skriv spørgsmålene som en JSON-fil og kør scriptet på den. Scriptet tjekker 
 `answers` har 2 til 4 svar, `correct` er svarnumre (flere adskilles med komma), og `time` er sekunder (valgfri). Kør scriptet sådan:
 
 ```bash
-python3 "${CLAUDE_SKILL_DIR}/references/generate_csv.py" spoergsmaal.json Blooket_Emne.csv
+python3 "<skillens mappe>/scripts/generate_csv.py" spoergsmaal.json Blooket_Emne.csv
 ```
 
 Ved FEJL retter du spørgsmålene og kører igen. Skriv aldrig dobbelte anførselstegn (") i spørgsmål eller svar. Brug enkelte anførselstegn ‘ ’ eller ingen. Ved ADVARSEL om skæv placering blander du svarene. Ved ADVARSEL om længde gør du svarene omtrent lige lange.

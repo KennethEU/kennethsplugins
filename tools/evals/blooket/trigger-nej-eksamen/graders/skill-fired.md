@@ -1,7 +1,7 @@
 ---
 type: tool_used
 tool: Skill
-input_match: '"skill"\s*:\s*"(?:[\w-]+:)?(?:blooket-lav-quiz|blooket-quizformat)"'
+input_match: '"skill"\s*:\s*"(?:[\w-]+:)?(?:blooket)"'
 min: 0
 max: 0
 ---

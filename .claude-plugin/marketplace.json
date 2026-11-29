@@ -23,7 +23,7 @@
       "name": "blooket",
       "source": "./plugins/blooket",
       "description": "Blooket-quizzer som importklar CSV-fil ud fra undervisningsmateriale.",
-      "version": "1.3.2"
+      "version": "2.0.0"
     },
     {
       "name": "klasseledelse",
