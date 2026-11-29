@@ -140,6 +140,11 @@ Triggertests, der tjekker, at den rigtige skill vælges, ligger i `tools/evals/<
 
 ## Changelog
 
+### modulplanlaegger 0.6.0 (29. november 2026)
+
+- Forløb gemmes lokalt hos læreren, og læreren vælger hvordan: i en mappe med filadgang, ellers som `forloeb.md`, læreren selv gemmer. Outline er fjernet (mgai dok er lukket), og læreplaner hentes fra uvm.dk eller fra læreren.
+- `vidensbase`-pluginet er fjernet. Skills hentes fra skill-biblioteket på mgai.dk.
+
 ### blooket 1.3.2, bloom 1.7.1, casespilsdesigner 2.16.1, cl-oevelser 1.6.3, dida 1.1.3, klasseledelse 1.16.1, modulplanlaegger 0.5.1, udretterdagsorden 1.3.1, vidensbase 0.2.1 (november 2026)
 - Triggertestene (`evals/`) er flyttet ud af pluginsene til `tools/evals/<plugin>/`, så de ikke følger med til lærerne. Nyt script `tools/evals/koer.sh` kører dem. Ingen ændring i skillene.
 

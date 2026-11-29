@@ -2,7 +2,7 @@
 
 Gennemgået november 2026. Gengivet med egne ord efter 15 PDF-filer fra tidsskriftet POLIS, tidsskrift for samfundsfagsdidaktik (Forlaget Columbus, nr. 1 fra 2020 til nr. 10 fra 2025). Kildeliste og dækningstabel står til sidst. Filen supplerer `samfundsfag.md`, som bygger på ældre kilder (2006 til 2012). Den erstatter den ikke.
 
-**Advarsel om regler:** Alt om læreplaner, eksamensopgaver, forsøgsopgaver, digitale hjælpemidler og AI-forbud er hentet fra artikler skrevet i 2020 til 2025. Det skal tjekkes mod gældende læreplan, vejledning og eksamensregler, før det bruges. Find dem i vidensbasen eller på uvm.dk efter `didaktik-planlaeg-forloeb/references/laereplaner.md`. Emu.dk er kun inspiration. Citér det aldrig som gældende regel.
+**Advarsel om regler:** Alt om læreplaner, eksamensopgaver, forsøgsopgaver, digitale hjælpemidler og AI-forbud er hentet fra artikler skrevet i 2020 til 2025. Det skal tjekkes mod gældende læreplan, vejledning og eksamensregler, før det bruges. Find dem på uvm.dk efter `didaktik-planlaeg-forloeb/references/laereplaner.md`. Emu.dk er kun inspiration. Citér det aldrig som gældende regel.
 
 **Sådan skal evidensmærkerne læses her:** Næsten intet i POLIS er effektforskning. De fleste artikler er forfatterens argument, lærerpraksis eller små kvalitative studier. Mærkerne følger definitionerne i `SKILL.md`. Filen bruger ikke Stærk, fordi ingen af artiklerne har metaanalyser eller gentagne eksperimenter. Teksten skelner mellem tre slags udsagn: **fund** (data fra et studie), **argument** (forfatterens eller interviewpersoners synspunkt) og **forslag** (et greb til praksis, uden dokumenteret effekt).
 
@@ -295,7 +295,7 @@ Gennemgået november 2026. Gengivet med egne ord efter 15 PDF-filer fra tidsskri
 - Hold fokus på hvad der kommer *ind* i processen (landenes interesser og krav) frem for kun på resultatet (J. Andersen om EU).
 - Giv alle roller meningsfulde faglige opgaver og tilfældige, unikke roller (Europe at Work, J. Andersen).
 - Forenkl: færre lande og aktører, opfundne lande, så eleverne ikke hænger fast i nationale perspektiver.
-- Brug pluginet `casespilsdesigner` (kun som plugin, ikke i vidensbasen) til at designe konkrete rollespil og digitale tillæg.
+- Brug pluginet `casespilsdesigner` til at designe konkrete rollespil og digitale tillæg.
 
 **Hvad det betyder for planen**
 
@@ -314,7 +314,7 @@ Gennemgået november 2026. Gengivet med egne ord efter 15 PDF-filer fra tidsskri
 
 ## 10. AI og digitale kompetencer
 
-*Regelafhængigt. Forbud, hjælpemidler og eksamensregler om AI ændrer sig hurtigt. Tjek reglerne i vidensbasen eller på uvm.dk efter `didaktik-planlaeg-forloeb/references/laereplaner.md`.*
+*Regelafhængigt. Forbud, hjælpemidler og eksamensregler om AI ændrer sig hurtigt. Tjek reglerne på uvm.dk efter `didaktik-planlaeg-forloeb/references/laereplaner.md`.*
 
 **Kernepointer**
 

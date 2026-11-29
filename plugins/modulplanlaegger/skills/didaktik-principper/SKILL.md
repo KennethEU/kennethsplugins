@@ -22,7 +22,7 @@ Denne skill ejer niveauet **forløb og modulrække**: valg af didaktisk tilgang,
 - Én lektion med drejebog: `klasseledelse-planlaeg-lektion` og `klasseledelse-principper`.
 - Spørgsmål til en tekst og taksonomi: `bloom-spoergsmaalsregler` og de andre bloom-skills.
 - Konkrete samarbejdsøvelser: `cl-find-oevelse`.
-- Casespil og rollespil: pluginet `casespilsdesigner` (findes kun som plugin, ikke i vidensbasen).
+- Casespil og rollespil: pluginet `casespilsdesigner`.
 - Plan på storskærm: `dida-plan`.
 
 ## Referencefiler
@@ -47,7 +47,7 @@ Læs kun den fil, et planlægningstrin har brug for:
 
 ## Faste regler
 
-1. **Regler er daterede.** Alt om bekendtgørelser, læreplaner, spørgeord og prøveformer i filerne er fra 2010 til 2012 (POLIS-filen: 2020 til 2025). Citér det aldrig som gældende. Hent den gældende læreplan og vejledning fra vidensbasen i Outline eller fra uvm.dk efter `didaktik-planlaeg-forloeb/references/laereplaner.md`, eller bed læreren om dem.
+1. **Regler er daterede.** Alt om bekendtgørelser, læreplaner, spørgeord og prøveformer i filerne er fra 2010 til 2012 (POLIS-filen: 2020 til 2025). Citér det aldrig som gældende. Hent den gældende læreplan og vejledning fra uvm.dk efter `didaktik-planlaeg-forloeb/references/laereplaner.md`, eller bed læreren om dem.
 2. **Evidensmærker.** Find ikke på tal, forfattere eller studier. Brug de samme fire mærker som `klasseledelse-principper`:
    - **Stærk:** metaanalyser eller gentagne eksperimenter, der rækker til målgruppen eller tæt på.
    - **Moderat:** reel forskning, men anden aldersgruppe, få studier eller uden årsagsbevis.
@@ -97,7 +97,7 @@ I begge tilstande gælder reglerne om indhold: find ikke på indhold fra tekster
 
 ### Forløbsmappen
 
-Forløbet gemmes i vidensbasen eller i en mappe efter `didaktik-planlaeg-forloeb/references/forloebsmappe.md`. De andre undervisningsskills læser forløbssiden eller `forloeb.md`, når den findes, og gemmer deres materialer ved forløbet: under modulsiden eller i mappen med modulnummeret først i filnavnet. Kun `didaktik-planlaeg-forloeb` retter i selve forløbet.
+Forløbet gemmes lokalt hos læreren efter `didaktik-planlaeg-forloeb/references/forloebsmappe.md`. De andre undervisningsskills læser `forloeb.md`, når den findes, og gemmer deres materialer ved forløbet i mappen med modulnummeret først i filnavnet. Kun `didaktik-planlaeg-forloeb` retter i selve forløbet.
 
 ### Når en anden skill sender videre
 

@@ -1,15 +1,15 @@
 # Formater
 
-Tre formater: forløbsteksten på forløbssiden (som i Lectio), oversigten på holdsiden og UVM's skabelon, hvis skolen ikke bruger Lectio.
+Tre formater: forløbsteksten i `forloeb.md` (som i Lectio), oversigten på holdsiden og UVM's skabelon, hvis skolen ikke bruger Lectio.
 
-## 1. Forløbsteksten på forløbssiden
+## 1. Forløbsteksten i `forloeb.md`
 
-Har forløbssiden en modultabel, så læg afsnittet under den. Ellers sidst på siden. Felterne er Lectios felter for et forløb. Alt over boksen "Til læreren" skal kunne kopieres ind i Lectio og læses af eleverne.
+Har `forloeb.md` en modultabel, så læg afsnittet under den. Ellers sidst i filen. Felterne er Lectios felter for et forløb. Alt over boksen "Til læreren" skal kunne kopieres ind i Lectio og læses af eleverne.
 
 ```markdown
 ## Til undervisningsbeskrivelsen
 
-*Tekst til forløbet i Lectio, felt for felt. Skrevet af Claude <dato> ud fra forløbssiden og modulsiderne. Tjek og ret. Noter til læreren står i boksen nederst og kommer ikke i Lectio. Krav: [Undervisningsbeskrivelse: vejledning og skabelon](<link>).*
+*Tekst til forløbet i Lectio, felt for felt. Skrevet af Claude <dato> ud fra `forloeb.md` og modulfilerne. Tjek og ret. Noter til læreren står i boksen nederst og kommer ikke i Lectio. Krav: [Undervisningsbeskrivelse: vejledning og skabelon](<link>).*
 
 **Forløb:** <titel>
 
