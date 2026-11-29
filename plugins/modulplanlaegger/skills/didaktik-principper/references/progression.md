@@ -1,6 +1,6 @@
 # Progression
 
-Gennemgået november 2026. Gengivet med egne ord efter Dolin og Hobel i *Gymnasiepædagogik* (2006), Knudsen i *Samfundsfagsdidaktik* (2009) og Kenneths noter fra AAU og pædagogikum. Taksonomien til spørgsmål står i `bloom-spoergsmaalsregler`. Gentag den ikke her.
+Gennemgået november 2026. Gengivet med egne ord efter Dolin og Hobel i *Gymnasiepædagogik* (2006), Knudsen i *Samfundsfagsdidaktik* (2009) og Kenneths noter fra AAU og pædagogikum. Taksonomien til spørgsmål står i `bloom` (reglerne). Gentag den ikke her.
 
 ## Kerneidé
 
@@ -8,7 +8,7 @@ Progression er svaret på "hvad vil det sige at blive bedre i mit fag?". Den ska
 
 ## Hvad kan der være progression i?
 
-- **Taksonomisk niveau:** fra at redegøre over at analysere til at diskutere og vurdere. Brug den reviderede Bloom fra `bloom-spoergsmaalsregler`, når der laves spørgsmål.
+- **Taksonomisk niveau:** fra at redegøre over at analysere til at diskutere og vurdere. Brug den reviderede Bloom fra `bloom` (reglerne), når der laves spørgsmål.
 - **Faglig sværhedsgrad:** mere komplekse teorier, sværere tekster og data.
 - **Arbejdsformer:** fra lærerstyret til elevstyret, fra emnearbejde til problemorienteret projektarbejde. Se progressionsfelterne i `arbejdsformer-og-vejledning.md`.
 - **Selvstændighed:** fra mesterlære med højt stillads til selvstændig udforskning.

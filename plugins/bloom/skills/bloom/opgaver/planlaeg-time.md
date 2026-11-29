@@ -1,19 +1,8 @@
----
-name: bloom-planlaeg-time
-description: "Planlægger en tre-faset time med lektietjek, arbejdsspørgsmål i par eller grupper og afsluttende diskussion, med Bloom-progression og arbejdsformer. Brug når læreren siger \"planlæg en time\", \"klasseflow\", \"lektionsstruktur\", \"tre faser\", \"hvad skal vi lave i timen\" ud fra en fagtekst. Brug ikke til casespil eller rollespil, gruppearbejdsdagsordener (dagsorden-lav), et sæt spørgsmål uden timeplan (bloom-spoergsmaal-til-tekst) eller en time om et emne uden fagtekst, hvor målet er at få alle med (klasseledelse-planlaeg-lektion) eller en enkelt CL-øvelse (cl-find-oevelse)."
-argument-hint: "[fagtekst, emne eller tidsramme]"
-allowed-tools:
-  - Read
-  - Glob
-  - Skill
-  - Write
----
-
 # Klasseflow: tre-faset time om en fagtekst
 
 Planlæg en time med lektietjek, arbejdsspørgsmål i par eller grupper og en afslutning, hvor alle tager stilling.
 
-**Skal kendes:** teksten eller emnet, og hvor lang timen er. Følg "Arbejdsgang" i `bloom-spoergsmaalsregler`: i hurtig-tilstand springer du Gate 1 og 2 over, skriver antagelserne i én linje og afleverer planen med det samme.
+**Skal kendes:** teksten eller emnet, og hvor lang timen er. Følg "Arbejdsgang" i `regler/regler.md`: i hurtig-tilstand springer du Gate 1 og 2 over, skriver antagelserne i én linje og afleverer planen med det samme.
 
 ## Standardstruktur
 
@@ -50,7 +39,7 @@ Resten er start, overgange og luft. Læg ikke flere faser ind: højst 4 faser p�
 
 ## Trin
 
-1. **Læs skillen** `${CLAUDE_SKILL_DIR}/../bloom-spoergsmaalsregler/SKILL.md`.
+1. **Læs skillen** `regler/regler.md`.
 
 ### Gate 1: Afklar rammer (kun uden for hurtig-tilstand, VENT på svar)
 

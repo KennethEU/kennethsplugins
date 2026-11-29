@@ -1,6 +1,6 @@
 ---
 name: klasseledelse-planlaeg-lektion
-description: "Planlægger en lektion eller et modul i gymnasiet, så alle elever løbende deltager: hook, aktivering, gennemgang, repetition og afslutning, med drejebog, lærerens replikker, køreplan til eleverne og printklare elevark efter ønske. Brug når læreren siger \"få alle med\", \"aktivere eleverne\", \"planlæg gennemgang af\", \"eleverne er passive\", \"klasseledelse\", \"planlæg et modul om\" eller \"planlæg en time om\" et emne uden en bestemt fagtekst. Brug ikke til en time bygget på spørgsmål til en fagtekst med Bloom-progression (bloom-planlaeg-time), til at vurdere en færdig plan (klasseledelse-vurder-plan), til at finde en enkelt CL-øvelse (cl-find-oevelse), til næste modul i et forløb (didaktik-planlaeg-forloeb) eller til casespil."
+description: "Planlægger en lektion eller et modul i gymnasiet, så alle elever løbende deltager: hook, aktivering, gennemgang, repetition og afslutning, med drejebog, lærerens replikker, køreplan til eleverne og printklare elevark efter ønske. Brug når læreren siger \"få alle med\", \"aktivere eleverne\", \"planlæg gennemgang af\", \"eleverne er passive\", \"klasseledelse\", \"planlæg et modul om\" eller \"planlæg en time om\" et emne uden en bestemt fagtekst. Brug ikke til en time bygget på spørgsmål til en fagtekst med Bloom-progression (bloom), til at vurdere en færdig plan (klasseledelse-vurder-plan), til at finde en enkelt CL-øvelse (cl-find-oevelse), til næste modul i et forløb (didaktik-planlaeg-forloeb) eller til casespil."
 argument-hint: "[emne, klasse og tid]"
 allowed-tools:
   - Read
@@ -152,7 +152,7 @@ Siger læreren ja, så læs `${CLAUDE_SKILL_DIR}/references/materialer.md`, og:
    - **Ikke tjekket:** du har ikke kunnet læse teksten. Læreren skal selv tjekke punktet.
 4. Find ikke på indhold. Har du slet ikke læst en tekst, så bed om den, før du laver facit, der bygger på den. Du må gerne lave skemaets struktur uden facit.
 
-Skal læreren bruge et helt sæt arbejdsspørgsmål til en tekst, så tilbyd `bloom-spoergsmaal-til-tekst` i stedet.
+Skal læreren bruge et helt sæt arbejdsspørgsmål til en tekst, så tilbyd `bloom` (spørgsmål til en tekst) i stedet.
 
 Vil læreren have køreplan og opgaver på storskærm, så start `dida-plan`, og giv den den godkendte plan, så den ikke spørger igen. Den supplerer slides, men erstatter dem ikke: faser med gennemgang, figurer eller billeder skal stadig have slides. Er skillen ikke tilgængelig, så sig, at den hører til et plugin, der ikke ser ud til at være installeret, og fortsæt uden.
 

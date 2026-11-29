@@ -1,6 +1,6 @@
 ---
 name: cl-forloeb
-description: "Kombinerer flere CL-øvelser (Cooperative Learning) til et sammenhængende modul eller forløb, hvor den ene øvelse bygger på den anden. Brug når læreren siger \"kombinér CL-øvelser\", \"flere CL-øvelser i træk\", \"et CL-forløb\", \"et helt modul med CL\" eller \"hvilke øvelser passer sammen\". Brug ikke til én enkelt øvelse (cl-find-oevelse), en lektion, hvor CL ikke er omdrejningspunktet (klasseledelse-planlaeg-lektion), en tre-faset time om en fagtekst (bloom-planlaeg-time) eller casespil."
+description: "Kombinerer flere CL-øvelser (Cooperative Learning) til et sammenhængende modul eller forløb, hvor den ene øvelse bygger på den anden. Brug når læreren siger \"kombinér CL-øvelser\", \"flere CL-øvelser i træk\", \"et CL-forløb\", \"et helt modul med CL\" eller \"hvilke øvelser passer sammen\". Brug ikke til én enkelt øvelse (cl-find-oevelse), en lektion, hvor CL ikke er omdrejningspunktet (klasseledelse-planlaeg-lektion), en tre-faset time om en fagtekst (bloom) eller casespil."
 argument-hint: "[emne, antal moduler og mål]"
 allowed-tools:
   - Read

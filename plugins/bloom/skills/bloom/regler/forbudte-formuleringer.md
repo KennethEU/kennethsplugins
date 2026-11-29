@@ -9,7 +9,7 @@ Brug denne fil som tjekliste ved generering og vurdering af spørgsmål.
 - FORBUDTE VERBER OG UDTRYK
 - FORBUDTE KONSTRUKTIONER
 - TYPISKE FEJL VED SPØRGSMÅLSFORMULERING
-- VURDERINGSSKEMA (til bloom-vurder-spoergsmaal)
+- VURDERINGSSKEMA (til `opgaver/vurder-spoergsmaal.md`)
 - GODKENDTE SPØRGSMÅLSSTARTERE
 
 ## FORBUDTE VERBER OG UDTRYK
@@ -106,7 +106,7 @@ Alle spørgsmål ligger på Huske/Forstå-niveau.
 
 ---
 
-## VURDERINGSSKEMA (til bloom-vurder-spoergsmaal)
+## VURDERINGSSKEMA (til `opgaver/vurder-spoergsmaal.md`)
 
 Når du vurderer eksisterende spørgsmål, brug dette skema for hvert spørgsmål:
 

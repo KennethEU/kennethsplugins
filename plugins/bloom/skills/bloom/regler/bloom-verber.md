@@ -180,7 +180,7 @@ Sammensætte elementer til noget nyt og kohærent.
 - "Konstruer en teori der kan forklare den observerede tendens."
 - "Skriv et kort scenarie (5-8 linjer) for en filmscene der bruger suspense."
 
-### Kategorier til dedikerede skabe-sæt (bloom-skabe-opgaver)
+### Kategorier til dedikerede skabe-sæt (`opgaver/skabe-opgaver.md`)
 Når du laver et rent skabe-sæt, organisér i disse kategorier:
 1. **Design/Konstruktion**: byg noget nyt (model, system, kampagne)
 2. **Planlægning**: lav en strategi eller handlingsplan

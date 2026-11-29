@@ -86,7 +86,7 @@ Litteraturen fra pædagogikum (KM) vurderer **klar strukturering** som særligt 
 - Start med formål og plan for modulet, synligt på tavle eller skærm.
 - Del modulet i få, tydelige sekvenser, og marker skiftene.
 - Afslut med en kort opsamling af de vigtigste pointer.
-- Detaljeret planlægning af én lektion hører til `klasseledelse-planlaeg-lektion` og `bloom-planlaeg-time`.
+- Detaljeret planlægning af én lektion hører til `klasseledelse-planlaeg-lektion` og `bloom` (planlæg en time).
 
 ## Spørgsmål til planen
 

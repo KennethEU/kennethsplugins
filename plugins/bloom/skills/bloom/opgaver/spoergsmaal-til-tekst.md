@@ -1,18 +1,8 @@
----
-name: bloom-spoergsmaal-til-tekst
-description: "Laver et sæt arbejdsspørgsmål til en fagtekst efter Blooms taksonomi: som standard ét sæt i taksonomisk progression, og på opfordring også tekstnær version afsnit for afsnit og taxonomy table. Brug når læreren siger \"lav arbejdsspørgsmål\", \"spørgsmål til denne tekst\", \"Bloom-spørgsmål\", \"analyser teksten med Bloom\", eller uploader en fagtekst og vil have spørgsmål. Brug ikke til kun lektiespørgsmål (bloom-lektiespoergsmaal), kun skabe-spørgsmål (bloom-skabe-opgaver), vurdering af eksisterende spørgsmål (bloom-vurder-spoergsmaal), timeplanlægning (bloom-planlaeg-time), quizzer (pluginet blooket) eller eksamensspørgsmål med bilag."
-argument-hint: "[fagtekst eller emne]"
-allowed-tools:
-  - Read
-  - Glob
-  - Write
----
-
 # Arbejdsspørgsmål til en tekst
 
 Lav et sæt arbejdsspørgsmål til en fagtekst efter Blooms reviderede taksonomi.
 
-**Skal kendes:** teksten. Har du den ikke, så bed om den, og stop. Følg "Arbejdsgang" i `bloom-spoergsmaalsregler`: i hurtig-tilstand springer du Gate 1 over.
+**Skal kendes:** teksten. Har du den ikke, så bed om den, og stop. Følg "Arbejdsgang" i `regler/regler.md`: i hurtig-tilstand springer du Gate 1 over.
 
 ## Leverancer
 
@@ -34,7 +24,7 @@ Beder læreren om "det fulde sæt" eller "begge versioner", så lever alle dele.
 
 ## Trin
 
-1. **Læs skillen** `${CLAUDE_SKILL_DIR}/../bloom-spoergsmaalsregler/SKILL.md`, og forstå reglerne.
+1. **Læs skillen** `regler/regler.md`, og forstå reglerne.
 2. **Analysér teksten** stille: hovedemne, fagbegreber, afsnitsstruktur og teksttype.
 
 ### Gate 1: Bekræft analyse (kun uden for hurtig-tilstand, VENT på svar)
@@ -56,11 +46,11 @@ Spørg: "Passer det med dit fokus?"
 
 ### Generér
 
-3. **Generér Version 1.** Læs `${CLAUDE_SKILL_DIR}/../bloom-spoergsmaalsregler/references/bloom-verber.md` for korrekte verber.
-4. **Kvalitetstjek** stille mod reglerne: ét spørgsmål ad gangen, ingen forbudte verber, besvarligt fra teksten. Læs `${CLAUDE_SKILL_DIR}/../bloom-spoergsmaalsregler/references/forbudte-formuleringer.md` ved tvivl. Ret det, der fejler, før du afleverer.
+3. **Generér Version 1.** Læs `regler/bloom-verber.md` for korrekte verber.
+4. **Kvalitetstjek** stille mod reglerne: ét spørgsmål ad gangen, ingen forbudte verber, besvarligt fra teksten. Læs `regler/forbudte-formuleringer.md` ved tvivl. Ret det, der fejler, før du afleverer.
 5. **Afprøv spørgsmålene på teksten,** jf. "Afprøvning på teksten" i reglerne: facit-test og elevtest på Huske og Forstå, modelsvar og tjek af casens oplysninger på Anvende, og på de høje niveauer et tjek af, at teksten giver stof nok, og at et tomt svar ikke slipper igennem. Er sættet til lektie, får alle spørgsmål også ikke-læst-testen. Ret det, der falder. Afprøv igen, når læreren beder om ændringer.
 6. **Kun på opfordring: Version 2,** der følger tekstens kronologi med Bloom-niveau i parentes.
-7. **Kun på opfordring: Taxonomy table.** Læs `${CLAUDE_SKILL_DIR}/../bloom-spoergsmaalsregler/references/taxonomy-table-template.md`, og udfyld med antal og kommentar.
+7. **Kun på opfordring: Taxonomy table.** Læs `regler/taxonomy-table-template.md`, og udfyld med antal og kommentar.
 
 ---
 

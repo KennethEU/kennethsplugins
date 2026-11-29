@@ -68,7 +68,7 @@ Konsekvens for planen:
 
 - Sig, hvad lektien skal bruges til i næste modul.
 - Giv en læsevejledning eller få spørgsmål, især i 1.g. Kenneths egen evaluering viste, at nye elever "bare læste" og ønskede netop det.
-- Planlæg en aktivitet, hvor lektien er nødvendig. Lektiespørgsmål laves med `bloom-lektiespoergsmaal`.
+- Planlæg en aktivitet, hvor lektien er nødvendig. Lektiespørgsmål laves med `bloom` (lektiespørgsmål).
 
 ## Lærerens egen evaluering
 

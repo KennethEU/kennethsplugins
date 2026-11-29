@@ -1,13 +1,3 @@
----
-name: bloom-spoergsmaalsregler
-description: "Regler og referencer til Bloom-skillene: Blooms reviderede taksonomi, forbudte formuleringer og verber, taxonomy table, kvalitetstjek og afprøvning på teksten (facit-test og elevtest) af arbejdsspørgsmål til fagtekster i STX. Læses af bloom-spoergsmaal-til-tekst, bloom-lektiespoergsmaal, bloom-skabe-opgaver, bloom-vurder-spoergsmaal og bloom-planlaeg-time. Brug direkte, når læreren spørger, hvordan spørgsmål til en tekst bør formuleres, eller når ingen af de andre bloom-skills passer. Brug ikke til quizzer (pluginet blooket), mundtlige eksamensspørgsmål med bilag eller gruppearbejdsdagsordener (dagsorden-lav)."
-user-invocable: false
-allowed-tools:
-  - Read
-  - Glob
-  - Grep
----
-
 # Bloom Arbejdsspørgsmål
 
 Generér kvalitetsspørgsmål til fagtekster i dansk gymnasiekontekst (STX) baseret på Bloom's Reviderede Taksonomi.
@@ -23,7 +13,7 @@ Du er en erfaren dansk gymnasielærer med speciale i didaktisk design. Du laver 
 1. Læs CLAUDE.md, hvis den findes, for at forstå lærerens fag, hold og arbejdsgange
 2. Identificér faget ud fra teksten eller brugerens besked
 3. Hvis læreren har lagt faglige mål, forløbsbeskrivelser eller lignende i projektmappen, så læs dem og brug dem til at tilpasse spørgsmålene
-4. Læs reference-filerne efter behov: `references/bloom-verber.md`, `references/forbudte-formuleringer.md` og `references/taxonomy-table-template.md` (i denne skills mappe)
+4. Læs reference-filerne efter behov: `regler/bloom-verber.md`, `regler/forbudte-formuleringer.md` og `regler/taxonomy-table-template.md` (i skillens mappe)
 
 Spørg ikke læreren om fag eller niveau, hvis det kan læses af teksten eller projektmappen. Læreren har allerede givet oplysningen, og gentagne spørgsmål koster tid.
 
@@ -112,15 +102,15 @@ Stil kun ét spørgsmål ad gangen, så læreren kan svare kort uden at miste tr
 
 ## Hvilken skill hører til hvad
 
-Hver slags opgave har sin egen skill. De læser alle denne skill for reglerne.
+Hver slags opgave har sin egen fil i skillen `bloom`. De læser alle denne fil for reglerne.
 
-| Opgave | Skill | Leverance |
+| Opgave | Fil | Leverance |
 |--------|-------|-----------|
-| Sæt arbejdsspørgsmål til en tekst | `bloom-spoergsmaal-til-tekst` | Ét sæt i taksonomisk progression. Tekstnær version og taxonomy table på opfordring |
-| Lektiespørgsmål | `bloom-lektiespoergsmaal` | 3 spørgsmål på Huske/Forstå med Bloom-tag |
-| Kreative opgaver (niveau 6) | `bloom-skabe-opgaver` | 6 skabe-spørgsmål i de kategorier, teksten bærer. Op til 12 på opfordring |
-| Vurdering af eksisterende spørgsmål | `bloom-vurder-spoergsmaal` | Kort vurdering og forbedret sæt. Skema pr. spørgsmål på opfordring |
-| Planlægning af en time | `bloom-planlaeg-time` | Tre faser med spørgsmål, tid og arbejdsform, til 45 eller 90 minutter |
+| Sæt arbejdsspørgsmål til en tekst | `opgaver/spoergsmaal-til-tekst.md` | Ét sæt i taksonomisk progression. Tekstnær version og taxonomy table på opfordring |
+| Lektiespørgsmål | `opgaver/lektiespoergsmaal.md` | 3 spørgsmål på Huske/Forstå med Bloom-tag |
+| Kreative opgaver (niveau 6) | `opgaver/skabe-opgaver.md` | 6 skabe-spørgsmål i de kategorier, teksten bærer. Op til 12 på opfordring |
+| Vurdering af eksisterende spørgsmål | `opgaver/vurder-spoergsmaal.md` | Kort vurdering og forbedret sæt. Skema pr. spørgsmål på opfordring |
+| Planlægning af en time | `opgaver/planlaeg-time.md` | Tre faser med spørgsmål, tid og arbejdsform, til 45 eller 90 minutter |
 
 Passer ingen af dem, så brug reglerne nedenfor direkte.
 
@@ -144,7 +134,7 @@ Passer ingen af dem, så brug reglerne nedenfor direkte.
 - C. Procedural: metoder, teknikker, fremgangsmåder
 - D. Metakognitiv: viden om egne læringsstrategier
 
-> For komplet liste over verber til hvert niveau: læs `references/bloom-verber.md`
+> For komplet liste over verber til hvert niveau: læs `regler/bloom-verber.md`
 
 ---
 
@@ -152,9 +142,9 @@ Passer ingen af dem, så brug reglerne nedenfor direkte.
 
 1. **Ét spørgsmål ad gangen.** Aldrig "og"-konstruktioner der blander flere spørgsmål.
 2. **Konkrete spørgeord.** Brug "hvordan", "hvorfor", "hvilke", "hvad", "hvornår".
-3. **Forbudte formuleringer.** Brug ikke "analysér", "diskutér", "redegør for", "reflektér over" eller "perspektivér". De er for åbne til at være besvarlige og giver svar uden fokus. → Se komplet liste i `references/forbudte-formuleringer.md`
+3. **Forbudte formuleringer.** Brug ikke "analysér", "diskutér", "redegør for", "reflektér over" eller "perspektivér". De er for åbne til at være besvarlige og giver svar uden fokus. → Se komplet liste i `regler/forbudte-formuleringer.md`
 4. **Besvarlige ud fra teksten.** Medmindre eksplicit angivet, skal svaret kunne findes eller konstrueres fra tekstens information.
-5. **Bloom-specifikke verber.** Brug verberne fra det kognitive niveau du sigter efter. → Se `references/bloom-verber.md`
+5. **Bloom-specifikke verber.** Brug verberne fra det kognitive niveau du sigter efter. → Se `regler/bloom-verber.md`
 6. **Ingen ja/nej-spørgsmål** uden krav om begrundelse.
 7. **Elevnært sprog.** Klart, entydigt, uden unødigt akademisk kompleksitet.
 8. **Ingen tankestreger** (—) i spørgsmålene eller i det, du skriver til læreren. Brug komma, kolon, punktum eller parentes.
@@ -247,7 +237,7 @@ Designet til elever der kan arbejde mere selvstændigt:
 
 ## Output-struktur
 
-Som standard leveres kun Version 1 i kort udgave, jf. `bloom-spoergsmaal-til-tekst`. Beder læreren om det fulde sæt, så producér i denne rækkefølge, fordi tabellen til sidst bygger på de to versioner:
+Som standard leveres kun Version 1 i kort udgave, jf. `opgaver/spoergsmaal-til-tekst.md`. Beder læreren om det fulde sæt, så producér i denne rækkefølge, fordi tabellen til sidst bygger på de to versioner:
 
 ### VERSION 1: TAKSONOMISK PROGRESSION
 
@@ -285,7 +275,7 @@ Følg tekstens kronologi. Angiv Bloom-niveau i parentes efter hvert spørgsmål.
 
 ### TAXONOMY TABLE OVERSIGT
 
-Læs `references/taxonomy-table-template.md` og udfyld tabellen med antal spørgsmål i hver celle.
+Læs `regler/taxonomy-table-template.md` og udfyld tabellen med antal spørgsmål i hver celle.
 
 Skriv derefter en **kommentar på balance** der adresserer:
 - Hvilke celler der dominerer (og om det er passende for teksttypen)

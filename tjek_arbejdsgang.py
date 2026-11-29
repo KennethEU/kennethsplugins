@@ -8,7 +8,7 @@ import glob, sys
 
 START, SLUT = "### Hurtig eller grundig", "### Forløbsmappen"
 filer = sorted(
-    f for f in glob.glob("plugins/*/skills/*/SKILL.md")
+    f for f in glob.glob("plugins/*/skills/**/*.md", recursive=True)
     if "## Arbejdsgang: hurtigt, kort og samlet" in open(f, encoding="utf-8").read()
 )
 udsnit = {}

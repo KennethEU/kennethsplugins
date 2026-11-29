@@ -1,18 +1,8 @@
----
-name: bloom-skabe-opgaver
-description: "Laver kreative skabe-spørgsmål (Bloom niveau 6) til en fagtekst, 6 som standard og op til 12 på opfordring: design, planlægning, generering, produktion og integration. Brug når læreren siger \"skabe-spørgsmål\", \"kreative opgaver\", \"niveau 6\", \"projektopgaver\", \"eleverne skal producere noget\". Brug ikke til et komplet sæt på alle niveauer (bloom-spoergsmaal-til-tekst) eller til lektiespørgsmål (bloom-lektiespoergsmaal)."
-argument-hint: "[fagtekst eller emne]"
-allowed-tools:
-  - Read
-  - Glob
-  - Write
----
-
 # Skabe-spørgsmål (Bloom niveau 6)
 
 Lav kreative spørgsmål, der kræver, at eleverne designer, planlægger og producerer noget nyt. Velegnet til projektarbejde, større opgaver og eksamensforberedelse.
 
-**Skal kendes:** teksten. Har du den ikke, så bed om den, og stop. Følg "Arbejdsgang" i `bloom-spoergsmaalsregler`: i hurtig-tilstand springer du gaten over.
+**Skal kendes:** teksten. Har du den ikke, så bed om den, og stop. Følg "Arbejdsgang" i `regler/regler.md`: i hurtig-tilstand springer du gaten over.
 
 ## Kategorier
 
@@ -24,8 +14,8 @@ Lav kreative spørgsmål, der kræver, at eleverne designer, planlægger og prod
 
 ## Trin
 
-1. **Læs skillen** `${CLAUDE_SKILL_DIR}/../bloom-spoergsmaalsregler/SKILL.md`.
-2. **Læs Skabe-verberne** i `${CLAUDE_SKILL_DIR}/../bloom-spoergsmaalsregler/references/bloom-verber.md` (Niveau 6-sektionen).
+1. **Læs skillen** `regler/regler.md`.
+2. **Læs Skabe-verberne** i `regler/bloom-verber.md` (Niveau 6-sektionen).
 3. **Find det kreative potentiale** i teksten: hvad kan redesignes, planlægges eller genereres? Vælg de to til tre kategorier, teksten bærer bedst.
 
 ### Gate: Bekræft fokus (kun uden for hurtig-tilstand, VENT på svar)
