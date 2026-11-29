@@ -4,7 +4,6 @@ Plugins til dansk gymnasieundervisning (STX), samlet i én marketplace.
 
 | Plugin | Hvad det gør | Skills |
 |--------|--------------|--------|
-| [`vidensbase`](plugins/vidensbase) | Finder og bruger skills fra faggruppens vidensbase i Outline (dok.mgai.dk), før en pædagogisk opgave løses, og skriver fejl, ris og ros til opfølgning på "Feedback på mgai". Kræver Outline-connectoren | 2 |
 | [`casespilsdesigner`](plugins/casespilsdesigner/README.md) | Design af casespil (også kaldet rollespil) og simuleringer: rollekort, lærerguider, miniversioner, digitale værktøjer og kvalitetssikring | 10 |
 | [`bloom`](plugins/bloom) | Arbejdsspørgsmål til fagtekster efter Blooms taksonomi: fuldt sæt, lektiespørgsmål, skabe-spørgsmål, vurdering af spørgsmål og tre-faset time | 6 |
 | [`blooket`](plugins/blooket) | Blooket-quizzer som importklar CSV-fil ud fra undervisningsmateriale | 2 |
@@ -66,7 +65,6 @@ Reglerne står i afsnittet "Arbejdsgang" i hvert plugins principfil. `python3 tj
 **Claude Code:**
 ```
 claude plugin marketplace add KennethEU/kennethsplugins
-claude plugin install vidensbase@kennethsplugins
 claude plugin install casespilsdesigner@kennethsplugins
 claude plugin install bloom@kennethsplugins
 claude plugin install blooket@kennethsplugins
@@ -102,7 +100,6 @@ Denne mappe er den eneste kilde. Herfra udgives skillene to steder:
 - Ret kun her. Ret ikke i skill-biblioteket på mgai.dk: det overskrives ved næste udgivelse.
 - Kør `./udgiv.sh "besked"` efter hver ændring. Det tjekker plugins, committer, pusher og opdaterer mgai.dk. mgai-delen viser først, hvad der ændres, og spørger.
 - Efter et push: åbn claude.ai → Plugins → Tilføj → Administrer markedspladser, og klik "Søg efter opdateringer" ved kennethsplugins. Den automatiske synkronisering hentede ikke ændringer i november 2026 (sad fast på en commit fra 10/11).
-- `vidensbase` handler om Outline og kommer ikke i biblioteket.
 - Brug ikke både et installeret plugin og samme samling hentet fra mgai.dk. Så kan de starte hinanden.
 - Scriptet ejer kun siderne `Skills/<plugin>` for plugins i listen og alt under dem. Siden "Skills" og kollegernes egne sider i Fælles skills røres aldrig.
 - Udgivelsen til mgai.dk kører over ssh (aliaset `outline`) med importscriptet fra `~/Documents/mgai`. Se toppen af `tools/mgai/udgiv_mgai.sh`.
@@ -118,7 +115,6 @@ kennethsplugins/
 ├── update_plugins.sh                   ← opdaterer og kobler plugins til Antigravity
 ├── tjek_arbejdsgang.py                 ← tjekker, at "Arbejdsgang" er ens i principfilerne
 └── plugins/
-    ├── vidensbase/                     ← finder skills i Outline
     ├── casespilsdesigner/              ← hvert plugin har sin egen mappe
     │   ├── .claude-plugin/plugin.json
     │   └── skills/...

@@ -11,7 +11,7 @@ set -e
 cd "$(dirname "$0")/../.."
 MGAI_REPO="${MGAI_REPO:-$HOME/Documents/mgai}"
 EJER="${MGAI_EJER:-km@marselisborg-gym.dk}"
-SPRING="${MGAI_SPRING_OVER:-vidensbase}"
+SPRING="${MGAI_SPRING_OVER:-}"
 [ -f "$MGAI_REPO/tools/skills_import.py" ] || { echo "Finder ikke $MGAI_REPO/tools/skills_import.py"; exit 1; }
 
 TMP=$(mktemp -d)
