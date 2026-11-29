@@ -1,6 +1,6 @@
 ---
 name: didaktik-principper
-description: "Baggrundsviden om didaktik til planlægning af forløb og modulrækker i gymnasiet: planlægningsmodeller, læring og motivation, arbejdsformer og vejledning, progression, evaluering, dannelse og fagligt samspil, elevforudsætninger, fagdidaktik for samfundsfag og mediefag og typiske praksisgreb og faldgruber. Læses af didaktik-planlaeg-forloeb. Brug direkte, når læreren spørger, hvad didaktikken siger om fx progression, induktiv eller deduktiv start, stilladsering, formativ evaluering eller fagligt samspil. Brug ikke til én lektion (klasseledelse-planlaeg-lektion), til spørgsmål til en tekst (bloom), til en enkelt CL-øvelse (cl-find-oevelse) eller til casespil."
+description: "Baggrundsviden om didaktik til planlægning af forløb og modulrækker i gymnasiet: planlægningsmodeller, læring og motivation, arbejdsformer og vejledning, progression, evaluering, dannelse og fagligt samspil, elevforudsætninger, fagdidaktik for samfundsfag og mediefag og typiske praksisgreb og faldgruber. Læses af didaktik-planlaeg-forloeb. Brug direkte, når læreren spørger, hvad didaktikken siger om fx progression, induktiv eller deduktiv start, stilladsering, formativ evaluering eller fagligt samspil. Brug ikke til én lektion (klasseledelse-planlaeg-lektion), til spørgsmål til en tekst (bloom), til en enkelt CL-øvelse (cl) eller til casespil."
 user-invocable: false
 allowed-tools:
   - Read
@@ -21,7 +21,7 @@ Denne skill ejer niveauet **forløb og modulrække**: valg af didaktisk tilgang,
 
 - Én lektion med drejebog: `klasseledelse-planlaeg-lektion` og `klasseledelse-principper`.
 - Spørgsmål til en tekst og taksonomi: skillen `bloom`.
-- Konkrete samarbejdsøvelser: `cl-find-oevelse`.
+- Konkrete samarbejdsøvelser: `cl` (find en øvelse).
 - Casespil og rollespil: pluginet `casespilsdesigner`.
 - Plan på storskærm: `dida-plan`.
 

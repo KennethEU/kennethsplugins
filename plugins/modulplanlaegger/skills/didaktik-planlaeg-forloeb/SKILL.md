@@ -1,6 +1,6 @@
 ---
 name: didaktik-planlaeg-forloeb
-description: "Modulplanlægger: planlægger forløb i gymnasiet ud fra didaktisk viden, med fire indgange: hele modulrækken, kom i gang med et nyt forløb, næste modul i et igangværende forløb eller vurdering af lærerens egen skitse. Afklarer mål og læreplan, foreslår ramme, progression og evaluering, tjekker aktiviteter med computeren åben for AI, sender modulerne videre til andre skills og gemmer forløbet lokalt, som læreren vælger. Brug når læreren siger \"planlæg et forløb\", \"modulrække\", \"modulplan\", \"nyt forløb om\", \"næste modul i forløbet\", \"modul 3 i mit forløb\", \"kig på min skitse\", \"vurdér mit forløb\" eller vil have didaktisk sparring på et forløb. Brug ikke til et enkeltstående modul uden et forløb (klasseledelse-planlaeg-lektion), til at vurdere en lektion for deltagelse (klasseledelse-vurder-plan), til en time om en fagtekst (bloom), til et forløb af CL-øvelser (cl-forloeb), til undervisningsbeskrivelser (undervisningsbeskrivelse) eller til casespil."
+description: "Modulplanlægger: planlægger forløb i gymnasiet ud fra didaktisk viden, med fire indgange: hele modulrækken, kom i gang med et nyt forløb, næste modul i et igangværende forløb eller vurdering af lærerens egen skitse. Afklarer mål og læreplan, foreslår ramme, progression og evaluering, tjekker aktiviteter med computeren åben for AI, sender modulerne videre til andre skills og gemmer forløbet lokalt, som læreren vælger. Brug når læreren siger \"planlæg et forløb\", \"modulrække\", \"modulplan\", \"nyt forløb om\", \"næste modul i forløbet\", \"modul 3 i mit forløb\", \"kig på min skitse\", \"vurdér mit forløb\" eller vil have didaktisk sparring på et forløb. Brug ikke til et enkeltstående modul uden et forløb (klasseledelse-planlaeg-lektion), til at vurdere en lektion for deltagelse (klasseledelse-vurder-plan), til en time om en fagtekst (bloom), til et forløb af CL-øvelser (cl), til undervisningsbeskrivelser (undervisningsbeskrivelse) eller til casespil."
 argument-hint: "[fag, niveau, emne og antal moduler]"
 allowed-tools:
   - Read
@@ -129,8 +129,8 @@ Foreslå konkret, pr. modul, hvilken skill der passer. Foreslå kun dem, modulet
 | Drejebog for et modul, hvor alle er med | `klasseledelse-planlaeg-lektion` |
 | Tre-faset time om en fagtekst | `bloom` (planlæg en time) |
 | Arbejdsspørgsmål eller lektiespørgsmål til en tekst | `bloom` (spørgsmål til en tekst eller lektiespørgsmål) |
-| En CL-øvelse eller et modul med CL | `cl-find-oevelse`, `cl-forloeb` |
-| Gruppearbejde, der skal køre selv | `dagsorden-lav` |
+| En CL-øvelse eller et modul med CL | `cl` (find en øvelse eller kombinér øvelser til et forløb) |
+| Gruppearbejde, der skal køre selv | `dagsorden` (lav en dagsorden) |
 | Casespil eller rollespil | `casespil-nyt` eller `casespil-miniversion` (i pluginet casespilsdesigner) |
 | Slides | lærerens egen slide-skill, hvis der er en. Ellers en disposition til slides |
 | Quiz til repetition | `blooket` |

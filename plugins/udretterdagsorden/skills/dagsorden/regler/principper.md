@@ -1,19 +1,10 @@
----
-name: dagsorden-principper
-description: "Vidensbase for udretterdagsordener: selvkørende trin-for-trin-protokoller til gruppearbejde i STX. Indeholder pædagogisk grundlag, de tre roller (pas-på-tur, pas-på-tid, pas-på-doc), fasebibliotek, kvalitetskriterier, JSON-format til dida.dk og Word samt validerings- og Word-scripts. Læses af dagsorden-lav og dagsorden-ide. Brug direkte, når læreren spørger, hvad en udretterdagsorden er, hvad rollerne betyder, eller hvorfor en dagsorden skal have individuel tænketid og pause. Brug ikke til at lave en konkret dagsorden (dagsorden-lav), til at vælge struktur (dagsorden-ide), til CL-øvelser (cl-principper) eller til klasseledelse generelt (klasseledelse-principper)."
-user-invocable: false
-allowed-tools:
-  - Read
-  - Glob
----
-
 # Udretterdagsorden: vidensbase
 
 Trin-for-trin arbejdsprotokoller til gruppearbejde i gymnasiet (STX, elever 16 til 20 år). En udretterdagsorden designer selve interaktionen i gruppen: hvem gør hvad, hvornår, i hvilken rækkefølge og hvor længe.
 
 En udretterdagsorden er **ikke** en opgavebeskrivelse og **ikke** en projektvejledning. Den er selvkørende: eleverne skal kunne arbejde uden løbende lærervejledning.
 
-Scripts og eksempler ligger i denne skill. Andre skills kalder dem via `${CLAUDE_SKILL_DIR}/../dagsorden-principper/`.
+Scripts ligger i `scripts/` og eksempler i `eksempler/` i skillen `dagsorden`.
 
 ---
 
@@ -220,14 +211,14 @@ Alle dagsordener produceres som JSON i ét format. Samme JSON bruges til **tre o
 | Output | Hvordan |
 |---|---|
 | **dida.dk** | Kopiér JSON, sæt den ind i importfeltet på `dida.dk/d/` og klik Importér. Eleverne følger dagsordenen på deres telefoner. |
-| **Word** | `node "${CLAUDE_SKILL_DIR}/scripts/generate-dagsorden.js" --input fil.json --output fil.docx` |
+| **Word** | `node "<skillens mappe>/scripts/generate-dagsorden.js" --input fil.json --output fil.docx` |
 | **Markdown** | AI'en renderer JSON som læsbar markdown direkte i chatten |
 
 Dagsordenen er til gruppearbejdet på elevernes egne skærme. En lektionsplan til storskærmen laves med `dida-plan` i pluginet `dida`.
 
 ### JSON-skema (uddrag)
 
-Eksemplet herunder er et uddrag, der viser felterne. Det er ikke en færdig dagsorden og består ikke valideringen (trinene summer ikke til `totalTime`, og pausen mangler). Et fuldt eksempel, der består, ligger i `resources/eksempel-polkom-matrix.json`.
+Eksemplet herunder er et uddrag, der viser felterne. Det er ikke en færdig dagsorden og består ikke valideringen (trinene summer ikke til `totalTime`, og pausen mangler). Et fuldt eksempel, der består, ligger i `eksempler/eksempel-polkom-matrix.json`.
 
 ```json
 {
@@ -358,7 +349,7 @@ Når `groupCount > 0`, kan hvert trin have `groupInstructions`, et objekt der ma
 Kør altid valideringsscriptet, før du leverer JSON. Det fanger tidsfejl og strukturbrud, som er lette at overse i hånden:
 
 ```bash
-python3 "${CLAUDE_SKILL_DIR}/scripts/validate-dagsorden.py" dagsorden.json
+python3 "<skillens mappe>/scripts/validate-dagsorden.py" dagsorden.json
 ```
 
 Exit 0 = OK, exit 2 = fejl (med besked om, hvad der skal rettes). Advarsler (⚠️) stopper ikke, men se på dem. Kriterierne:
@@ -378,14 +369,14 @@ Exit 0 = OK, exit 2 = fejl (med besked om, hvad der skal rettes). Advarsler (⚠
 Når JSON er klar:
 
 ```bash
-node "${CLAUDE_SKILL_DIR}/scripts/generate-dagsorden.js" \
+node "<skillens mappe>/scripts/generate-dagsorden.js" \
   --input dagsorden.json \
   --output dagsorden.docx
 ```
 
-Scriptet kræver npm-pakken `docx`. Fejler det med "Cannot find module 'docx'", så kør `npm install` i mappen `${CLAUDE_SKILL_DIR}/scripts` (der ligger en `package.json`), og prøv igen. Node leder efter pakker ved siden af scriptet, ikke i arbejdsmappen.
+Scriptet kræver npm-pakken `docx`. Fejler det med "Cannot find module 'docx'", så kør `npm install` i mappen `scripts` (der ligger en `package.json`), og prøv igen. Node leder efter pakker ved siden af scriptet, ikke i arbejdsmappen.
 
-Har du ikke skillens mappe, fx når skillen læses fra vidensbasen: gem scriptet og package.json i samme mappe, og kør `npm install docx` dér. Er der intet netværk, så lav Word med en docx-skill ud fra JSON'en, eller lever JSON og markdown.
+Har du ikke skillens mappe, fx når skillen kommer fra forbindelsen til mgai: gem scriptet og package.json i samme mappe, og kør `npm install docx` dér. Er der intet netværk, så lav Word med en docx-skill ud fra JSON'en, eller lever JSON og markdown.
 
 Scriptet accepterer det kanoniske JSON-format og mapper automatisk:
 - `heading` til `hvad`-kolonnen
@@ -398,7 +389,7 @@ Designet kan justeres i `DESIGN`-objektet øverst i scriptet.
 
 ## Referenceeksempler
 
-Læs eksempler i `${CLAUDE_SKILL_DIR}/resources/` for format, detaljeniveau og sprog:
+Læs eksempler i `eksempler/` for format, detaljeniveau og sprog:
 
 - `eksempel-polkom-matrix.json`: matrix/jigsaw med case-analyse (80 min, 3 elever, samfundsfag). Viser fordeling af arbejdsspørgsmål, matrix-fase med nabogruppe, stamgruppe-sammenskrivning og kvalitetstjek.
 

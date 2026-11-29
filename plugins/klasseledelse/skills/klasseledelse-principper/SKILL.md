@@ -183,7 +183,7 @@ Det hele er arbejdsregler og praksisråd, ikke forskning.
 Det er praksisråd, ikke forskning.
 
 - **Gruppefaser:** spørg, om nogen kan gemme sig. Brug hellere turregler, hvor alle på skift bidrager, end roller som "den, der skriver".
-- **Synligt gruppearbejde:** grupper på tre ved lodrette tavler med én tusch på skift gør tænkningen synlig for læreren, så fasen kan blive A frem for G (Det tænkende klasserum, "Tavlegrupper" via `cl-find-oevelse` (øvelsesbanken)). Brug det til anvendelse og repetition. Ved nyt stof kræver det forudsætninger og eksplicit opsamling.
+- **Synligt gruppearbejde:** grupper på tre ved lodrette tavler med én tusch på skift gør tænkningen synlig for læreren, så fasen kan blive A frem for G (Det tænkende klasserum, "Tavlegrupper" via `cl` (øvelsesbanken)). Brug det til anvendelse og repetition. Ved nyt stof kræver det forudsætninger og eksplicit opsamling.
 - **Fordeling:** betyder sammensætningen noget, så lav grupperne på forhånd, og læg dem i klassens fælles system, fx Lectio. Ellers lad eleverne tælle af på dagen, så fraværet er regnet med.
 - **Tjek hver række:** prøv gruppereglen på hvert elevtal i spændet. Ingen må ende alene ved et bord, og reglen for fravær skal virke ved det elevtal, den gælder for.
 - **Puslespil og lignende:** skriv, hvad der sker, hvis en gruppe mangler en ekspert.
@@ -200,8 +200,8 @@ Det er praksisråd, ikke forskning.
 
 - **Materialer:** `klasseledelse-planlaeg-lektion` tilbyder printklare elevark og en lærerpakke med facit, når planen er godkendt. Reglerne står i `klasseledelse-planlaeg-lektion/references/materialer.md`. Facit skal mærkes med, hvad der bygger på tekst, der er læst, og hvad der ikke er tjekket. `klasseledelse-vurder-plan` laver ikke selv materialer, men kan tilbyde at sende videre.
 - **Arbejdsspørgsmål:** hele sæt af arbejdsspørgsmål til en tekst hører til `bloom` (spørgsmål til en tekst).
-- **Aktiviteter:** skillene vælger enkle greb selv, men de har ikke et katalog over øvelser. Mangler planen en aktivitet, fx en anderledes lektieopsamling eller en diskussionsform, så tilbyd `cl-find-oevelse` for én øvelse eller `cl-forloeb` for et helt modul med CL.
-- **Gruppearbejde:** har planen en gruppefase på 20 minutter eller mere, hvor eleverne skal arbejde selv, så tilbyd `dagsorden-lav`. Den laver en udretterdagsorden med rollerne pas-på-tur, pas-på-tid og pas-på-doc, individuel tænketid, pause og fælles produkt, som eleverne følger på deres telefoner via dida.dk eller på papir. Den er til selve gruppefasen, ikke til hele modulet.
+- **Aktiviteter:** skillene vælger enkle greb selv, men de har ikke et katalog over øvelser. Mangler planen en aktivitet, fx en anderledes lektieopsamling eller en diskussionsform, så tilbyd `cl` (find en øvelse) for én øvelse eller `cl` (kombinér øvelser til et forløb) for et helt modul med CL.
+- **Gruppearbejde:** har planen en gruppefase på 20 minutter eller mere, hvor eleverne skal arbejde selv, så tilbyd `dagsorden` (lav en dagsorden). Den laver en udretterdagsorden med rollerne pas-på-tur, pas-på-tid og pas-på-doc, individuel tænketid, pause og fælles produkt, som eleverne følger på deres telefoner via dida.dk eller på papir. Den er til selve gruppefasen, ikke til hele modulet.
 - **Storskærm:** `dida-plan` laver en fil til dida.dk/plan, så køreplan og opgaver kan vises på storskærm ved siden af lærerens slides. Tilbyd den, når planen er godkendt.
 - **Undervisningsplanlæggeren:** tilbyd ikke at lægge planer ind i den eller andre systemer.
 

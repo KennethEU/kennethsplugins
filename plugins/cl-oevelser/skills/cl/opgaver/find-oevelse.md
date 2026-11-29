@@ -1,21 +1,10 @@
----
-name: cl-find-oevelse
-description: "Inspirationskatalog: finder og tilpasser CL-øvelser (Cooperative Learning) til en konkret undervisningssituation og leverer en komplet beskrivelse med SPIL-tjek, trin og fagligt eksempel. Brug når læreren siger \"CL-øvelse\", \"cooperative learning\", \"giv mig en idé til en øvelse\", \"øvelse til lektieopsamling\", \"variation af gruppearbejde\", \"tavleopsamling på en anden måde\", beder om at se kataloget, eller nævner en øvelse som Svar-bazar, Mix og match, Møde på midten, Kuvertleg, Fishbowl, Ekspertgrupper, Quiz og byt eller Struktureret kontrovers. Brug ikke til en hel lektion med drejebog (klasseledelse-planlaeg-lektion), en time bygget på spørgsmål til en fagtekst (bloom), en øvelse fra bunden (cl-ny-oevelse), flere øvelser i et forløb (cl-forloeb), en hel gruppearbejdsprotokol med roller og faser (dagsorden-lav) eller casespil."
-argument-hint: "[emne, formål, klasse og tid]"
-allowed-tools:
-  - Read
-  - Glob
-  - Skill
-  - Write
----
-
 # Find og tilpas en CL-øvelse
 
 Find den rigtige øvelse til situationen, og gør den klar til brug.
 
 ## Trin
 
-1. **Læs** `${CLAUDE_SKILL_DIR}/../cl-principper/SKILL.md` og `${CLAUDE_SKILL_DIR}/../cl-principper/references/oevelsesbank.md`.
+1. **Læs** `regler/principper.md` og `regler/oevelsesbank.md`.
 
 **Skal kendes:** emne og formål, eller navnet på en øvelse og emnet. Følg "Arbejdsgang" i principperne: i hurtig-tilstand springer du Gate 1 og 2 over, vælger selv den øvelse, der passer bedst, og nævner ét alternativ i den afsluttende linje. Kender du ikke elevtallet, så skriv en grupperegel, der virker for 18 til 28 elever, fx "grupper à 4, og går det ikke op, så én eller to grupper à 3". Tid og lokale antager du ud fra banken, og du skriver antagelsen øverst.
 
@@ -47,7 +36,7 @@ For hver øvelse:
 - hvorfor den passer her
 - hvilke SPIL-principper den især understøtter, og om den kræver en skærpelse
 
-Vælg ud fra formål, tid og lokale. Er klassen fagligt svagere eller urolig, så foreslå en bevægelsesøvelse først, hvis lokalet tillader det. Passer ingen øvelse, så sig det og tilbyd `cl-ny-oevelse`.
+Vælg ud fra formål, tid og lokale. Er klassen fagligt svagere eller urolig, så foreslå en bevægelsesøvelse først, hvis lokalet tillader det. Passer ingen øvelse, så sig det og tilbyd `opgaver/ny-oevelse.md`.
 
 Sæt din anbefaling øverst, og spørg: "Hvilken lyder bedst?"
 

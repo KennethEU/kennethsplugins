@@ -1,15 +1,6 @@
----
-name: cl-principper
-description: "Baggrundsviden om CL (Cooperative Learning): SPIL-principperne med kontrolspørgsmål, struktur og indhold, fagnoter, kvalitetskrav og skabelon til øvelsesbeskrivelser. Læses af cl-find-oevelse, cl-ny-oevelse og cl-forloeb. Brug direkte, når læreren spørger, hvad SPIL betyder, om noget er CL, eller hvorfor almindeligt gruppearbejde ikke er CL. Brug ikke til at finde, lave eller kombinere konkrete øvelser (de tre andre skills) eller til klasseledelse generelt (klasseledelse-principper)."
-user-invocable: false
-allowed-tools:
-  - Read
-  - Glob
----
-
 # CL: principper og skabelon
 
-Kilde: SPIL-principperne er gengivet med egne ord efter Jette Stenlev og Spencer Kagan, *Cooperative Learning* (Forlag Malling Beck, 2006). Gengiv ikke bogens tekst ordret. I `references/oevelsesbank.md` er 15 øvelser Kenneths egne beskrivelser, og 29 er fundet ved søgning og skrevet med egne ord. SPIL-vurderingerne i banken er arbejdsvurderinger, ikke bogens.
+Kilde: SPIL-principperne er gengivet med egne ord efter Jette Stenlev og Spencer Kagan, *Cooperative Learning* (Forlag Malling Beck, 2006). Gengiv ikke bogens tekst ordret. I `regler/oevelsesbank.md` er 15 øvelser Kenneths egne beskrivelser, og 29 er fundet ved søgning og skrevet med egne ord. SPIL-vurderingerne i banken er arbejdsvurderinger, ikke bogens.
 
 ## SPIL
 
@@ -34,7 +25,7 @@ Indhold + struktur = aktivitet. Strukturen organiserer samspillet og er tom, ind
 
 ## Sådan bruger du banken
 
-- Læs `references/oevelsesbank.md`, før du anbefaler noget.
+- Læs `regler/oevelsesbank.md`, før du anbefaler noget.
 - Banken er ikke ensartet i SPIL. Flere øvelser er svage på et eller flere principper, og det står ved hver øvelse.
 - **Anbefal aldrig en øvelse med "Svag" uden dens skærpelse.** Skriv skærpelsen ind i trinene, og sig kort, hvad du har ændret, og hvorfor.
 - Er en øvelse svag på flere principper, også efter skærpelse, så sig det, fx at Fishbowl ikke er CL i sig selv. Læreren må gerne vælge den alligevel, men skal vide det.

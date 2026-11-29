@@ -1,21 +1,10 @@
----
-name: cl-forloeb
-description: "Kombinerer flere CL-øvelser (Cooperative Learning) til et sammenhængende modul eller forløb, hvor den ene øvelse bygger på den anden. Brug når læreren siger \"kombinér CL-øvelser\", \"flere CL-øvelser i træk\", \"et CL-forløb\", \"et helt modul med CL\" eller \"hvilke øvelser passer sammen\". Brug ikke til én enkelt øvelse (cl-find-oevelse), en lektion, hvor CL ikke er omdrejningspunktet (klasseledelse-planlaeg-lektion), en tre-faset time om en fagtekst (bloom) eller casespil."
-argument-hint: "[emne, antal moduler og mål]"
-allowed-tools:
-  - Read
-  - Glob
-  - Skill
-  - Write
----
-
 # Kombinér CL-øvelser til et forløb
 
 Sæt øvelser sammen, så produktet fra den ene bliver råstof til den næste.
 
 ## Trin
 
-1. **Læs** `${CLAUDE_SKILL_DIR}/../cl-principper/SKILL.md` og `${CLAUDE_SKILL_DIR}/../cl-principper/references/oevelsesbank.md`.
+1. **Læs** `regler/principper.md` og `regler/oevelsesbank.md`.
 
 **Skal kendes:** emne og mål, og modulets længde. Følg "Arbejdsgang" i principperne: i hurtig-tilstand springer du Gate 1 og 2 over, skriver antagelserne i én linje og viser overblikstabellen fra Gate 2 øverst i det færdige forløb.
 
@@ -52,7 +41,7 @@ Spørg: "Passer rækkefølgen, eller skal noget byttes?"
 
 ### Sådan afleverer du
 
-Giv det hele samlet i ét svar, og vis overblikket først. Slut med én linje om, hvad læreren kan bede om: ændringer, materiale til print, modulet som dida-plan til storskærmen og, hvis forløbet har en gruppefase på 20 minutter eller mere, hvor eleverne arbejder selv, `dagsorden-lav` til den fase. Lav ikke printmateriale, og start ikke en anden skill, før læreren har sagt ja. Giv så den anden skill forløbet, så den ikke spørger igen. Er en skill ikke tilgængelig, så fortsæt uden.
+Giv det hele samlet i ét svar, og vis overblikket først. Slut med én linje om, hvad læreren kan bede om: ændringer, materiale til print, modulet som dida-plan til storskærmen og, hvis forløbet har en gruppefase på 20 minutter eller mere, hvor eleverne arbejder selv, `dagsorden` (lav en dagsorden) til den fase. Lav ikke printmateriale, og start ikke en anden skill, før læreren har sagt ja. Giv så den anden skill forløbet, så den ikke spørger igen. Er en skill ikke tilgængelig, så fortsæt uden.
 
 ### Kvalitetstjek inden aflevering
 

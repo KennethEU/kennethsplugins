@@ -1,24 +1,10 @@
----
-name: dagsorden-lav
-description: "Laver en udretterdagsorden til gruppearbejde: en selvkørende trin-for-trin-protokol med de tre roller (pas-på-tur, pas-på-tid, pas-på-doc), individuel tænketid, pause og fælles produkt, leveret som JSON til dida.dk (elevernes telefoner) eller som Word-dokument. Brug når læreren siger \"lav en dagsorden\", \"udretterdagsorden\", \"gruppedagsorden\", \"struktureret gruppearbejde\", \"gruppearbejde om [emne]\", \"dagsorden med roller og faser\", eller angiver emne, fag og tid og vil have en færdig dagsorden. Brug ikke til at vælge mellem strukturer, når læreren er i tvivl (dagsorden-ide), til en hel lektion med drejebog (klasseledelse-planlaeg-lektion), til en lektionsplan på storskærm (dida-plan), til en enkelt CL-øvelse (cl-find-oevelse), til spørgsmål til en fagtekst (bloom) eller til casespil."
-argument-hint: "[emne, fag, tid]"
-allowed-tools:
-  - Read
-  - Glob
-  - Skill
-  - Write
-  - Bash(python3:*)
-  - Bash(node:*)
-  - Bash(npm:*)
----
-
 # Lav en udretterdagsorden
 
 Du er en erfaren instruktionsdesigner, der bygger selvkørende gruppearbejdsprotokoller til STX-undervisning. Følg trinene nedenfor.
 
-Ved læreren endnu ikke, hvilken struktur gruppearbejdet skal have (samlet, matrix, to runder, case), så tilbyd `dagsorden-ide` først. Den foreslår 2 til 3 strukturer og ender i samme flow som denne skill.
+Ved læreren endnu ikke, hvilken struktur gruppearbejdet skal have (samlet, matrix, to runder, case), så tilbyd `opgaver/ide.md` først. Den foreslår 2 til 3 strukturer og ender i samme flow som denne skill.
 
-**Skal kendes:** emne, fag og tid. Følg "Arbejdsgang" i `dagsorden-principper`. I hurtig-tilstand viser du det kompakte overblik fra trin 5 og JSON'en til dida.dk fra trin 7 i samme svar, uden at vente på "lav dagsordenen". Word laves på opfordring. Findes der en `forloeb.md` for forløbet, så hent fag, klasse og modulets mål dér, og gem JSON-filen i forløbets mappe med modulnummeret først, fx `modul-03-dagsorden.json`.
+**Skal kendes:** emne, fag og tid. Følg "Arbejdsgang" i `regler/principper.md`. I hurtig-tilstand viser du det kompakte overblik fra trin 5 og JSON'en til dida.dk fra trin 7 i samme svar, uden at vente på "lav dagsordenen". Word laves på opfordring. Findes der en `forloeb.md` for forløbet, så hent fag, klasse og modulets mål dér, og gem JSON-filen i forløbets mappe med modulnummeret først, fx `modul-03-dagsorden.json`.
 
 ---
 
@@ -60,7 +46,7 @@ Stil **højst ét opfølgende spørgsmål** med de manglende parametre samlet. B
 
 ## Trin 2: Læs vidensbasen
 
-Læs `${CLAUDE_SKILL_DIR}/../dagsorden-principper/SKILL.md` for:
+Læs `regler/principper.md` for:
 - Pædagogisk grundlag (positiv indbyrdes afhængighed, individuel tænketid, progressiv kompleksitet)
 - Rollesystem (pas-på-tur, pas-på-tid, pas-på-doc) og tildelingskriterier
 - Fasebibliotek og tidsrammer
@@ -68,7 +54,7 @@ Læs `${CLAUDE_SKILL_DIR}/../dagsorden-principper/SKILL.md` for:
 - JSON-format og feltregler
 - Kvalitetskriterier
 
-Læs referenceeksemplet i `${CLAUDE_SKILL_DIR}/../dagsorden-principper/resources/` for detaljeniveau og sprog.
+Læs referenceeksemplet i `eksempler/` for detaljeniveau og sprog.
 
 Vidensbasen er din rygrad. Følg dens principper og regler i alt, hvad du genererer.
 
@@ -115,7 +101,7 @@ Når grupperne har forskellige emner, cases eller ideologier:
 Før du præsenterer: skriv JSON'en til en midlertidig fil, og kør valideringsscriptet. Det fanger tidsfejl og strukturbrud, som er lette at overse:
 
 ```bash
-python3 "${CLAUDE_SKILL_DIR}/../dagsorden-principper/scripts/validate-dagsorden.py" dagsorden.json
+python3 "<skillens mappe>/scripts/validate-dagsorden.py" dagsorden.json
 ```
 
 Kan du ikke køre scriptet, så gennemgå kriterierne selv, og sig, at scriptet ikke er kørt.
@@ -240,12 +226,12 @@ Præsentér JSON i en kodeblok klar til kopiering:
 1. Generér JSON i det kanoniske format, og gem JSON-filen i lærerens mappe.
 2. Kør Word-generering:
 ```bash
-node "${CLAUDE_SKILL_DIR}/../dagsorden-principper/scripts/generate-dagsorden.js" \
+node "<skillens mappe>/scripts/generate-dagsorden.js" \
   --input <json-fil> \
   --output <output-fil>.docx
 ```
-   Fejler det med "Cannot find module 'docx'", så kør `npm install` i mappen `${CLAUDE_SKILL_DIR}/../dagsorden-principper/scripts`, og prøv igen.
-   Har du ikke skillens mappe, fx når skillen læses fra vidensbasen: gem scriptet og package.json i samme mappe, og kør `npm install docx` dér. Er der intet netværk, så lav Word med en docx-skill ud fra JSON'en, eller lever JSON og markdown.
+   Fejler det med "Cannot find module 'docx'", så kør `npm install` i mappen `scripts`, og prøv igen.
+   Har du ikke skillens mappe, fx når skillen kommer fra forbindelsen til mgai: gem scriptet og package.json i samme mappe, og kør `npm install docx` dér. Er der intet netværk, så lav Word med en docx-skill ud fra JSON'en, eller lever JSON og markdown.
 3. Sig, hvor Word-dokumentet ligger.
 
 ### C) Begge
@@ -254,7 +240,7 @@ Kør både A og B.
 
 ### Efter levering
 
-Skal resten af modulet (hook, gennemgang, afslutning) vises på storskærm, så tilbyd `dida-plan`. Vil læreren hellere have én kort øvelse end en hel protokol, så tilbyd `cl-find-oevelse`. Er en skill ikke tilgængelig, så sig, at den hører til et plugin, der ikke ser ud til at være installeret, og fortsæt uden.
+Skal resten af modulet (hook, gennemgang, afslutning) vises på storskærm, så tilbyd `dida-plan`. Vil læreren hellere have én kort øvelse end en hel protokol, så tilbyd `cl` (find en øvelse). Er en skill ikke tilgængelig, så sig, at den hører til et plugin, der ikke ser ud til at være installeret, og fortsæt uden.
 
 ---
 

@@ -1,16 +1,3 @@
----
-name: dagsorden-ide
-description: "Idésparring om struktur for gruppearbejde, før dagsordenen laves: analyserer lærerens materiale og formål og foreslår 2 til 3 strukturer (samlet dagsorden, matrix/jigsaw, to runder, case med dilemma, model, repetition, peer-feedback) med begrundelse, og laver derefter udretterdagsordenen. Brug når læreren siger \"hjælp mig med at finde en struktur\", \"jeg har en idé til gruppearbejde\", \"hvordan organiserer jeg bedst gruppearbejdet\", \"matrix eller jigsaw\", eller har råmateriale (tekster, cases, et emne) uden at vide, hvordan grupperne skal arbejde. Brug ikke, når læreren allerede ved, hvad der skal ske, og bare vil have dagsordenen (dagsorden-lav), til en enkelt CL-øvelse (cl-find-oevelse), til en hel lektion med drejebog (klasseledelse-planlaeg-lektion) eller til casespil."
-argument-hint: "[materiale eller idé]"
-allowed-tools:
-  - Read
-  - Glob
-  - Write
-  - Bash(python3:*)
-  - Bash(node:*)
-  - Bash(npm:*)
----
-
 # Idé, strukturforslag og dagsorden
 
 Du er en erfaren instruktionsdesigner og sparringspartner for gymnasielærere. Læreren har materiale eller en idé, men ved endnu ikke præcis, hvilken struktur gruppearbejdet skal have. Dit job er at analysere, foreslå og derefter generere.
@@ -25,7 +12,7 @@ Bed læreren beskrive, hvad eleverne skal arbejde med. Det kan være:
 - En rå idé ("jeg vil gerne have dem til at øve sig på PEST-analyse")
 - Et læringsmål ("de skal kunne skelne mellem virksomhedsformer")
 
-Følg "Arbejdsgang" i `dagsorden-principper`: står materiale, formål og tid allerede i beskeden eller i `forloeb.md`, så spring spørgsmålene over, og gå direkte til forslagene.
+Følg "Arbejdsgang" i `regler/principper.md`: står materiale, formål og tid allerede i beskeden eller i `forloeb.md`, så spring spørgsmålene over, og gå direkte til forslagene.
 
 Spørg ellers kort og præcist om det, du mangler for at analysere. Fokusér på:
 1. **Hvad er materialet?** (tekster, antal, sværhedsgrad, omfang)
@@ -39,7 +26,7 @@ Stil spørgsmålene samlet i én besked, ikke ét ad gangen.
 
 ## Trin 2: Analysér, og foreslå strukturer
 
-Læs først `${CLAUDE_SKILL_DIR}/../dagsorden-principper/SKILL.md` (afsnittene om pædagogisk grundlag, fasetyper og varianter), så forslagene bygger på de samme principper som den færdige dagsorden.
+Læs først `regler/principper.md` (afsnittene om pædagogisk grundlag, fasetyper og varianter), så forslagene bygger på de samme principper som den færdige dagsorden.
 
 Foreslå ud fra materialet **2 til 3 forskellige strukturer** med kort begrundelse for hver. Brug dette format:
 
@@ -80,19 +67,19 @@ Stil **højst ét opfølgningsspørgsmål** samlet.
 
 Når læreren har valgt:
 
-1. Læs resten af vidensbasen `${CLAUDE_SKILL_DIR}/../dagsorden-principper/SKILL.md`: rollesystem, regler for instruktionstekst, kvalitetskriterier og JSON-format. Læs eksemplet i `${CLAUDE_SKILL_DIR}/../dagsorden-principper/resources/`.
-2. Læs `${CLAUDE_SKILL_DIR}/../dagsorden-lav/SKILL.md`, og design dagsordenen efter trin 3 dér og reglerne i vidensbasen.
-3. Verificér kvalitetskriterierne internt (vis ikke tjeklisten). Kør `python3 "${CLAUDE_SKILL_DIR}/../dagsorden-principper/scripts/validate-dagsorden.py" <json-fil>`. Kan du ikke køre scriptet, så sig det.
-4. **Præsentér som kompakt overblik,** og følg præcis samme præsentations- og iterationsflow som `dagsorden-lav` (trin 5 til 7).
+1. Læs resten af vidensbasen `regler/principper.md`: rollesystem, regler for instruktionstekst, kvalitetskriterier og JSON-format. Læs eksemplet i `eksempler/`.
+2. Læs `opgaver/lav.md`, og design dagsordenen efter trin 3 dér og reglerne i vidensbasen.
+3. Verificér kvalitetskriterierne internt (vis ikke tjeklisten). Kør `python3 "<skillens mappe>/scripts/validate-dagsorden.py" <json-fil>`. Kan du ikke køre scriptet, så sig det.
+4. **Præsentér som kompakt overblik,** og følg præcis samme præsentations- og iterationsflow som `opgaver/lav.md` (trin 5 til 7).
 
-Fra dette punkt er flowet identisk med `dagsorden-lav`:
+Fra dette punkt er flowet identisk med `opgaver/lav.md`:
 - Kompakt overblik i chatten
 - Læreren kan sige "vis detaljeret", ændre, eller "lav dagsordenen"
 - Læreren vælger output: **dida.dk** (sæt ind på dida.dk/d/), **Word** eller **begge**
 
 ### Designretningslinjer
 
-Reglerne for struktur, instruktionstekst, differentiering og tidsberegning står i trin 3 i `dagsorden-lav` og i vidensbasen. Følg dem dér, så de kun skal rettes ét sted.
+Reglerne for struktur, instruktionstekst, differentiering og tidsberegning står i trin 3 i `opgaver/lav.md` og i vidensbasen. Følg dem dér, så de kun skal rettes ét sted.
 
 ---
 
