@@ -1,10 +1,10 @@
 #!/bin/bash
-# Udgiver plugins to steder: GitHub (plugins) og Outline (dok.mgai.dk, Fælles skills → Skills).
+# Udgiver plugins to steder: GitHub (plugins) og skill-biblioteket på mgai.dk (én samling pr. plugin).
 #
-#   ./udgiv.sh "besked"        tjek, commit, push og opdater Outline
-#   ./udgiv.sh --kun-outline   opdater kun Outline (fx når GitHub allerede er opdateret)
+#   ./udgiv.sh "besked"     tjek, commit, push og opdater mgai.dk
+#   ./udgiv.sh --kun-mgai   opdater kun mgai.dk (fx når GitHub allerede er opdateret)
 #
-# Outline-delen viser først en prøvekørsel og spørger, før noget ændres.
+# mgai-delen viser først en prøvekørsel og spørger, før noget ændres. Uændrede skills får ingen ny version.
 set -e
 cd "$(dirname "$0")"
 
@@ -12,7 +12,7 @@ echo "1. Tjekker plugins"
 claude plugin validate . --strict >/dev/null && echo "   validate: OK"
 python3 tjek_arbejdsgang.py | sed 's/^/   /'
 
-if [ "$1" != "--kun-outline" ]; then
+if [ "$1" != "--kun-mgai" ]; then
   if [ -z "$1" ]; then
     echo 'Skriv en besked, fx: ./udgiv.sh "bloom 1.7.0: nyt trin"'; exit 1
   fi
@@ -26,11 +26,5 @@ if [ "$1" != "--kun-outline" ]; then
   git push -q && echo "   push: OK"
 fi
 
-echo "3. Outline (prøvekørsel)"
-python3 tools/outline/synk.py --slet | sed 's/^/   /'
-read -r -p "Gennemfør ændringerne i Outline? [j/N] " svar
-if [ "$svar" = "j" ] || [ "$svar" = "J" ]; then
-  python3 tools/outline/synk.py --udfoer --slet | tail -2 | sed 's/^/   /'
-else
-  echo "   Outline er ikke ændret."
-fi
+echo "3. Skill-biblioteket på mgai.dk"
+tools/mgai/udgiv_mgai.sh

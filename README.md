@@ -95,26 +95,25 @@ Denne mappe er den eneste kilde. Herfra udgives skillene to steder:
 | Hvor | Form | Hvem bruger det |
 |------|------|-----------------|
 | GitHub (`KennethEU/kennethsplugins`) | Plugins med filstier (`references/x.md`, `${CLAUDE_SKILL_DIR}`) | Claude, Codex og Antigravity, når man abonnerer på pluginet |
-| Outline (`dok.mgai.dk`, Fælles skills → Skills) | Sider, hvor stierne er lavet om til Outline-links | Faggruppen via `vidensbase`-pluginet og Outline-connectoren |
+| Skill-biblioteket på `mgai.dk` | Én samling pr. plugin, hentes som plugin eller enkelt-skill | Faggruppen via forbindelsen `https://mgai.dk/mcp` og cockpittet på mgai.dk |
 
 **Regler**
 
-- Ret kun her. Ret aldrig direkte i Outline-kopien: den overskrives ved næste udgivelse.
-- Kør `./udgiv.sh "besked"` efter hver ændring. Det tjekker plugins, committer, pusher og opdaterer Outline. Outline-delen viser først, hvad der ændres, og spørger.
+- Ret kun her. Ret ikke i skill-biblioteket på mgai.dk: det overskrives ved næste udgivelse.
+- Kør `./udgiv.sh "besked"` efter hver ændring. Det tjekker plugins, committer, pusher og opdaterer mgai.dk. mgai-delen viser først, hvad der ændres, og spørger.
 - Efter et push: åbn claude.ai → Plugins → Tilføj → Administrer markedspladser, og klik "Søg efter opdateringer" ved kennethsplugins. Den automatiske synkronisering hentede ikke ændringer i november 2026 (sad fast på en commit fra 10/11).
-- `casespilsdesigner` og `vidensbase` er kun plugins. Casespil får en kort side i Outline, der henviser hertil. Listen står øverst i `tools/outline/konverter.py` (`I_OUTLINE` og `KUN_PLUGIN`).
-- Brug ikke både et plugin og Outline-versionen af det samme. Så kan de starte hinanden.
+- `vidensbase` handler om Outline og kommer ikke i biblioteket.
+- Brug ikke både et installeret plugin og samme samling hentet fra mgai.dk. Så kan de starte hinanden.
 - Scriptet ejer kun siderne `Skills/<plugin>` for plugins i listen og alt under dem. Siden "Skills" og kollegernes egne sider i Fælles skills røres aldrig.
-- Siderne i Outline rettes på stedet (samme side-id), så links og kommentarer bevares. Sider, der ikke længere findes her, slettes (de kan gendannes fra Outlines papirkurv).
-- Outline kræver en personlig API-nøgle i Macens nøglering (tjeneste `outline-mgai`). Se toppen af `tools/outline/synk.py`.
+- Udgivelsen til mgai.dk kører over ssh (aliaset `outline`) med importscriptet fra `~/Documents/mgai`. Se toppen af `tools/mgai/udgiv_mgai.sh`.
 
 ## Struktur
 
 ```
 kennethsplugins/
 ├── .claude-plugin/marketplace.json     ← kataloget over plugins
-├── udgiv.sh                            ← udgiver til GitHub og Outline
-├── tools/outline/                      ← konvertering og synk til Outline
+├── udgiv.sh                            ← udgiver til GitHub og mgai.dk
+├── tools/mgai/                         ← udgivelse til skill-biblioteket på mgai.dk
 ├── tools/evals/                        ← triggertests pr. plugin (koer.sh kører dem)
 ├── update_plugins.sh                   ← opdaterer og kobler plugins til Antigravity
 ├── tjek_arbejdsgang.py                 ← tjekker, at "Arbejdsgang" er ens i principfilerne
