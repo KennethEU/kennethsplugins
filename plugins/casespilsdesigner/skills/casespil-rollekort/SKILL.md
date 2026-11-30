@@ -1,10 +1,12 @@
 ---
 name: casespil-rollekort
 titel: "Casespil: rollekort og elevpakke"
+description: "Til alle fag. Producerer elevpakken (Uden AI, og Med AI-rådgiver når spillet har en rådgiver) med elevintroduktion, bilag, dobbeltsidede rollekort og beslutningsskema, og en samlet lærerpakke, til casespil (også kaldet rollespil) som printklare Word-dokumenter (.docx) med Node.js. Brug når læreren siger rollekort, elevintroduktion, \"til printeren\", print, word eller docx i forbindelse med casespil, rollespil eller simulation. Normalversionen er standard; støtte og stærk laves kun efter ønske. Brug ikke til lærerguider (casespil-laererguide), cheatsheets (casespil-cheatsheet) eller dokumenter uden for casespil og rollespil."
 eksempler:
   - "Lav rollekortene og elevpakken til print"
-description: "Til alle fag. Producerer elevpakken (Uden AI, og Med AI-rådgiver når spillet har en rådgiver) med elevintroduktion, bilag, dobbeltsidede rollekort og beslutningsskema, og en samlet lærerpakke, til casespil (også kaldet rollespil) som printklare Word-dokumenter (.docx) med Node.js. Brug når læreren siger rollekort, elevintroduktion, \"til printeren\", print, word eller docx i forbindelse med casespil, rollespil eller simulation. Normalversionen er standard; støtte og stærk laves kun efter ønske. Brug ikke til lærerguider (casespil-laererguide), cheatsheets (casespil-cheatsheet) eller dokumenter uden for casespil og rollespil."
-tags: [casespil, word]
+  - "Lav en ekstra rolle til casespillet"
+  - "Lav elevpakken med AI-rådgiver"
+  - "Lav rollekortene i en støtteversion til svagere elever"
 allowed-tools:
   - Read
   - Glob

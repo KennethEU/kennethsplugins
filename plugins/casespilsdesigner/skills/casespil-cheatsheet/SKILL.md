@@ -1,10 +1,11 @@
 ---
 name: casespil-cheatsheet
 titel: "Cheatsheet med modelsvar"
+description: "Til alle fag. Producerer lærercheatsheets med spørgsmål og modelbesvarelser som printvenligt Word-dokument. Brug ved cheatsheet, facitliste, modelsvar, lærersvar, \"facit til gruppeopgaven\", hvad skal eleverne svare, eller teacher guide med svar til gruppeaktiviteter. Fagneutral og til både casespil og rollespil. Brug ikke til selve lærerguiden til et casespil eller rollespil (casespil-laererguide) eller til eksamens- og Bloom-spørgsmål."
 eksempler:
   - "Lav et cheatsheet med modelsvar til gruppeopgaven"
-description: "Til alle fag. Producerer lærercheatsheets med spørgsmål og modelbesvarelser som printvenligt Word-dokument. Brug ved cheatsheet, facitliste, modelsvar, lærersvar, \"facit til gruppeopgaven\", hvad skal eleverne svare, eller teacher guide med svar til gruppeaktiviteter. Fagneutral og til både casespil og rollespil. Brug ikke til selve lærerguiden til et casespil eller rollespil (casespil-laererguide) eller til eksamens- og Bloom-spørgsmål."
-tags: [casespil, word]
+  - "Lav en facitliste til lærerguiden"
+  - "Hvad skal eleverne svare på spørgsmålene i fase 2?"
 allowed-tools:
   - Read
   - Glob

@@ -1,10 +1,11 @@
 ---
 name: casespil-konsistenstjek
 titel: "Casespil: konsistenstjek"
+description: "Til alle fag. Kvalitetssikrer færdige casespilsmaterialer (også rollespilsmaterialer) før de bruges i undervisningen: krydsreferencer, stemmematematik, person-perspektiv, sprog, balance, facilitering, beregner og digitale dele. Brug efter produktion og altid før levering, og når læreren spørger \"passer det hele sammen\", \"er det klar til print\", \"tjek lige alt\", kvalitetssikring eller konsistenstjek af et casespil eller rollespil. Brug ikke til eksamenscases eller andre materialer uden for casespil og rollespil."
 eksempler:
   - "Tjek at casespillet hænger sammen før print"
-description: "Til alle fag. Kvalitetssikrer færdige casespilsmaterialer (også rollespilsmaterialer) før de bruges i undervisningen: krydsreferencer, stemmematematik, person-perspektiv, sprog, balance, facilitering, beregner og digitale dele. Brug efter produktion og altid før levering, og når læreren spørger \"passer det hele sammen\", \"er det klar til print\", \"tjek lige alt\", kvalitetssikring eller konsistenstjek af et casespil eller rollespil. Brug ikke til eksamenscases eller andre materialer uden for casespil og rollespil."
-tags: [casespil, kvalitet]
+  - "Passer tallene i rollekortene med beregneren?"
+  - "Er casespillet klar til at blive brugt i timen?"
 allowed-tools:
   - Read
   - Glob

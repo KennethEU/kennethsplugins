@@ -1,10 +1,11 @@
 ---
 name: casespil-ekstern-review
 titel: "Casespil: eksternt review"
+description: "Til alle fag. Styrer et eksternt review af et casespil (også kaldet rollespil) eller dets digitale dele: laver en prompt til en ekstern AI (fx ChatGPT med mappeadgang), modtager svaret, verificerer hvert fund i koden og materialerne før noget ændres, foreslår rettelser, retter efter brugerens valg, tester og laver prompten til næste runde. Brug når læreren siger ekstern gennemgang, review, uvildig gennemgang, runde 2, ChatGPT-prompt til reviewet, eller indsætter et eksternt review til behandling. Brug ikke til den løbende kvalitetssikring før levering (casespil-konsistenstjek) eller til sprogtjek (casespil-sprogtjek)."
 eksempler:
   - "Lav en prompt til et eksternt review af casespillet"
-description: "Til alle fag. Styrer et eksternt review af et casespil (også kaldet rollespil) eller dets digitale dele: laver en prompt til en ekstern AI (fx ChatGPT med mappeadgang), modtager svaret, verificerer hvert fund i koden og materialerne før noget ændres, foreslår rettelser, retter efter brugerens valg, tester og laver prompten til næste runde. Brug når læreren siger ekstern gennemgang, review, uvildig gennemgang, runde 2, ChatGPT-prompt til reviewet, eller indsætter et eksternt review til behandling. Brug ikke til den løbende kvalitetssikring før levering (casespil-konsistenstjek) eller til sprogtjek (casespil-sprogtjek)."
-tags: [casespil, review]
+  - "Her er reviewet fra ChatGPT. Gennemgå fundene"
+  - "Lav prompten til runde 2 af reviewet"
 allowed-tools:
   - Read
   - Glob
