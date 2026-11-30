@@ -4,7 +4,7 @@ Du er en erfaren instruktionsdesigner, der bygger selvkørende gruppearbejdsprot
 
 Ved læreren endnu ikke, hvilken struktur gruppearbejdet skal have (samlet, matrix, to runder, case), så tilbyd `opgaver/ide.md` først. Den foreslår 2 til 3 strukturer og ender i samme flow som denne skill.
 
-**Skal kendes:** emne, fag og tid. Følg "Arbejdsgang" i `regler/principper.md`. I hurtig-tilstand viser du det kompakte overblik fra trin 5 og JSON'en til dida.dk fra trin 7 i samme svar, uden at vente på "lav dagsordenen". Word laves på opfordring. Findes der en `forloeb.md` for forløbet, så hent fag, klasse og modulets mål dér, og gem JSON-filen i forløbets mappe med modulnummeret først, fx `modul-03-dagsorden.json`.
+**Skal kendes:** emne, fag og tid. Følg "Arbejdsgang" i `regler/principper.md`. I hurtig-tilstand viser du det kompakte overblik fra trin 5 og laver Word-dokumentet fra trin 7 i samme svar, uden at vente på "lav dagsordenen". Findes der en `forloeb.md` for forløbet, så hent fag, klasse og modulets mål dér, og gem Word-dokumentet i forløbets mappe med modulnummeret først, fx `modul-03-dagsorden.docx`.
 
 ---
 
@@ -51,7 +51,7 @@ Læs `regler/principper.md` for:
 - Rollesystem (pas-på-tur, pas-på-tid, pas-på-doc) og tildelingskriterier
 - Fasebibliotek og tidsrammer
 - Regler for instruktionstekst
-- JSON-format og feltregler
+- Arbejdsformat (JSON) og feltregler
 - Kvalitetskriterier
 
 Læs referenceeksemplet i `eksempler/` for detaljeniveau og sprog.
@@ -78,17 +78,17 @@ Byg dagsordenen efter disse retningslinjer:
 - Angiv pas-på-docs opgave eksplicit i hvert trin med gruppeproduktion.
 - Brug nummererede delopgaver 1), 2), 3), når der er flere handlinger.
 - Brug `note` til vigtige præciseringer. Skriv *uden* "OBS:"-præfiks.
-- Brug `docInstruction` til separate pas-på-doc-instruktioner (vises i Word/markdown, flettes ind i dida.dk). Skriv dem som en hel sætning, der selv nævner rollen, fx "Pas-på-doc skriver gruppens pointer i stikord.", og uden præfiks som "Pas-på-doc:".
+- Brug `docInstruction` til separate pas-på-doc-instruktioner (vises i Word og markdown). Skriv dem som en hel sætning, der selv nævner rollen, fx "Pas-på-doc skriver gruppens pointer i stikord.", og uden præfiks som "Pas-på-doc:".
 - Materialereferencer skal være elevvendte: "Jeres lektie (afsnit X: Titel)", ikke bogkoder som "Columbus 4.5".
 - Brug lærerens navn, hvis du kender det: "deler med gruppen og [lærerens navn]", ikke "deler med gruppen og læreren". Kender du ikke navnet, så skriv "jeres lærer".
 - Roller bruges kun til procesinstruktioner (hvem styrer, hvem skriver), aldrig til at fordele fagligt indhold. Brug en neutral punktliste til faglig fordeling ("Fordel disse emner mellem jer").
-- Brug `**fed tekst**` til at fremhæve nøgleord i instruktioner (virker i dida.dk og markdown).
+- Brug `**fed tekst**` til at fremhæve nøgleord i instruktioner (virker i Word og markdown).
 
 ### Differentiering
 Når grupperne har forskellige emner, cases eller ideologier:
 - Sæt `groupCount` og `groupLabels` i JSON-roden.
 - Brug `groupInstructions` på trin, der kræver gruppespecifikt indhold.
-- Standard-`instruction` fungerer som fallback for grupper uden specifik instruktion.
+- Standard-`instruction` gælder for alle grupper. I Word kommer gruppernes egne instruktioner som en linje pr. gruppe under trinnet.
 
 ### Tidsberegning
 - Summér alle trin, og verificér, at de matcher `totalTime`.
@@ -98,7 +98,7 @@ Når grupperne har forskellige emner, cases eller ideologier:
 
 ## Trin 4: Kvalitetstjek
 
-Før du præsenterer: skriv JSON'en til en midlertidig fil, og kør valideringsscriptet. Det fanger tidsfejl og strukturbrud, som er lette at overse:
+Før du præsenterer: skriv JSON'en (arbejdsfilen) til en midlertidig fil, og kør valideringsscriptet. Det fanger tidsfejl og strukturbrud, som er lette at overse:
 
 ```bash
 python3 "<skillens mappe>/scripts/validate-dagsorden.py" dagsorden.json
@@ -114,7 +114,7 @@ Verificér derudover internt (vis ikke tjeklisten til læreren):
 - [ ] Pause er med, hvis totalTime > 25 min
 - [ ] Alle gruppetrin har doc-instruktion
 - [ ] Instruktionerne er handlingsorienterede og konkrete
-- [ ] Hvert trin er prøvet af som en middelmådig elev, der kun læser trinnets tekst på telefonen: eleven ved, hvad der skal gøres, med hvilket materiale, og hvornår trinnet er færdigt
+- [ ] Hvert trin er prøvet af som en middelmådig elev, der kun læser trinnets tekst: eleven ved, hvad der skal gøres, med hvilket materiale, og hvornår trinnet er færdigt
 - [ ] Faglige spørgsmål i trinene kan du selv besvare ud fra materialet, og de kan nås på trinnets tid
 - [ ] Ingen fagord, der kræver forklaring for eleverne
 - [ ] Trin, som AI kan løse ud fra instruktionen alene, har en individuel fase uden skærm, og AI-reglen står i instruktionen
@@ -159,7 +159,7 @@ Afslut med:
 > **Du kan nu:**
 > - Sige **"vis detaljeret"** for at se alle instruktioner udskrevet
 > - Spørge ind til eller ændre specifikke trin
-> - Sige **"lav dagsordenen"**, når du er tilfreds. Du vælger format: **dida.dk**, **Word** eller **begge**
+> - Sige **"lav dagsordenen"**, når du er tilfreds. Så laver jeg Word-dokumentet
 
 ---
 
@@ -195,35 +195,11 @@ Gå til trin 7.
 
 ---
 
-## Trin 7: Generér output
+## Trin 7: Lav Word-dokumentet
 
 Når læreren siger "lav dagsordenen" (eller tilsvarende: "generér", "klar", "den er god"):
 
-**Spørg kort om format**, hvis læreren ikke har specificeret det:
-> Vil du have den som **dida.dk** (sæt ind på dida.dk/d/), **Word** eller **begge**?
-
-### A) dida.dk (standard)
-
-Præsentér JSON i en kodeblok klar til kopiering:
-
-````
-**Klar til dida.dk**: kopiér JSON'en herunder, og sæt den ind i importfeltet på [dida.dk/d/](https://dida.dk/d/):
-
-```json
-{ ... }
-```
-````
-
-**Regler for dida.dk-JSON:**
-- Valider den kanoniske JSON (trin 4), før du fjerner felter til dida.dk. Uden `totalTime` fejler valideringen, så kør ikke scriptet på dida.dk-udgaven.
-- `docInstruction` flettes ind i `instruction` med en blank linje og uden præfiks, fordi dida.dk ikke har et separat docInstruction-felt. Sætningen nævner allerede pas-på-doc, så skriv ikke "Pas-på-doc: " foran.
-- `klasse` udelades (bruges ikke af dida.dk).
-- `totalTime` udelades (beregnes automatisk af dida.dk fra trinenes duration).
-- Alle felter følger det kanoniske JSON-format fra vidensbasen (se trin 2).
-
-### B) Word
-
-1. Generér JSON i det kanoniske format, og gem JSON-filen i lærerens mappe.
+1. Generér JSON i det kanoniske format som arbejdsfil, og valider den (trin 4). JSON'en er kun et mellemled og vises ikke for læreren.
 2. Kør Word-generering:
 ```bash
 node "<skillens mappe>/scripts/generate-dagsorden.js" \
@@ -231,12 +207,8 @@ node "<skillens mappe>/scripts/generate-dagsorden.js" \
   --output <output-fil>.docx
 ```
    Fejler det med "Cannot find module 'docx'", så kør `npm install` i mappen `scripts`, og prøv igen.
-   Har du ikke skillens mappe, fx når skillen kommer fra forbindelsen til mgai: gem scriptet og package.json i samme mappe, og kør `npm install docx` dér. Er der intet netværk, så lav Word med en docx-skill ud fra JSON'en, eller lever JSON og markdown.
+   Har du ikke skillens mappe, fx når skillen kommer fra forbindelsen til mgai: gem scriptet og package.json i samme mappe, og kør `npm install docx` dér. Er der intet netværk, så lav Word med en docx-skill ud fra JSON'en, eller lever dagsordenen som markdown.
 3. Sig, hvor Word-dokumentet ligger.
-
-### C) Begge
-
-Kør både A og B.
 
 ### Efter levering
 
@@ -246,7 +218,7 @@ Vil læreren hellere have én kort øvelse end en hel protokol, så tilbyd `cl` 
 
 ## Completion Status
 
-- **DONE**: Dagsorden genereret i valgt format og tjekket med scriptet
+- **DONE**: Word-dokumentet er genereret og tjekket med scriptet
 - **DONE_WITH_CONCERNS**: Genereret, men scriptet er ikke kørt, tidsberegningen er stram, eller strukturen er utestet
 - **BLOCKED**: Mangler kritisk information (fag eller tid)
 - **NEEDS_CONTEXT**: Mangler information om materiale eller forberedelsesniveau

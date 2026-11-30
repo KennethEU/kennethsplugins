@@ -67,7 +67,7 @@ Stil **højst ét opfølgningsspørgsmål** samlet.
 
 Når læreren har valgt:
 
-1. Læs resten af vidensbasen `regler/principper.md`: rollesystem, regler for instruktionstekst, kvalitetskriterier og JSON-format. Læs eksemplet i `eksempler/`.
+1. Læs resten af vidensbasen `regler/principper.md`: rollesystem, regler for instruktionstekst, kvalitetskriterier og arbejdsformat (JSON). Læs eksemplet i `eksempler/`.
 2. Læs `opgaver/lav.md`, og design dagsordenen efter trin 3 dér og reglerne i vidensbasen.
 3. Verificér kvalitetskriterierne internt (vis ikke tjeklisten). Kør `python3 "<skillens mappe>/scripts/validate-dagsorden.py" <json-fil>`. Kan du ikke køre scriptet, så sig det.
 4. **Præsentér som kompakt overblik,** og følg præcis samme præsentations- og iterationsflow som `opgaver/lav.md` (trin 5 til 7).
@@ -75,7 +75,7 @@ Når læreren har valgt:
 Fra dette punkt er flowet identisk med `opgaver/lav.md`:
 - Kompakt overblik i chatten
 - Læreren kan sige "vis detaljeret", ændre, eller "lav dagsordenen"
-- Læreren vælger output: **dida.dk** (sæt ind på dida.dk/d/), **Word** eller **begge**
+- Så laver du Word-dokumentet
 
 ### Designretningslinjer
 
@@ -94,6 +94,6 @@ Reglerne for struktur, instruktionstekst, differentiering og tidsberegning står
 
 ## Completion Status
 
-- **DONE**: Struktur valgt og dagsorden genereret
+- **DONE**: Struktur valgt og Word-dokument genereret
 - **DONE_WITH_CONCERNS**: Genereret, men materialet passede ikke perfekt til den valgte struktur, eller scriptet er ikke kørt
 - **NEEDS_CONTEXT**: Mangler information om materialet eller formålet

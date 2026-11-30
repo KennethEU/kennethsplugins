@@ -98,7 +98,7 @@ Disse roller indgår i **alle** dagsordener:
 
 ### Tildelingskriterier
 
-Kriterierne skal være **sjove, hurtige og objektive**, aldrig frivillighed. Vælg tre forskellige fra denne liste:
+Kriterierne skal være **sjæve, hurtige og objektive**, aldrig frivillighed. Vælg tre forskellige fra denne liste:
 
 - Den der senest/snarest har fødselsdag
 - Den ældste/yngste
@@ -200,21 +200,20 @@ Individuel fase: tegn/skriv en model. Præsentation på tur: forklar din model. 
 Individuel fase: identificér problemet/dilemmaet. Præsentation: præsentér din identifikation og dit argument. Fælles fase: rangér argumenterne. Produkt: begrundet stillingtagen.
 
 ### Plenumforberedelse
-Mange dagsordener afsluttes med forberedelse til klassediskussion. Tilføj et afsluttende trin: "Formulér ét spørgsmål eller én pointe, I vil bringe op i plenum."
+Mange dagsordener afsluttes med forberedelse til klassediskussion. Tilføj et afsluttende trin: "Forméler ét spørgsmål eller én pointe, I vil bringe op i plenum."
 
 ---
 
-## Output: kanonisk JSON-format
+## Output: Word, med JSON som arbejdsformat
 
-Alle dagsordener produceres som JSON i ét format. Samme JSON bruges til **tre outputs**:
+Læreren får dagsordenen som **Word-dokument**. Du bygger den først som JSON i ét fast format (arbejdsfilen), og samme JSON bruges til to ting:
 
-| Output | Hvordan |
+| Brug | Hvordan |
 |---|---|
-| **dida.dk** | Kopiér JSON, sæt den ind i importfeltet på `dida.dk/d/` og klik Importér. Eleverne følger dagsordenen på deres telefoner. |
 | **Word** | `node "<skillens mappe>/scripts/generate-dagsorden.js" --input fil.json --output fil.docx` |
-| **Markdown** | AI'en renderer JSON som læsbar markdown direkte i chatten |
+| **Markdown** | AI'en renderer JSON som læsbar markdown direkte i chatten (overblik og "vis detaljeret") |
 
-Dagsordenen er til gruppearbejdet på elevernes egne skærme.
+JSON'en vises ikke for læreren.
 
 ### JSON-skema (uddrag)
 
@@ -229,8 +228,6 @@ Eksemplet herunder er et uddrag, der viser felterne. Det er ikke en færdig dags
   "totalTime": 45,
   "groupCount": 4,
   "groupLabels": ["Liberalismen", "Konservatismen", "Socialdemokratismen", "Socialliberalismen"],
-  "groupPaced": false,
-  "freeGroupNumber": false,
   "roles": [
     {
       "navn": "Pas-på-tur",
@@ -253,7 +250,6 @@ Eksemplet herunder er et uddrag, der viser felterne. Det er ikke en færdig dags
       "instruction": "1) Fordel roller efter kriterierne ovenfor.\n2) Pas-på-doc opretter et Google Doc og deler med gruppen og jeres lærer.",
       "note": null,
       "docInstruction": null,
-      "requiresAnswer": false,
       "groupInstructions": null
     },
     {
@@ -263,7 +259,6 @@ Eksemplet herunder er et uddrag, der viser felterne. Det er ikke en færdig dags
       "instruction": "Læs teksten i tavshed og notér:\n\n1) To begreber du kender i forvejen\n2) Ét begreb du er i tvivl om",
       "note": "Stil ikke spørgsmål til hinanden endnu.",
       "docInstruction": null,
-      "requiresAnswer": false,
       "groupInstructions": null
     },
     {
@@ -273,7 +268,6 @@ Eksemplet herunder er et uddrag, der viser felterne. Det er ikke en færdig dags
       "instruction": "Diskutér: Hvad mener **jeres ideologi** om velfærdsstaten?\n\nBrug tekstens begreber: omfordelingsprincip, universalisme, behovsprøvning.",
       "note": "Husk: alle argumenter skal komme fra teksten.",
       "docInstruction": "Pas-på-doc skriver gruppens vigtigste pointer i stikord.",
-      "requiresAnswer": true,
       "groupInstructions": {
         "1": "Fokusér på liberalismens syn: individuel frihed, minimal stat, behovsprøvning.",
         "2": "Fokusér på konservatismens syn: tradition, fællesskab, gradvis reform.",
@@ -289,15 +283,13 @@ Eksemplet herunder er et uddrag, der viser felterne. Det er ikke en færdig dags
 
 | Felt | Type | Påkrævet | Bruges i | Beskrivelse |
 |---|---|---|---|---|
-| `title` | string | ja | dida.dk, Word | Kort titel til sessionen |
-| `topic` | string | ja | dida.dk, Word | Uddybende emnebeskrivelse |
-| `subject` | string | ja | dida.dk, Word | Fagnavn |
-| `klasse` | string | nej | Word | Klassenavn (ignoreres af dida.dk) |
+| `title` | string | ja | Word | Kort titel til sessionen |
+| `topic` | string | ja | Word | Uddybende emnebeskrivelse |
+| `subject` | string | ja | Word | Fagnavn |
+| `klasse` | string | nej | Word | Klassenavn |
 | `totalTime` | number | ja | Word, validering | Samlet tid i minutter. **Skal** matche summen af alle steps. |
-| `groupCount` | number | nej | dida.dk | Antal grupper. Standard: 0 (ingen gruppevalg) |
-| `groupLabels` | string[] | nej | dida.dk | Navne på grupperne, fx ideologier, cases, lande |
-| `groupPaced` | boolean | nej | dida.dk | Grupper styrer eget tempo. Standard: false |
-| `freeGroupNumber` | boolean | nej | dida.dk | Elever skriver selv gruppenummer. Standard: false |
+| `groupCount` | number | nej | validering | Antal grupper. Standard: 0 (ingen gruppeopdeling) |
+| `groupLabels` | string[] | nej | Word | Navne på grupperne, fx ideologier, cases, lande |
 | `roles` | array[3] | ja | alle | Præcis 3 roller med `navn` og `beskrivelse` |
 | `steps` | array | ja | alle | Alle trin i rækkefølge |
 
@@ -310,9 +302,8 @@ Eksemplet herunder er et uddrag, der viser felterne. Det er ikke en færdig dags
 | `duration` | number | ja | alle | Tid i hele minutter |
 | `instruction` | string | ja | alle | Fuld instruktion til eleverne. `\n` = ny linje, `\n\n` = ny blok. Understøtter `**fed**` markdown. |
 | `note` | string | nej | alle | Vigtig præcisering (uden "OBS:"-præfiks, det tilføjes automatisk) |
-| `docInstruction` | string | nej | Word, markdown | Separat pas-på-doc-instruktion. I dida.dk flettes den ind i `instruction`. |
-| `requiresAnswer` | boolean | nej | dida.dk | Gruppen skal indsende et skriftligt svar. Standard: false |
-| `groupInstructions` | object | nej | dida.dk | Gruppespecifik instruktion: `{"1": "...", "2": "..."}` |
+| `docInstruction` | string | nej | Word, markdown | Separat pas-på-doc-instruktion |
+| `groupInstructions` | object | nej | Word, markdown | Gruppespecifik instruktion: `{"1": "...", "2": "..."}` |
 
 ### Type-værdier
 
@@ -326,7 +317,7 @@ Eksemplet herunder er et uddrag, der viser felterne. Det er ikke en færdig dags
 
 - `\n` = ny linje (samme blok)
 - `\n\n` = ny blok med ekstra afstand (visuelt adskilt)
-- `**fed tekst**` = fremhævet tekst (virker i dida.dk og markdown)
+- `**fed tekst**` = fremhævet tekst (virker i Word og markdown)
 - Brug `\n\n` til at adskille logiske dele, fx introduktion, rollefordelte opgaver og fælles instruktion
 
 ### Grupper og differentiering
@@ -340,13 +331,12 @@ Når `groupCount > 0`, kan hvert trin have `groupInstructions`, et objekt der ma
 }
 ```
 
-- Eleven ser kun sin gruppes instruktion i dida.dk
-- Grupper uden specifik instruktion ser standard-`instruction` som fallback
-- `groupLabels` navngiver grupperne (vises i dida.dk ved gruppevalg)
+- I Word står gruppernes instruktioner som en linje pr. gruppe under trinnets tekst, med gruppens navn fra `groupLabels`
+- Standard-`instruction` gælder for alle grupper og står først
 
 ### Validering
 
-Kør altid valideringsscriptet, før du leverer JSON. Det fanger tidsfejl og strukturbrud, som er lette at overse i hånden:
+Kør altid valideringsscriptet, før du laver Word. Det fanger tidsfejl og strukturbrud, som er lette at overse i hånden:
 
 ```bash
 python3 "<skillens mappe>/scripts/validate-dagsorden.py" dagsorden.json
@@ -376,7 +366,7 @@ node "<skillens mappe>/scripts/generate-dagsorden.js" \
 
 Scriptet kræver npm-pakken `docx`. Fejler det med "Cannot find module 'docx'", så kør `npm install` i mappen `scripts` (der ligger en `package.json`), og prøv igen. Node leder efter pakker ved siden af scriptet, ikke i arbejdsmappen.
 
-Har du ikke skillens mappe, fx når skillen kommer fra forbindelsen til mgai: gem scriptet og package.json i samme mappe, og kør `npm install docx` dér. Er der intet netværk, så lav Word med en docx-skill ud fra JSON'en, eller lever JSON og markdown.
+Har du ikke skillens mappe, fx når skillen kommer fra forbindelsen til mgai: gem scriptet og package.json i samme mappe, og kør `npm install docx` dér. Er der intet netværk, så lav Word med en docx-skill ud fra JSON'en, eller lever dagsordenen som markdown.
 
 Scriptet accepterer det kanoniske JSON-format og mapper automatisk:
 - `heading` til `hvad`-kolonnen

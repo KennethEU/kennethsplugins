@@ -26,7 +26,6 @@
       "instruction": "1) Fordel roller efter kriterierne ovenfor.\n2) Pas-på-doc opretter et Google Doc og deler med gruppen og læreren.",
       "note": null,
       "docInstruction": null,
-      "requiresAnswer": false,
       "groupInstructions": null
     },
     {
@@ -36,17 +35,15 @@
       "instruction": "Fordel arbejdsspørgsmålene mellem jer, så alle har mindst ét:\n• spørgsmål 1 og 2\n• spørgsmål 3 og 4\n• spørgsmål 5\n\nBrug jeres lektie om politisk kommunikation (afsnit 7.4), og skriv svar i stikord på papir eller i jeres eget dokument. Arbejd i tavshed.",
       "note": "I skal kunne forklare jeres svar mundtligt bagefter.",
       "docInstruction": null,
-      "requiresAnswer": false,
       "groupInstructions": null
     },
     {
       "heading": "Præsentation på tur: arbejdsspørgsmål",
       "type": "normal",
       "duration": 12,
-      "instruction": "I præsenterer jeres svar på tur i rækkefølgen 1 til 5.\nDe andre lytter og stiller opklarende spørgsmål.",
+      "instruction": "I præsenterer jeres svar på tur i rækkefølgen 1 til 5.\nDe andre lytter og stiller opklærende spørgsmål.",
       "note": "Hvert svar skal give mening for én, der ikke har læst teksten.",
       "docInstruction": "Pas-på-doc skriver alle svar i stikord i det fælles doc under overskriften “Arb.spørgsmål”.",
-      "requiresAnswer": false,
       "groupInstructions": null
     },
     {
@@ -56,7 +53,6 @@
       "instruction": "Hyggesnak, toilet, hent vand.",
       "note": null,
       "docInstruction": null,
-      "requiresAnswer": false,
       "groupInstructions": null
     },
     {
@@ -66,7 +62,6 @@
       "instruction": "Åbn Lilleskole-PDF'en. Læs s. 1 til 6 i tavshed. Fordel herefter de tre case-dele mellem jer, én til hver:\n\nBILLEDE: Tag screenshot af forsidebilledet. Sæt det ind i doc. Skriv kort analyse: stemning, hvorfor dette billede, sammenhæng med navnet.\n\nPRIMING: Find sætninger, hvor S forsøger at skabe en følelse af, at noget er galt. Sæt dem ind i doc under overskriften “Priming”. Skriv en kort analyse: hvilken følelse skal modtageren sidde med?\n\nFRAMING: Find sætninger, hvor S beskriver deres forslag. Sæt dem ind i doc under overskriften “Framing”. Skriv en kort analyse: hvad kendetegner diskursen?",
       "note": "Alle skriver direkte i det fælles doc i denne fase.",
       "docInstruction": null,
-      "requiresAnswer": false,
       "groupInstructions": null
     },
     {
@@ -76,7 +71,6 @@
       "instruction": "Find den person fra nabogruppen, der har samme case-del som dig (billede finder billede, priming finder priming osv.).\n\n1) Præsentér hvad du har fundet og skrevet.\n2) Sammenlign: Har den anden fundet noget, du har overset?\n3) Ret og tilføj i dit eget doc, hvis du får nye pointer.",
       "note": "Pas-på-tid holder stadig øje med tiden fra stamgruppen.",
       "docInstruction": null,
-      "requiresAnswer": false,
       "groupInstructions": null
     },
     {
@@ -86,7 +80,6 @@
       "instruction": "Gå tilbage til jeres stamgruppe.\nI præsenterer på tur jeres case-del:\n1) Hvad fandt du? 2) Hvad tilføjede du efter matrix?\nMens I præsenterer, læser de andre med i doc og stiller spørgsmål.",
       "note": null,
       "docInstruction": "Pas-på-doc tjekker, at alle tre afsnit (billede, priming, framing) er skrevet ind og giver mening.",
-      "requiresAnswer": false,
       "groupInstructions": null
     },
     {
@@ -96,7 +89,6 @@
       "instruction": "Læs hele dokumentet igennem i fællesskab. Tjek:\n1) Er der svar på alle 5 arbejdsspørgsmål?\n2) Er billede, priming og framing-afsnittene komplette?\n3) Giver det mening for én, der ikke kender casen?\nRet det, der mangler.",
       "note": null,
       "docInstruction": "Pas-på-doc retter i det fælles doc, mens I gennemgår det.",
-      "requiresAnswer": false,
       "groupInstructions": null
     }
   ]
