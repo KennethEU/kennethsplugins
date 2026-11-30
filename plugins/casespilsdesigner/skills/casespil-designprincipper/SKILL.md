@@ -3,9 +3,9 @@ name: casespil-designprincipper
 titel: "Casespil: designprincipper"
 description: "Til alle fag. Ti greb, en menu af designvalg og 8 formater til casespil (også kaldet rollespil) i dansk gymnasieundervisning. Brug når læreren designer eller brainstormer casespil, rollespil og simulationer, vælger format (forhandling, krisehåndtering, lev-et-liv, retssag, bestyrelse osv.), eller spørger \"hvad er et godt format hvis eleverne skal ...\". Den styrer HVAD der designes; produktion af filer hører under rollekort. Brug ikke til almindeligt gruppearbejde, eksamensopgaver eller quizzer."
 eksempler:
-  - "Hvilket casespilsformat passer, hvis eleverne skal forhandle?"
-  - "Hvilke greb gør et casespil engagerende?"
-  - "Giv mig tre formater til et casespil om EU"
+  - "Hvilket casespilsformat passer, hvis eleverne skal [det, de skal]?"
+  - "Hvilke greb gør et casespil om [dit emne] engagerende?"
+  - "Giv mig tre formater til et casespil om [dit emne]"
   - "Hvordan sikrer jeg, at alle roller har lige meget at lave?"
 allowed-tools:
   - Read

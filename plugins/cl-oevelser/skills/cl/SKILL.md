@@ -3,14 +3,14 @@ name: cl
 titel: "CL-øvelser"
 description: "Til alle fag. CL-øvelser (Cooperative Learning) til gymnasiet ud fra SPIL-principperne: find og tilpas en øvelse fra kataloget med SPIL-tjek, trin og fagligt eksempel, udvikl en ny øvelse eller gør lærerens eget gruppearbejde til CL, og kombinér flere øvelser til et modul eller forløb. Svarer også på, hvad SPIL betyder, og om noget er CL. Brug når læreren siger \"CL-øvelse\", \"cooperative learning\", \"giv mig en idé til en øvelse\", \"øvelse til lektieopsamling\", \"variation af gruppearbejde\", \"lav en ny CL-øvelse\", \"kan du gøre mit gruppearbejde til CL\", \"kombinér CL-øvelser\", \"et CL-forløb\", eller nævner en øvelse som Svar-bazar, Mix og match, Møde på midten, Kuvertleg, Fishbowl, Ekspertgrupper, Quiz og byt eller Struktureret kontrovers. Brug ikke til en hel lektion med drejebog (planlaegning), spørgsmål til en fagtekst (bloom), en gruppearbejdsprotokol med roller og faser (dagsorden) eller casespil."
 eksempler:
-  - "Giv mig en CL-øvelse til lektieopsamling"
-  - "Gør mit gruppearbejde til CL"
-  - "Kombinér CL-øvelser til et modul om ulighed"
-  - "Hvilken CL-øvelse passer til at repetere begreber?"
-  - "Giv mig en hurtig CL-øvelse på 10 minutter til starten af timen"
-  - "Lav en ny CL-øvelse, hvor eleverne diskuterer et dilemma"
-  - "Er Fishbowl CL? Tjek den mod SPIL"
-  - "Lav en Svar-bazar med fire spørgsmål om velfærdsstaten"
+  - "Giv mig en CL-øvelse til lektieopsamling på [dit emne eller din tekst]"
+  - "Gør mit gruppearbejde til CL: [beskriv eller sæt opgaven ind]"
+  - "Kombinér CL-øvelser til et modul om [dit emne]"
+  - "Hvilken CL-øvelse passer til at repetere begreberne [dine begreber]?"
+  - "Giv mig en CL-øvelse på 10 minutter til starten af timen om [dit emne]"
+  - "Lav en ny CL-øvelse, hvor eleverne diskuterer et dilemma om [dit emne]"
+  - "Lav en Svar-bazar med fire spørgsmål om [din tekst eller dit emne]"
+  - "Er [øvelsens navn] CL? Tjek den mod SPIL"
 argument-hint: "[emne, formål, klasse og tid]"
 allowed-tools:
   - Read

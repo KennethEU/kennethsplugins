@@ -3,14 +3,14 @@ name: planlaegning
 titel: "Planlægning af forløb og lektioner"
 description: "Til alle fag. Planlægning af undervisning i gymnasiet ud fra didaktik og klasseledelse: forløb og modulrækker (mål og læreplan, progression, arbejdsformer, evaluering, AI-tjek, forløbet gemt lokalt), en enkelt lektion eller et modul, hvor alle elever deltager (hook, aktivering, drejebog, replikker, køreplan og elevark), og vurdering af lærerens egen lektions- eller modulplan med deltagelseskort. Svarer også på, hvad didaktikken eller forskningen siger, fx om cold calling, skærme eller progression. Brug når læreren siger \"planlæg et forløb\", \"modulrække\", \"næste modul\", \"planlæg en lektion\", \"planlæg et modul om\", \"få alle med\", \"eleverne er passive\", \"klasseledelse\", \"vurdér min lektionsplan\" eller \"er min time for lærerstyret\". Sender delene videre: spørgsmål til bloom, CL-øvelser til cl, gruppearbejde til dagsorden og quizzer til blooket. Brug ikke til undervisningsbeskrivelsen i Lectio (undervisningsbeskrivelse) eller casespil."
 eksempler:
-  - "Planlæg et forløb om demokrati i 1.g samfundsfag"
-  - "Planlæg et modul på 90 minutter, hvor alle er med"
-  - "Planlæg næste modul i forløbet"
-  - "Vurdér min lektionsplan"
-  - "Er min time for lærerstyret?"
-  - "Eleverne er passive i timerne. Hvad kan jeg gøre?"
+  - "Planlæg et forløb om [dit emne] i [klasse og fag]"
+  - "Planlæg et modul på [antal] minutter om [dit emne], hvor alle er med"
+  - "Planlæg næste modul i forløbet om [dit emne]"
+  - "Vurdér min lektionsplan: [sæt din plan ind]"
+  - "Er min time for lærerstyret? [sæt din plan ind]"
+  - "Eleverne i [klasse] er passive i timerne. Hvad kan jeg gøre?"
+  - "Lav en køreplan og et elevark til modulet om [dit emne]"
   - "Hvad siger forskningen om cold calling?"
-  - "Lav en køreplan og et elevark til modulet om ulighed"
 argument-hint: "[fag, niveau, emne, tid eller en plan]"
 allowed-tools:
   - Read

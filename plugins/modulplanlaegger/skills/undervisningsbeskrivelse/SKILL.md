@@ -3,12 +3,12 @@ name: undervisningsbeskrivelse
 titel: "Undervisningsbeskrivelse til Lectio"
 description: "Til alle fag. Undervisningsbeskrivelser i gymnasiet efter UVM's krav, forløb for forløb som i Lectio: skriver og opdaterer teksten til hvert forløb (forløbsbeskrivelse, faglige mål og kernestof, særlige fokuspunkter, arbejdsformer, skriftligt arbejde), så den kan kopieres ind i Lectio og læses af eleverne, holder holdets oversigt over forløb og manglende kernestof ajour og gør beskrivelsen klar til skoleårets slut eller eksamen. Bruger kun læreplanens ordrette tekst og skelner mellem afholdt og planlagt. Brug når læreren siger \"undervisningsbeskrivelse\", \"UV-beskrivelse\", \"opdatér undervisningsbeskrivelsen\", \"skriv forløbet til Lectio\", \"forløbsbeskrivelse\", \"hvad har vi dækket\", \"mangler vi noget af kernestoffet\", \"hvad mangler holdet før eksamen\" eller \"klar til censor\". Brug ikke til at planlægge et forløb eller et modul (planlaegning), til lektier og modulindhold i Lectio eller til eksamensspørgsmål."
 eksempler:
-  - "Skriv forløbsbeskrivelsen til Lectio for forløbet om ulighed"
-  - "Hvilket kernestof mangler vi på holdet?"
-  - "Opdatér undervisningsbeskrivelsen med det forløb, vi lige har afsluttet"
-  - "Gør undervisningsbeskrivelsen klar til eksamen"
-  - "Skriv de faglige mål og kernestof for forløbet om økonomi"
-  - "Tjek om beskrivelsen opfylder kravene fra UVM"
+  - "Skriv forløbsbeskrivelsen til Lectio for forløbet om [dit emne]"
+  - "Hvilket kernestof mangler vi på [hold]?"
+  - "Opdatér undervisningsbeskrivelsen med forløbet om [dit emne]"
+  - "Gør undervisningsbeskrivelsen for [hold] klar til eksamen"
+  - "Skriv de faglige mål og kernestof for forløbet om [dit emne] i [fag]"
+  - "Tjek om beskrivelsen opfylder kravene fra UVM: [sæt den ind]"
 argument-hint: "[hold eller forløb, og hvad der skal laves: forløbstekst, mangler eller klar til eksamen]"
 allowed-tools:
   - Read

@@ -3,9 +3,9 @@ name: casespil-sprogtjek
 titel: "Casespil: sprogtjek"
 description: "Til alle fag. Dansk sproglig kvalitetssikring af casespilsmaterialer (også rollespilsmaterialer): rollekort, lærerguider, elevintroduktioner, cheatsheets og tekster i digitale værktøjer. Brug som sidste trin før levering af casespilsmaterialer, og når læreren beder om sprogcheck, retskrivning eller korrektur af sådanne tekster. Fanger sammensatte ord, person-perspektiv, æøå, genus og fagterm-inkonsistens. Brug ikke til elevopgaver, quizzer, eksamensmateriale eller andre tekster uden for casespil og rollespil."
 eksempler:
-  - "Lav korrektur på rollekortene"
-  - "Tjek sproget i lærerguiden"
-  - "Find stavefejl og forkerte fagbegreber i elevpakken"
+  - "Lav korrektur på rollekortene til [casespillet]"
+  - "Tjek sproget i lærerguiden til [casespillet]"
+  - "Find stavefejl og forkerte fagbegreber i elevpakken til [casespillet]"
 allowed-tools:
   - Read
   - Glob
