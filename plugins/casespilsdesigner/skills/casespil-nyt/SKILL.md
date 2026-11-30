@@ -1,5 +1,9 @@
 ---
 name: casespil-nyt
+titel: "Casespil: nyt spil"
+eksempler:
+  - "Lav et casespil om skattepolitik til 2.g"
+  - "Eleverne skal være partier, der forhandler om en finanslov"
 description: "Design et nyt casespil (også kaldet rollespil) sammen med læreren via et struktureret spørgsmålsflow med godkendelsespunkter. Brug når læreren siger nyt casespil, nyt rollespil, design et casespil, lav et rollespil om, forhandlingsspil, simulation til undervisning, eller beskriver en idé som \"eleverne skal være forskellige partier der skændes om skat\", også uden at sige ordet casespil eller rollespil. Brug ikke til en kort version af et eksisterende casespil eller rollespil (casespil-miniversion) eller til at producere filer, når designet allerede er godkendt."
 allowed-tools:
   - Read

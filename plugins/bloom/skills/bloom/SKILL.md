@@ -1,6 +1,12 @@
 ---
 name: bloom
-description: "Spørgsmål til fagtekster i gymnasiet efter Blooms reviderede taksonomi: 3 lektiespørgsmål til lektietjek, et fuldt sæt arbejdsspørgsmål i progression (med taxonomy table på opfordring), kreative skabe-opgaver på niveau 6, vurdering og forbedring af lærerens egne spørgsmål og planlægning af en tre-faset time om en tekst. Brug når læreren siger \"lektiespørgsmål\", \"lektietjek\", \"lav arbejdsspørgsmål\", \"spørgsmål til denne tekst\", \"Bloom\", \"skabe-spørgsmål\", \"vurdér mine spørgsmål\", \"planlæg en time\" eller \"klasseflow\" ud fra en fagtekst, eller indsætter en tekst og vil have spørgsmål. Brug ikke til quizzer (blooket), casespil eller rollespil, gruppedagsordener (dagsorden), eksamenssæt eller rettelse af elevbesvarelser."
+titel: "Bloom: spørgsmål til tekster"
+eksempler:
+  - "Lav tre lektiespørgsmål til denne tekst"
+  - "Lav arbejdsspørgsmål til timen ud fra denne artikel"
+  - "Vurdér mine arbejdsspørgsmål"
+  - "Planlæg en time på 90 minutter om teksten"
+description: "Spørgsmål til fagtekster i gymnasiet efter Blooms reviderede taksonomi: 3 lektiespørgsmål til lektietjek, et fuldt sæt arbejdsspørgsmål i progression (med taxonomy table på opfordring), kreative skabe-opgaver på niveau 6, vurdering og forbedring af lærerens egne spørgsmål og planlægning af en tre-faset time om en tekst. Brug når læreren siger \"lektiespørgsmål\", \"lektietjek\", \"lav arbejdsspørgsmål\", \"arbejdsspørgsmål til timen\", \"spørgsmål til denne tekst\", \"Bloom\", \"skabe-spørgsmål\", \"vurdér mine spørgsmål\", \"planlæg en time\" eller \"klasseflow\" ud fra en fagtekst, eller indsætter en tekst og vil have spørgsmål. Brug ikke til quizzer (blooket), casespil eller rollespil, gruppedagsordener (dagsorden), eksamenssæt eller rettelse af elevbesvarelser."
 argument-hint: "[fagtekst, emne eller spørgsmål]"
 allowed-tools:
   - Read

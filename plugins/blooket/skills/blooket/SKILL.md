@@ -1,5 +1,10 @@
 ---
 name: blooket
+titel: "Blooket-quiz"
+eksempler:
+  - "Lav en Blooket med 12 spørgsmål om markedsføring"
+  - "Lav en quiz til Blooket ud fra disse slides"
+  - "Ret min Blooket-CSV, importen fejler"
 description: "Laver Blooket-quizzer som importklar CSV-fil ud fra undervisningsmateriale, med bekræftelse af begreber og eksempelspørgsmål undervejs, og retter eksisterende Blooket-CSV'er efter Blookets importformat (svarmuligheder, tidsgrænser, placering af korrekte svar). Brug når læreren siger \"lav en Blooket\", \"quiz til Blooket\", \"multiple choice til import\", \"quizspørgsmål som csv\", uploader materiale og vil have en quiz, vil rette eller tilføje spørgsmål i en Blooket-CSV eller har problemer med importen. Brug ikke til arbejdsspørgsmål eller lektiespørgsmål efter Bloom (bloom), eksamensspørgsmål eller andre quizplatforme."
 argument-hint: "[emne eller materiale]"
 allowed-tools:
