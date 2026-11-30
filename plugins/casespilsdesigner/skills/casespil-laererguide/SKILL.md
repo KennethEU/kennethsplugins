@@ -3,7 +3,8 @@ name: casespil-laererguide
 titel: "Casespil: lærerguide"
 eksempler:
   - "Lav lærerguiden til casespillet"
-description: "Producerer lærerguiden til et casespil (også kaldet rollespil) som Word-dokument med alle obligatoriske sektioner (ramme, faseovergange, injects, RAS-debriefing, forberedelsestjekliste). Brug ved lærerguide, facilitatorguide, lærervejledning, facilitering, debriefing-spørgsmål og når læreren spørger hvad vedkommende skal sige eller gøre undervejs, fx \"hvad siger jeg når vi skifter fase\" eller \"hvordan faciliterer jeg forhandlingen\". Brug ikke til cheatsheets med modelsvar (casespil-cheatsheet) eller til rollekort."
+description: "Til alle fag. Producerer lærerguiden til et casespil (også kaldet rollespil) som Word-dokument med alle obligatoriske sektioner (ramme, faseovergange, injects, RAS-debriefing, forberedelsestjekliste). Brug ved lærerguide, facilitatorguide, lærervejledning, facilitering, debriefing-spørgsmål og når læreren spørger hvad vedkommende skal sige eller gøre undervejs, fx \"hvad siger jeg når vi skifter fase\" eller \"hvordan faciliterer jeg forhandlingen\". Brug ikke til cheatsheets med modelsvar (casespil-cheatsheet) eller til rollekort."
+tags: [casespil, word]
 allowed-tools:
   - Read
   - Glob

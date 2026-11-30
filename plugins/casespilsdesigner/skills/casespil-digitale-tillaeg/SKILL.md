@@ -3,7 +3,8 @@ name: casespil-digitale-tillaeg
 titel: "Casespil: digitale tillæg"
 eksempler:
   - "Tilføj en AI-rådgiver til casespillet"
-description: "Designregler og teknisk reference til digitale tilføjelser til et casespil (også kaldet rollespil): AI-rådgiver pr. rolle, budget- og beslutningsværktøj med resultatkoder, sammenligning på storskærm, krypteret lærerpakke, lærerassistent (cockpit med gruppeberegner, printliste og AI-sparring), facit-beregner, lærershow, forside og casespilsside (hub) med indlejret spilintro (animation med voiceover og undertekster), video og billedprompter. Brug når et casespil eller rollespil skal have digitale værktøjer, efter at papirmaterialerne er godkendt. Bygger på Fjord Outdoor (erhvervsøkonomi) og Kommunalbudget (samfundsfag). Brug ikke til casespil eller rollespil uden digitale dele eller til almindelige websider og apps."
+description: "Til alle fag. Designregler og teknisk reference til digitale tilføjelser til et casespil (også kaldet rollespil): AI-rådgiver pr. rolle, budget- og beslutningsværktøj med resultatkoder, sammenligning på storskærm, krypteret lærerpakke, lærerassistent (cockpit med gruppeberegner, printliste og AI-sparring), facit-beregner, lærershow, forside og casespilsside (hub) med indlejret spilintro (animation med voiceover og undertekster), video og billedprompter. Brug når et casespil eller rollespil skal have digitale værktøjer, efter at papirmaterialerne er godkendt. Bygger på Fjord Outdoor (erhvervsøkonomi) og Kommunalbudget (samfundsfag). Brug ikke til casespil eller rollespil uden digitale dele eller til almindelige websider og apps."
+tags: [casespil, apps]
 ---
 
 # Digitale tilføjelser til casespil

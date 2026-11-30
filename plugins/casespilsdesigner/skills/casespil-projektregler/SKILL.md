@@ -1,7 +1,8 @@
 ---
 name: casespil-projektregler
 titel: "Casespil: faste regler"
-description: Projektets faste regler for casespil (også kaldet rollespil), der overstyrer de øvrige casespilsskills ved uenighed. Ritualsætninger og faste minuttal kun som bevidst pædagogisk valg, kun normalversion af rollekort (dobbeltsidet A4) som standard, to adskilte elevpakker (Uden AI og Med AI-rådgiver), én samlet lærerpakke, ingen tankestreger, begrænsning af faglige begreber, beregner-tjek, én spilfil som eneste kilde til tal, regler, tekster og skjult information, offentlige sider uden modelsvar og backup også ved små rettelser. Læs altid før casespilsmaterialer produceres eller ændres, og sammen med alle andre casespil-skills.
+description: Til alle fag. Projektets faste regler for casespil (også kaldet rollespil), der overstyrer de øvrige casespilsskills ved uenighed. Ritualsætninger og faste minuttal kun som bevidst pædagogisk valg, kun normalversion af rollekort (dobbeltsidet A4) som standard, to adskilte elevpakker (Uden AI og Med AI-rådgiver), én samlet lærerpakke, ingen tankestreger, begrænsning af faglige begreber, beregner-tjek, én spilfil som eneste kilde til tal, regler, tekster og skjult information, offentlige sider uden modelsvar og backup også ved små rettelser. Læs altid før casespilsmaterialer produceres eller ændres, og sammen med alle andre casespil-skills.
+tags: [casespil]
 ---
 
 # Projektregler for casespil

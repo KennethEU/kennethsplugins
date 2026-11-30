@@ -3,7 +3,8 @@ name: casespil-miniversion
 titel: "Casespil: miniversion"
 eksempler:
   - "Lav en miniversion på 15 minutter af casespillet"
-description: "Laver en miniversion på 10 til 20 minutter af et casespil eller rollespil, enten ved at forenkle et eksisterende eller ved at designe en kort version fra bunden. Brug når læreren siger miniversion, kort version, kan det laves kortere, simplificér, forenklet, hurtig øvelse, smagsprøve, \"max 20 min\" eller nævner en bestemt kort tid til noget casespilsagtigt. Brug ikke til nye fulde casespil eller rollespil (casespil-nyt) eller til almindelige gruppearbejdsdagsordener."
+description: "Til alle fag. Laver en miniversion på 10 til 20 minutter af et casespil eller rollespil, enten ved at forenkle et eksisterende eller ved at designe en kort version fra bunden. Brug når læreren siger miniversion, kort version, kan det laves kortere, simplificér, forenklet, hurtig øvelse, smagsprøve, \"max 20 min\" eller nævner en bestemt kort tid til noget casespilsagtigt. Brug ikke til nye fulde casespil eller rollespil (casespil-nyt) eller til almindelige gruppearbejdsdagsordener."
+tags: [casespil]
 allowed-tools:
   - Read
   - Glob
